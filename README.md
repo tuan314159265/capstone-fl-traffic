@@ -28,6 +28,10 @@ runner này.
 
 Prototype database và collector TomTom được hướng dẫn tại `docs/07_POSTGIS_PROTOTYPE.md`. Bước nhanh:
 
+Watcher HERE độc lập trên AWS, bảng dữ liệu, lịch và kiểm tra replay: xem `docs/16_HERE_WATCHER.md`.
+
+Ghép OSM/HERE/TomTom, spatial gates và view as-of trên PostGIS: `docs/17_OSM_HERE_TOMTOM.md`.
+
 ```bash
 docker compose up -d db
 python -m pip install 'psycopg[binary]>=3.2' requests

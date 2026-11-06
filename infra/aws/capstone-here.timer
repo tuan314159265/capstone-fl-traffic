@@ -1,0 +1,11 @@
+[Unit]
+Description=Collect HERE traffic two minutes before each TomTom quarter-hour
+
+[Timer]
+OnCalendar=*:13,28,43,58
+Persistent=true
+AccuracySec=1s
+Unit=capstone-here.service
+
+[Install]
+WantedBy=timers.target

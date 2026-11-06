@@ -13,6 +13,8 @@ import secrets
 import threading
 import time
 from urllib.parse import parse_qs, urlparse
+from urllib.request import urlopen
+from urllib.error import HTTPError, URLError
 
 COOKIE = '__Host-traffic_session'
 MAX_AGE = 7*86400
@@ -98,6 +100,24 @@ class Handler(SimpleHTTPRequestHandler):
         if path=='/api/traffic':
             try:self.respond(200,self.server.snapshot.read_bytes(),'application/json')
             except OSError:self.respond(503,b'{"error":"snapshot_unavailable"}','application/json')
+            return
+        if path in {'/api/database/schema','/api/database/table','/api/osm','/api/weather'}:
+            upstream=os.environ.get('DATABASE_BROWSER_URL')
+            if not upstream:
+                self.respond(503,b'{"error":"database_unavailable"}','application/json');return
+            parsed=urlparse(self.path)
+            target=upstream.rstrip('/')+(path.removeprefix('/api') if path in ('/api/osm','/api/weather') else path.removeprefix('/api/database'))
+            if parsed.query:target+='?'+parsed.query
+            try:
+                with urlopen(target,timeout=18) as response:
+                    body=response.read(1048577)
+                    if len(body)>1048576:raise ValueError('response_limit')
+                    self.respond(200,body,'application/json; charset=utf-8')
+            except HTTPError as exc:
+                status=400 if exc.code==400 else 503
+                self.respond(status,b'{"error":"invalid_table_or_query"}' if status==400 else b'{"error":"database_unavailable"}','application/json')
+            except (URLError,OSError,ValueError):
+                self.respond(503,b'{"error":"database_unavailable"}','application/json')
             return
         if path.startswith('/api/') or path.startswith('/auth/'):
             self.respond(404,b'Not found','text/plain');return

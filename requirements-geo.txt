@@ -1,0 +1,2 @@
+# Optional local GIS tools, separate from training/container requirements.
+osmnx>=2.1,<3

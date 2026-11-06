@@ -1,0 +1,8 @@
+flowchart LR
+    IR[traffic_integration_runs] --> V["traffic_multisource_latest · VIEW"]
+    SL[traffic_source_links] --> V
+    OS[osm_road_snapshots] --> V
+    OE[osm_road_edges] --> V
+    TT[traffic_observations] --> V
+    RS[road_segments] --> V
+    HF[here_flow_observations] --> V

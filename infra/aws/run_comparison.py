@@ -24,7 +24,8 @@ def main():
         ROOT/'experiments/run_comparison.py',ROOT/'experiments/comparison_worker.py',
         ROOT/'configs/comparison_pilot.json',ROOT/'data/raw/tomtom_report_snapshot.csv',
         ROOT/'infra/aws/collection_groups.json',ROOT/'data/sample_tomtom_ben_thanh_15.json',
-        ROOT/'data/sample_tomtom_traffic_15.json',ROOT/'tests/test_comparison_math.py']
+        ROOT/'data/sample_tomtom_traffic_15.json',ROOT/'data/sample_tomtom_flow_15.json',ROOT/'tests/test_comparison_math.py']
+    paths.extend(ROOT/g['points'] for g in json.loads((ROOT/'infra/aws/collection_groups.json').read_text())['groups'] if ROOT/g['points'] not in paths)
     with tarfile.open(archive,'w:gz') as bundle:
         for path in paths:bundle.add(path,arcname=str(path.relative_to(ROOT)))
     subprocess.run(ssh+[f'mkdir -p {remote}/results'],check=True)

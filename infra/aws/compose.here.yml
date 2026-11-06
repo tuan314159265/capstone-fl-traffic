@@ -1,0 +1,25 @@
+services:
+  here_collector:
+    profiles: [here]
+    build:
+      context: .
+      dockerfile: infra/aws/Dockerfile.here
+    image: capstone-here-collector:latest
+    container_name: capstone-here-collector
+    restart: "no"
+    environment:
+      HERE_API: ${HERE_API:?Set HERE_API in .env}
+      DATABASE_URL: postgresql://${POSTGRES_USER:-capstone}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-capstone_traffic}
+    volumes:
+      - /var/lib/capstone-traffic/here/raw:/raw:rw
+    mem_limit: 192m
+    cpus: 0.25
+    pids_limit: 64
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"

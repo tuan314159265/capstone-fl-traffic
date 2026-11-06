@@ -1,0 +1,10 @@
+{
+  "interval_seconds": 900,
+  "daily_cap": 2000,
+  "monthly_cap": 50000,
+  "hourly_cap": 100,
+  "collection_end_utc": "2026-11-23T13:38:58+00:00",
+  "source": "Open-Meteo Forecast API current model weather",
+  "licence": "CC BY 4.0",
+  "attribution_url": "https://open-meteo.com/"
+}

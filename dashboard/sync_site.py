@@ -85,6 +85,8 @@ def snapshot():
 
 
 def main():
+    from database_browser import start_browser
+    start_browser()
     endpoint = os.environ["SITE_INGEST_URL"]
     parsed = urlparse(endpoint)
     if parsed.scheme != "https" or not parsed.hostname or not parsed.hostname.endswith(".chatgpt.site") or parsed.path != "/api/ingest":

@@ -1,0 +1,13 @@
+{
+  "interval_seconds": 900,
+  "fetch_offset_after_slot_seconds": 780,
+  "schedule_note": "Fetch at minutes 13,28,43,58 before TomTom at 00,15,30,45. slot_start remains the fetch-time bucket; joins use actual timestamps.",
+  "monthly_request_cap": 3000,
+  "daily_request_cap": 100,
+  "collection_end_utc": "2026-11-23T13:38:58+00:00",
+  "areas_file": "data/here_areas.json",
+  "historical_access": "not_confirmed_api_key_only",
+  "history_coverage_check": "HERE Traffic Analytics public coverage list checked 2026-11-03; Vietnam not listed",
+  "history_reference": "https://docs.here.com/traffic-analytics/docs/readme",
+  "budget_note": "Local attempted-request cap, not a statement of HERE plan allowance. No advancedFeatures requested."
+}

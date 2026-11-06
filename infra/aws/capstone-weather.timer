@@ -1,0 +1,11 @@
+[Unit]
+Description=Fetch Open-Meteo three minutes before each TomTom quarter-hour
+
+[Timer]
+OnCalendar=*:12,27,42,57
+Persistent=true
+AccuracySec=1s
+Unit=capstone-weather.service
+
+[Install]
+WantedBy=timers.target

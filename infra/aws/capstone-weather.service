@@ -1,0 +1,13 @@
+[Unit]
+Description=Collect bounded Open-Meteo current weather into PostGIS
+Requires=docker.service
+After=docker.service network-online.target
+Wants=network-online.target
+ConditionPathExists=!/var/lib/capstone-traffic/weather/disabled.json
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/capstone-traffic
+ExecStart=/usr/bin/docker compose -f docker-compose.yml -f infra/aws/compose.weather.yml --profile weather run --rm --no-deps weather_collector
+TimeoutStartSec=300
+UMask=0077

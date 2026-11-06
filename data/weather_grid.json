@@ -1,0 +1,465 @@
+{
+  "version": "c2f89c9155a1358b06e658f1b0ac3a6fb86d162892a459975d0138a3c6667c10",
+  "created_at": "2026-11-06T08:19:07.578672+00:00",
+  "cells": [
+    {
+      "cell_id": "om_106_1065",
+      "latitude": 10.65,
+      "longitude": 106.55,
+      "cell_size_degrees": 0.1
+    },
+    {
+      "cell_id": "om_106_1066",
+      "latitude": 10.65,
+      "longitude": 106.65,
+      "cell_size_degrees": 0.1
+    },
+    {
+      "cell_id": "om_106_1067",
+      "latitude": 10.65,
+      "longitude": 106.75,
+      "cell_size_degrees": 0.1
+    },
+    {
+      "cell_id": "om_106_1068",
+      "latitude": 10.65,
+      "longitude": 106.85,
+      "cell_size_degrees": 0.1
+    },
+    {
+      "cell_id": "om_107_1065",
+      "latitude": 10.75,
+      "longitude": 106.55,
+      "cell_size_degrees": 0.1
+    },
+    {
+      "cell_id": "om_107_1066",
+      "latitude": 10.75,
+      "longitude": 106.65,
+      "cell_size_degrees": 0.1
+    },
+    {
+      "cell_id": "om_107_1067",
+      "latitude": 10.75,
+      "longitude": 106.75,
+      "cell_size_degrees": 0.1
+    },
+    {
+      "cell_id": "om_107_1068",
+      "latitude": 10.75,
+      "longitude": 106.85,
+      "cell_size_degrees": 0.1
+    },
+    {
+      "cell_id": "om_108_1065",
+      "latitude": 10.85,
+      "longitude": 106.55,
+      "cell_size_degrees": 0.1
+    },
+    {
+      "cell_id": "om_108_1066",
+      "latitude": 10.85,
+      "longitude": 106.65,
+      "cell_size_degrees": 0.1
+    },
+    {
+      "cell_id": "om_108_1067",
+      "latitude": 10.85,
+      "longitude": 106.75,
+      "cell_size_degrees": 0.1
+    },
+    {
+      "cell_id": "om_108_1068",
+      "latitude": 10.85,
+      "longitude": 106.85,
+      "cell_size_degrees": 0.1
+    },
+    {
+      "cell_id": "om_109_1065",
+      "latitude": 10.95,
+      "longitude": 106.55,
+      "cell_size_degrees": 0.1
+    },
+    {
+      "cell_id": "om_109_1066",
+      "latitude": 10.95,
+      "longitude": 106.65,
+      "cell_size_degrees": 0.1
+    },
+    {
+      "cell_id": "om_109_1067",
+      "latitude": 10.95,
+      "longitude": 106.75,
+      "cell_size_degrees": 0.1
+    },
+    {
+      "cell_id": "om_109_1068",
+      "latitude": 10.95,
+      "longitude": 106.85,
+      "cell_size_degrees": 0.1
+    }
+  ],
+  "assignments": [
+    {
+      "query_point_id": "bt_01:road_point_candidate_01",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "bt_02:road_point_candidate_02",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "bt_03:road_point_candidate_03",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "bt_04:road_point_candidate_04",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "bt_05:road_point_candidate_05",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "bt_06:road_point_candidate_06",
+      "cell_id": "om_107_1067"
+    },
+    {
+      "query_point_id": "bt_07:road_point_candidate_07",
+      "cell_id": "om_107_1067"
+    },
+    {
+      "query_point_id": "bt_08:road_point_candidate_08",
+      "cell_id": "om_107_1067"
+    },
+    {
+      "query_point_id": "bt_09:road_point_candidate_09",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "bt_10:road_point_candidate_10",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "bt_11:road_point_candidate_11",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "bt_12:road_point_candidate_12",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "bt_13:road_point_candidate_13",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "bt_14:road_point_candidate_14",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "bt_15:road_point_candidate_15",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "te1_01:road_point",
+      "cell_id": "om_107_1067"
+    },
+    {
+      "query_point_id": "te1_02:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "te1_03:road_point",
+      "cell_id": "om_107_1067"
+    },
+    {
+      "query_point_id": "te1_04:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "te1_05:road_point",
+      "cell_id": "om_107_1067"
+    },
+    {
+      "query_point_id": "te1_06:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "te1_07:road_point",
+      "cell_id": "om_107_1067"
+    },
+    {
+      "query_point_id": "te1_08:road_point",
+      "cell_id": "om_106_1068"
+    },
+    {
+      "query_point_id": "te1_09:road_point",
+      "cell_id": "om_109_1065"
+    },
+    {
+      "query_point_id": "te1_10:road_point",
+      "cell_id": "om_109_1068"
+    },
+    {
+      "query_point_id": "te1_11:road_point",
+      "cell_id": "om_106_1065"
+    },
+    {
+      "query_point_id": "te1_12:road_point",
+      "cell_id": "om_108_1066"
+    },
+    {
+      "query_point_id": "te1_13:road_point",
+      "cell_id": "om_107_1068"
+    },
+    {
+      "query_point_id": "te1_14:road_point",
+      "cell_id": "om_109_1067"
+    },
+    {
+      "query_point_id": "te1_15:road_point",
+      "cell_id": "om_107_1065"
+    },
+    {
+      "query_point_id": "te2_01:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "te2_02:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "te2_03:road_point",
+      "cell_id": "om_108_1067"
+    },
+    {
+      "query_point_id": "te2_04:road_point",
+      "cell_id": "om_106_1065"
+    },
+    {
+      "query_point_id": "te2_05:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "te2_06:road_point",
+      "cell_id": "om_108_1066"
+    },
+    {
+      "query_point_id": "te2_07:road_point",
+      "cell_id": "om_109_1068"
+    },
+    {
+      "query_point_id": "te2_08:road_point",
+      "cell_id": "om_107_1068"
+    },
+    {
+      "query_point_id": "te2_09:road_point",
+      "cell_id": "om_107_1067"
+    },
+    {
+      "query_point_id": "te2_10:road_point",
+      "cell_id": "om_108_1066"
+    },
+    {
+      "query_point_id": "te2_11:road_point",
+      "cell_id": "om_109_1067"
+    },
+    {
+      "query_point_id": "te2_12:road_point",
+      "cell_id": "om_107_1065"
+    },
+    {
+      "query_point_id": "te2_13:road_point",
+      "cell_id": "om_108_1065"
+    },
+    {
+      "query_point_id": "te2_14:road_point",
+      "cell_id": "om_107_1065"
+    },
+    {
+      "query_point_id": "te2_15:road_point",
+      "cell_id": "om_108_1068"
+    },
+    {
+      "query_point_id": "te3_01:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "te3_02:road_point",
+      "cell_id": "om_107_1067"
+    },
+    {
+      "query_point_id": "te3_03:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "te3_04:road_point",
+      "cell_id": "om_107_1067"
+    },
+    {
+      "query_point_id": "te3_05:road_point",
+      "cell_id": "om_108_1068"
+    },
+    {
+      "query_point_id": "te3_06:road_point",
+      "cell_id": "om_109_1066"
+    },
+    {
+      "query_point_id": "te3_07:road_point",
+      "cell_id": "om_109_1067"
+    },
+    {
+      "query_point_id": "te3_08:road_point",
+      "cell_id": "om_107_1068"
+    },
+    {
+      "query_point_id": "te3_09:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "te3_10:road_point",
+      "cell_id": "om_109_1068"
+    },
+    {
+      "query_point_id": "te3_11:road_point",
+      "cell_id": "om_107_1067"
+    },
+    {
+      "query_point_id": "te3_12:road_point",
+      "cell_id": "om_108_1067"
+    },
+    {
+      "query_point_id": "te3_13:road_point",
+      "cell_id": "om_107_1067"
+    },
+    {
+      "query_point_id": "te3_14:road_point",
+      "cell_id": "om_107_1068"
+    },
+    {
+      "query_point_id": "te3_15:road_point",
+      "cell_id": "om_108_1067"
+    },
+    {
+      "query_point_id": "tf_01:road_point",
+      "cell_id": "om_107_1067"
+    },
+    {
+      "query_point_id": "tf_02:road_point",
+      "cell_id": "om_109_1065"
+    },
+    {
+      "query_point_id": "tf_03:road_point",
+      "cell_id": "om_108_1068"
+    },
+    {
+      "query_point_id": "tf_04:road_point",
+      "cell_id": "om_106_1065"
+    },
+    {
+      "query_point_id": "tf_05:road_point",
+      "cell_id": "om_107_1068"
+    },
+    {
+      "query_point_id": "tf_06:road_point",
+      "cell_id": "om_108_1067"
+    },
+    {
+      "query_point_id": "tf_07:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "tf_08:road_point",
+      "cell_id": "om_108_1068"
+    },
+    {
+      "query_point_id": "tf_09:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "tf_10:road_point",
+      "cell_id": "om_107_1067"
+    },
+    {
+      "query_point_id": "tf_11:road_point",
+      "cell_id": "om_108_1066"
+    },
+    {
+      "query_point_id": "tf_12:road_point",
+      "cell_id": "om_108_1066"
+    },
+    {
+      "query_point_id": "tf_13:road_point",
+      "cell_id": "om_106_1067"
+    },
+    {
+      "query_point_id": "tf_14:road_point",
+      "cell_id": "om_106_1066"
+    },
+    {
+      "query_point_id": "tf_15:road_point",
+      "cell_id": "om_108_1067"
+    },
+    {
+      "query_point_id": "traffic_01:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "traffic_02:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "traffic_03:road_point",
+      "cell_id": "om_108_1067"
+    },
+    {
+      "query_point_id": "traffic_04:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "traffic_05:road_point",
+      "cell_id": "om_108_1066"
+    },
+    {
+      "query_point_id": "traffic_06:road_point",
+      "cell_id": "om_108_1066"
+    },
+    {
+      "query_point_id": "traffic_07:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "traffic_08:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "traffic_09:road_point",
+      "cell_id": "om_107_1067"
+    },
+    {
+      "query_point_id": "traffic_10:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "traffic_11:road_point",
+      "cell_id": "om_107_1066"
+    },
+    {
+      "query_point_id": "traffic_12:road_point",
+      "cell_id": "om_108_1066"
+    },
+    {
+      "query_point_id": "traffic_13:road_point",
+      "cell_id": "om_108_1067"
+    },
+    {
+      "query_point_id": "traffic_14:road_point",
+      "cell_id": "om_106_1067"
+    },
+    {
+      "query_point_id": "traffic_15:road_point",
+      "cell_id": "om_107_1066"
+    }
+  ],
+  "note": "Request aggregation cells, not exact Open-Meteo model grid. Returned grid coordinates are preserved separately."
+}

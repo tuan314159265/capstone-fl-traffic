@@ -39,7 +39,7 @@ cho dashboard, không thay thế database nguồn.
 - Trạng thái thông thoáng/chậm/ùn tắc là heuristic theo tỷ lệ tốc độ hiện tại /
   tốc độ thông thoáng (ngưỡng 0.8 và 0.5), không phải nhãn ùn tắc chuẩn.
 
-## Hai tài khoản TomTom
+## Các nhóm tài khoản TomTom
 
 `infra/aws/collection_groups.json` gán cố định mỗi nhóm cho một biến môi trường:
 
@@ -47,6 +47,13 @@ cho dashboard, không thay thế database nguồn.
 | --- | --- | --- | --- |
 | Bến Thành | 15 | `API_TOMTOM` | `request-budget.json` |
 | Mở rộng TP.HCM | 15 | `API_TOMTOM_TRAFFIC` | `request-budget-traffic.json` |
+| Mở rộng rải vùng (từ 03/11) | 15 | `API_TOMTOM_TRAFFIC_FLOW` | `request-budget-flow.json` |
+
+Ngày 03/11 đã thêm `tf_01`–`tf_15`: 15/15 điểm có bản ghi đầu tiên và đã được
+đồng bộ vào snapshot web. Tổng cấu hình là **45 điểm truy vấn**. Nhóm mới có
+`collection_group=traffic_flow`; các con số 30 điểm/22 đoạn trong phần dưới là
+trạng thái đợt triển khai hai nhóm trước đó. Node mới chưa mặc định đủ cửa sổ
+train/validation/test; benchmark cũ giữ nguyên snapshot của nó.
 
 Nhóm Bến Thành tiếp tục dùng các node ID và counter cũ. Nhóm mới có ID
 `traffic_01` đến `traffic_15`; 15 geometry hash khác nhau đã được kiểm tra bằng API
@@ -109,3 +116,7 @@ bridge đang chạy; khi cập nhật website, dùng lại Site ID và quyền x
 
 EC2 vẫn có lịch tự dừng ngày 23/11/2026. Nếu EC2 dừng hoặc nguồn bị gián đoạn,
 web vẫn giữ snapshot cuối và báo độ cũ của dữ liệu.
+
+Tab **Database** trên web AWS đọc trực tiếp schema và top 10 của 14 bảng/1 view,
+qua role chỉ đọc và đăng nhập hiện tại. Lệnh xem từ laptop, SQL mẫu và cách deploy:
+[Live Database Explorer](18_LIVE_DATABASE_EXPLORER.md).

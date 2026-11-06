@@ -1,0 +1,317 @@
+[
+  {
+    "intersection_id": "te1_01",
+    "name": "HCMC bổ sung D01",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.769722544856029,
+    "longitude": 106.70791316843227,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "extra_1",
+      "credential_env": "API_TOMTOM_2",
+      "initial_segment_key": "0ea75d1ff7deb9353261a0a6358c696e75bd77a43f7d707499b86b7933e040bb",
+      "coverage_checked_at": "2026-11-05T11:34:42.048513+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Position on returned TomTom road rechecked; road name unverified",
+      "candidate_source": "osm",
+      "osm_candidate_edge": "f0ec41174c0cacb8e46136d6bf363d7b7cffd8c7c0c746499d8b8909c9c57ebb"
+    }
+  },
+  {
+    "intersection_id": "te1_02",
+    "name": "HCMC bổ sung D02",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.767790482080562,
+    "longitude": 106.69934062893367,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "extra_1",
+      "credential_env": "API_TOMTOM_2",
+      "initial_segment_key": "f5bf036f4040c02eb22ecfd38a945410f4c8f52868e9ca7246ba039a8d3bde78",
+      "coverage_checked_at": "2026-11-05T11:34:43.838084+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Position on returned TomTom road rechecked; road name unverified",
+      "candidate_source": "osm",
+      "osm_candidate_edge": "b65d0bfeb81df27f22c5c4a85f35a24310ab946b03fd33b6d2dd3403e82e71c7"
+    }
+  },
+  {
+    "intersection_id": "te1_03",
+    "name": "HCMC bổ sung D03",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.768052172887662,
+    "longitude": 106.70296803812364,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "extra_1",
+      "credential_env": "API_TOMTOM_2",
+      "initial_segment_key": "cd9a37c2828471152c2bffc50ebee6f81bf05419fbb9302052a11245a2fa4cc5",
+      "coverage_checked_at": "2026-11-05T11:34:47.052408+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Position on returned TomTom road rechecked; road name unverified",
+      "candidate_source": "osm",
+      "osm_candidate_edge": "4d3810d090e485f9e9188c2374b95cf075b860245033a9a4bcb5256db030ec82"
+    }
+  },
+  {
+    "intersection_id": "te1_04",
+    "name": "HCMC bổ sung D04",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.769569145500634,
+    "longitude": 106.6962691772798,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "extra_1",
+      "credential_env": "API_TOMTOM_2",
+      "initial_segment_key": "2dc5ed546a1ed082834dacea9dcfd1caf6d7891a8468e712d6ba31f5de608d75",
+      "coverage_checked_at": "2026-11-05T11:34:49.987940+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Position on returned TomTom road rechecked; road name unverified",
+      "candidate_source": "osm",
+      "osm_candidate_edge": "d385422c5177e975616cf9ef73ec888fbd2fef657b0ee11a90942873e4e6c159"
+    }
+  },
+  {
+    "intersection_id": "te1_05",
+    "name": "HCMC bổ sung D05",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.773291798251538,
+    "longitude": 106.70423130763491,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "extra_1",
+      "credential_env": "API_TOMTOM_2",
+      "initial_segment_key": "5566fce9b515aeb1d097840b117bc49380421d4dcf6b3ea0e27e9eb97704cf2f",
+      "coverage_checked_at": "2026-11-05T11:34:55.373571+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Position on returned TomTom road rechecked; road name unverified",
+      "candidate_source": "osm",
+      "osm_candidate_edge": "73d26ccd5fe4352c3f31e896d73f336e3a735c77d38ecfcd5433086b21795056"
+    }
+  },
+  {
+    "intersection_id": "te1_06",
+    "name": "HCMC bổ sung D06",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.769517212579913,
+    "longitude": 106.69256567909726,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "extra_1",
+      "credential_env": "API_TOMTOM_2",
+      "initial_segment_key": "9adffb5b770f4527255b2c7145f12f111e6eff1ec6f573fad1609fe3debd43ca",
+      "coverage_checked_at": "2026-11-05T11:34:57.225787+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Position on returned TomTom road rechecked; road name unverified",
+      "candidate_source": "osm",
+      "osm_candidate_edge": "33cd00574b065ed626f30ff7447b0e96c59be9cb11f3d1f528a9f3d107528d97"
+    }
+  },
+  {
+    "intersection_id": "te1_07",
+    "name": "HCMC bổ sung D07",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.773717843419405,
+    "longitude": 106.70128383123648,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "extra_1",
+      "credential_env": "API_TOMTOM_2",
+      "initial_segment_key": "1138e7c964e52c9991c9f0d0fe326fa29f5987cfbca9def396c1a36fd62cbef2",
+      "coverage_checked_at": "2026-11-05T11:34:59.869149+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Position on returned TomTom road rechecked; road name unverified",
+      "candidate_source": "osm",
+      "osm_candidate_edge": "1b81a0606d4fcdfbb775b3725ef2e91119fc8f3c971d813c75aedcd1b9d17395"
+    }
+  },
+  {
+    "intersection_id": "te1_08",
+    "name": "HCMC bổ sung D08",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.673671054232562,
+    "longitude": 106.80671123884312,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "extra_1",
+      "credential_env": "API_TOMTOM_2",
+      "initial_segment_key": "9a986755025b75ecb8df5e7c4062b9cf4fd935a239fe9e99195860c0f20b5b53",
+      "coverage_checked_at": "2026-11-05T11:35:02.553475+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Position on returned TomTom road rechecked; road name unverified",
+      "candidate_source": "metro_grid",
+      "osm_candidate_edge": null
+    }
+  },
+  {
+    "intersection_id": "te1_09",
+    "name": "HCMC bổ sung D09",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.934047010942342,
+    "longitude": 106.55082237627545,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "extra_1",
+      "credential_env": "API_TOMTOM_2",
+      "initial_segment_key": "c11c1e8770e5345cfa143d9b0b3082870b3df5e6b26ce60e584f2a354b40070a",
+      "coverage_checked_at": "2026-11-05T11:35:04.393502+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Position on returned TomTom road rechecked; road name unverified",
+      "candidate_source": "metro_grid",
+      "osm_candidate_edge": null
+    }
+  },
+  {
+    "intersection_id": "te1_10",
+    "name": "HCMC bổ sung D10",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.926506844717112,
+    "longitude": 106.83555809940107,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "extra_1",
+      "credential_env": "API_TOMTOM_2",
+      "initial_segment_key": "4c0f3f7dedf54ae2d8e015f96dec5dc9aabc35b96a32814a871b75d29b20f57c",
+      "coverage_checked_at": "2026-11-05T11:35:06.134122+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Position on returned TomTom road rechecked; road name unverified",
+      "candidate_source": "metro_grid",
+      "osm_candidate_edge": null
+    }
+  },
+  {
+    "intersection_id": "te1_11",
+    "name": "HCMC bổ sung D11",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.684689951401065,
+    "longitude": 106.55150838600643,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "extra_1",
+      "credential_env": "API_TOMTOM_2",
+      "initial_segment_key": "7350d06d2553a4c655ce37864edea48cfb2e38382a20cc9f12ba1ca5aaa6224e",
+      "coverage_checked_at": "2026-11-05T11:35:07.854465+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Position on returned TomTom road rechecked; road name unverified",
+      "candidate_source": "metro_grid",
+      "osm_candidate_edge": null
+    }
+  },
+  {
+    "intersection_id": "te1_12",
+    "name": "HCMC bổ sung D12",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.823990682345656,
+    "longitude": 106.68630338039151,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "extra_1",
+      "credential_env": "API_TOMTOM_2",
+      "initial_segment_key": "8f00b13613c00ee9cb7c2df6420f011fb3dfe122fb86a44939c52817715c15b5",
+      "coverage_checked_at": "2026-11-05T11:35:09.688141+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Position on returned TomTom road rechecked; road name unverified",
+      "candidate_source": "metro_grid",
+      "osm_candidate_edge": null
+    }
+  },
+  {
+    "intersection_id": "te1_13",
+    "name": "HCMC bổ sung D13",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.786372701577521,
+    "longitude": 106.84478621925577,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "extra_1",
+      "credential_env": "API_TOMTOM_2",
+      "initial_segment_key": "10315718bd899bd38ed8ed5f2c6c32728ceee15c7780570b9636be0681cd5855",
+      "coverage_checked_at": "2026-11-05T11:35:11.560788+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Position on returned TomTom road rechecked; road name unverified",
+      "candidate_source": "metro_grid",
+      "osm_candidate_edge": null
+    }
+  },
+  {
+    "intersection_id": "te1_14",
+    "name": "HCMC bổ sung D14",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.932720706827006,
+    "longitude": 106.71073268128595,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "extra_1",
+      "credential_env": "API_TOMTOM_2",
+      "initial_segment_key": "78a07c06ae5aafa54ea2a56739a099a9a5ab6a71fbb25c4badd4fb4a9b0982cc",
+      "coverage_checked_at": "2026-11-05T11:35:13.303054+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Position on returned TomTom road rechecked; road name unverified",
+      "candidate_source": "metro_grid",
+      "osm_candidate_edge": null
+    }
+  },
+  {
+    "intersection_id": "te1_15",
+    "name": "HCMC bổ sung D15",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.794917213149118,
+    "longitude": 106.59642779271836,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "extra_1",
+      "credential_env": "API_TOMTOM_2",
+      "initial_segment_key": "bcc18bae4b1c24c691098c93c484baa206a10329e027c834030ed716184287b3",
+      "coverage_checked_at": "2026-11-05T11:35:16.963691+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Position on returned TomTom road rechecked; road name unverified",
+      "candidate_source": "metro_grid",
+      "osm_candidate_edge": null
+    }
+  }
+]

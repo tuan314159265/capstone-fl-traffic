@@ -65,7 +65,8 @@ https://HOST {
     with tarfile.open(archive,'w:gz') as bundle:
         for path in sorted(args.static_dir.rglob('*')):
             if path.is_file():bundle.add(path,arcname='web/static/'+str(path.relative_to(args.static_dir)))
-        for name in ['infra/aws/compose.web.yml','infra/aws/compose.dashboard.yml','dashboard/sync_site.py',
+        for name in ['infra/aws/compose.web.yml','infra/aws/compose.dashboard.yml','infra/aws/Dockerfile.dashboard',
+                     'dashboard/sync_site.py','dashboard/database_browser.py',
                      'infra/aws/Dockerfile.web-auth','dashboard/auth_server.py']:
             bundle.add(ROOT/name,arcname=name)
         bundle.add(ROOT/'dashboard/auth',arcname='dashboard/auth')

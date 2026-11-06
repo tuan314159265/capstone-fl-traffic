@@ -6,6 +6,8 @@ services:
     container_name: capstone-traffic-web-auth
     restart: unless-stopped
     user: "1000:1000"
+    environment:
+      DATABASE_BROWSER_URL: http://dashboard_sync:8081
     volumes:
       - /opt/capstone-traffic/web/auth.json:/config/auth.json:ro
       - /opt/capstone-traffic/web/static:/srv:ro

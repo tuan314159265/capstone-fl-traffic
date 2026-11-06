@@ -1,0 +1,287 @@
+[
+  {
+    "intersection_id": "tf_01",
+    "name": "HCMC flow cohort point 01",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.738998929598994,
+    "longitude": 106.70985137800378,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "traffic_flow",
+      "credential_env": "API_TOMTOM_TRAFFIC_FLOW",
+      "initial_segment_key": "426cd7941ba19822506c2b558cefeba9b22a87144f22e829e38a7504dfcf572a",
+      "coverage_checked_at": "2026-11-03T03:50:20.427669+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Point positioned on returned road geometry and rechecked; road name unverified"
+    }
+  },
+  {
+    "intersection_id": "tf_02",
+    "name": "HCMC flow cohort point 02",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.907332226383085,
+    "longitude": 106.57069154730337,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "traffic_flow",
+      "credential_env": "API_TOMTOM_TRAFFIC_FLOW",
+      "initial_segment_key": "c852af5c23744daa7fc5bd8164aab2e959bb327c71e245bbfbd749c49ea022fb",
+      "coverage_checked_at": "2026-11-03T03:50:21.670299+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Point positioned on returned road geometry and rechecked; road name unverified"
+    }
+  },
+  {
+    "intersection_id": "tf_03",
+    "name": "HCMC flow cohort point 03",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.898534267262406,
+    "longitude": 106.80958088329669,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "traffic_flow",
+      "credential_env": "API_TOMTOM_TRAFFIC_FLOW",
+      "initial_segment_key": "38fdce750e7867a24b7c06573fc0cd4d35a7d4dacddf59b0bd075a68d6c5a0f9",
+      "coverage_checked_at": "2026-11-03T03:50:23.146895+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Point positioned on returned road geometry and rechecked; road name unverified"
+    }
+  },
+  {
+    "intersection_id": "tf_04",
+    "name": "HCMC flow cohort point 04",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.697712379892582,
+    "longitude": 106.57001311438492,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "traffic_flow",
+      "credential_env": "API_TOMTOM_TRAFFIC_FLOW",
+      "initial_segment_key": "fb2d7492f8c4d36636de772cba20e617c0033b9ca37f49c857f0d8e50fd97344",
+      "coverage_checked_at": "2026-11-03T03:50:24.635941+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Point positioned on returned road geometry and rechecked; road name unverified"
+    }
+  },
+  {
+    "intersection_id": "tf_05",
+    "name": "HCMC flow cohort point 05",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.703069451799081,
+    "longitude": 106.81816397393544,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "traffic_flow",
+      "credential_env": "API_TOMTOM_TRAFFIC_FLOW",
+      "initial_segment_key": "71c584a0b8ac0453912ce687f06225b197f3ad504edf1170f7057247d7ac7586",
+      "coverage_checked_at": "2026-11-03T03:50:26.080537+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Point positioned on returned road geometry and rechecked; road name unverified"
+    }
+  },
+  {
+    "intersection_id": "tf_06",
+    "name": "HCMC flow cohort point 06",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.85882261172783,
+    "longitude": 106.71003078941749,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "traffic_flow",
+      "credential_env": "API_TOMTOM_TRAFFIC_FLOW",
+      "initial_segment_key": "2322c443d599605fadc208b1f101385054f585a9cad2c6de6c48ac3f235fbe70",
+      "coverage_checked_at": "2026-11-03T03:50:27.592803+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Point positioned on returned road geometry and rechecked; road name unverified"
+    }
+  },
+  {
+    "intersection_id": "tf_07",
+    "name": "HCMC flow cohort point 07",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.770534579336278,
+    "longitude": 106.61496045122362,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "traffic_flow",
+      "credential_env": "API_TOMTOM_TRAFFIC_FLOW",
+      "initial_segment_key": "37f3f5217f6def430dea21613b61d86ed630fdd401fa1857c1b19d6d84dd88ea",
+      "coverage_checked_at": "2026-11-03T03:50:29.140386+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Point positioned on returned road geometry and rechecked; road name unverified"
+    }
+  },
+  {
+    "intersection_id": "tf_08",
+    "name": "HCMC flow cohort point 08",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.829008277263647,
+    "longitude": 106.8033636253895,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "traffic_flow",
+      "credential_env": "API_TOMTOM_TRAFFIC_FLOW",
+      "initial_segment_key": "4784ffcbfa975312bc580fd84f1c9cfe1c18a2c4321acb486222fb8dbd8e9fb2",
+      "coverage_checked_at": "2026-11-03T03:50:30.500867+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Point positioned on returned road geometry and rechecked; road name unverified"
+    }
+  },
+  {
+    "intersection_id": "tf_09",
+    "name": "HCMC flow cohort point 09",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.700770080098337,
+    "longitude": 106.65431136881162,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "traffic_flow",
+      "credential_env": "API_TOMTOM_TRAFFIC_FLOW",
+      "initial_segment_key": "11c3b085457b17a94bfdaaf95624edb3a85caf24c64eea79dcc258b0f2ee2291",
+      "coverage_checked_at": "2026-11-03T03:50:32.009706+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Point positioned on returned road geometry and rechecked; road name unverified"
+    }
+  },
+  {
+    "intersection_id": "tf_10",
+    "name": "HCMC flow cohort point 10",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.781294847170324,
+    "longitude": 106.76162255539634,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "traffic_flow",
+      "credential_env": "API_TOMTOM_TRAFFIC_FLOW",
+      "initial_segment_key": "49bfcfbed61032014f059fb3cfc4e4a1a2e6f728960f5957159e8045448d5582",
+      "coverage_checked_at": "2026-11-03T03:50:33.637590+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Point positioned on returned road geometry and rechecked; road name unverified"
+    }
+  },
+  {
+    "intersection_id": "tf_11",
+    "name": "HCMC flow cohort point 11",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.825178359433016,
+    "longitude": 106.65781615456984,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "traffic_flow",
+      "credential_env": "API_TOMTOM_TRAFFIC_FLOW",
+      "initial_segment_key": "e43082d7c22ce5141f4c841186469cf359cc1c5dd87093d187c626fff1d22f78",
+      "coverage_checked_at": "2026-11-03T03:50:36.003295+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Point positioned on returned road geometry and rechecked; road name unverified"
+    }
+  },
+  {
+    "intersection_id": "tf_12",
+    "name": "HCMC flow cohort point 12",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.859848880140316,
+    "longitude": 106.61023840623467,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "traffic_flow",
+      "credential_env": "API_TOMTOM_TRAFFIC_FLOW",
+      "initial_segment_key": "bf5036e414fd039efe7450451fed7ec54d1db56b1655742c5511e971e2d94846",
+      "coverage_checked_at": "2026-11-03T03:50:38.428260+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Point positioned on returned road geometry and rechecked; road name unverified"
+    }
+  },
+  {
+    "intersection_id": "tf_13",
+    "name": "HCMC flow cohort point 13",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.693322611165689,
+    "longitude": 106.74067351109227,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "traffic_flow",
+      "credential_env": "API_TOMTOM_TRAFFIC_FLOW",
+      "initial_segment_key": "d85061f15c55e2368c39a9dd82128a7e69d6142095c61fdafebac71c541e93b6",
+      "coverage_checked_at": "2026-11-03T03:50:39.668759+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Point positioned on returned road geometry and rechecked; road name unverified"
+    }
+  },
+  {
+    "intersection_id": "tf_14",
+    "name": "HCMC flow cohort point 14",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.694696263114583,
+    "longitude": 106.61148175087612,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "traffic_flow",
+      "credential_env": "API_TOMTOM_TRAFFIC_FLOW",
+      "initial_segment_key": "de09507dbebb61c5e1993b054cd849a6c754fd5ebb3c06be252ccff077a6591b",
+      "coverage_checked_at": "2026-11-03T03:50:40.939296+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Point positioned on returned road geometry and rechecked; road name unverified"
+    }
+  },
+  {
+    "intersection_id": "tf_15",
+    "name": "HCMC flow cohort point 15",
+    "city": "Ho Chi Minh City",
+    "country_code": "VN",
+    "latitude": 10.864261785676277,
+    "longitude": 106.75771342047912,
+    "approach_label": "road_point",
+    "assigned_provider": "tomtom",
+    "acquisition_mode": "flow_segment",
+    "provider_config": {
+      "collection_group": "traffic_flow",
+      "credential_env": "API_TOMTOM_TRAFFIC_FLOW",
+      "initial_segment_key": "5bf6c334f68acb49d8eef6f181f6e0526c1388dcbb0956ff73cb0772de9c3a87",
+      "coverage_checked_at": "2026-11-03T03:50:42.455036+00:00",
+      "initial_snap_distance_m": 0.0,
+      "coordinate_status": "Point positioned on returned road geometry and rechecked; road name unverified"
+    }
+  }
+]

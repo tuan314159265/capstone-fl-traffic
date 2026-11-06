@@ -22,6 +22,13 @@ DEFAULT_POINTS = ROOT / "data" / "sample_intersections.json"
 FLOW_URL = "https://api.tomtom.com/traffic/services/4/flowSegmentData/absolute/10/json"
 
 
+class TomTomAccessError(RuntimeError):
+    """A response requiring account review; the exception never contains the key."""
+    def __init__(self, status_code):
+        self.status_code = status_code
+        super().__init__(f'TomTom returned HTTP {status_code}')
+
+
 def load_env_file(path: Path = ROOT / ".env") -> None:
     """Load simple KEY=value entries without printing secrets or overriding env."""
     if not path.exists():
@@ -100,6 +107,8 @@ def fetch_flow(session: requests.Session, api_key: str, point: dict) -> tuple[di
     except requests.RequestException as exc:
         # Requests exceptions can include the full URL, including its API key.
         raise RuntimeError(f"TomTom request failed for sample {point['intersection_id']} ({type(exc).__name__})") from None
+    if response.status_code in (401, 403, 429):
+        raise TomTomAccessError(response.status_code)
     if response.status_code != 200:
         # Avoid printing request URLs: the key is passed as a query parameter.
         raise RuntimeError(f"TomTom returned HTTP {response.status_code} for sample {point['intersection_id']}")
@@ -213,6 +222,7 @@ def main() -> int:
         with requests.Session() as session:
             return fetch_flow(session, api_key, point)
 
+    access_status = None
     with ThreadPoolExecutor(max_workers=args.workers) as executor, psycopg.connect(database_url) as conn:
         register_sample_assignments(
             conn,
@@ -229,6 +239,8 @@ def main() -> int:
             # Requests run concurrently; a single DB connection writes results in point order.
             futures = [executor.submit(fetch_point, point) for point in tomtom_points]
             for point, future in zip(tomtom_points, futures):
+                if future.cancelled():
+                    continue
                 try:
                     flow, source_updated_at = future.result()
                     # Commit each point independently so one failed request or
@@ -236,12 +248,21 @@ def main() -> int:
                     with conn.transaction():
                         write_observation(conn, point, flow, source_updated_at)
                     saved += 1
+                except TomTomAccessError as exc:
+                    failed += 1
+                    access_status = exc.status_code
+                    # Already-running requests may finish; pending requests are cancelled.
+                    for pending in futures: pending.cancel()
+                    print(f"sample={point['intersection_id']} account_paused=HTTP_{access_status}", flush=True)
                 except (RuntimeError, ValueError, psycopg.Error, requests.RequestException) as exc:
                     failed += 1
                     # Exception types are safe; request/connection URLs may contain secrets.
                     print(f"sample={point['intersection_id']} failed={type(exc).__name__}", flush=True)
             cycles += 1
             print(f"cycle={cycles} observations={saved} failed={failed}", flush=True)
+            if access_status is not None:
+                # Docker propagates these distinct exit codes to the VM scheduler.
+                return {401:41,403:43,429:49}[access_status]
             if not saved:
                 return 1
             if args.interval_seconds <= 0 or (args.max_cycles and cycles >= args.max_cycles):

@@ -29,6 +29,9 @@ def collect_group(root, state_dir, group, environment):
     state_path = state_dir / filename
     state = json.loads(state_path.read_text()) if state_path.exists() else {}
     used = state.get(month, 0)
+    if state.get('_paused'):
+        print(f"group={group_id} paused: account requires review", flush=True)
+        return 0
     if used + requests > budget:
         print(f"group={group_id} monthly budget reached: month={month} reserved={used} limit={budget}", flush=True)
         return 0
@@ -48,6 +51,16 @@ def collect_group(root, state_dir, group, environment):
         "run", "--rm", "--no-deps", "collector", "--points", group["points"],
         "--workers", "4", "--max-cycles", "1",
     ], cwd=root, env=child_environment, check=False)
+    if result.returncode in (41,43,49):
+        # A 429 can mean rate limiting or quota exhaustion. Pause conservatively;
+        # only this group is affected, and no other account/key takes it over.
+        state['_paused'] = {'http_status':{41:401,43:403,49:429}[result.returncode],
+                            'since_utc':datetime.now(timezone.utc).isoformat(),
+                            'reason':'manual_account_review_required'}
+        temporary.write_text(json.dumps(state) + '\n')
+        temporary.chmod(0o600)
+        temporary.replace(state_path)
+        print(f"group={group_id} account paused until reviewed", flush=True)
     return result.returncode
 
 

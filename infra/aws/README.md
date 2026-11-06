@@ -75,8 +75,9 @@ API calls and does not consume its request budget. The initial migration of
 ## Collection and budget
 
 `capstone-collector.timer` runs at every UTC quarter-hour. Each invocation runs
-two fixed groups sequentially: 15 Ben Thanh points with `API_TOMTOM`, and 15
-additional HCMC points with `API_TOMTOM_TRAFFIC`. Requests within a group use four
+three fixed groups sequentially: 15 Ben Thanh points with `API_TOMTOM`, 15
+additional HCMC points with `API_TOMTOM_TRAFFIC`, and 15 spread HCMC points
+(`tf_01`–`tf_15`) with `API_TOMTOM_TRAFFIC_FLOW`. Requests within a group use four
 workers. Group definitions are in `collection_groups.json`. A failed
 invocation is retried at the next quarter-hour; requests are not retried in a
 tight restart loop. Points commit independently so one bad point does not discard
@@ -97,6 +98,16 @@ counter. The second group has an independent counter in
 22 initial coverage probes exactly once. The original counter is preserved.
 Verify actual allowance/reset dates in each account dashboard before
 increasing the limit. A 40-minute cadence needs about 16,200 requests/30 days.
+
+The third group was deployed on 2026-11-03 via `deploy_flow_group_ssm.py`:
+15/15 first observations were inserted, and the web snapshot published 45 active
+query points. Its independent counter is `request-budget-flow.json`, configured
+by `TOMTOM_FLOW_MONTHLY_REQUEST_BUDGET` (18,000 by default). The 77 coverage probe
+attempts were accounted before the first 15-point cycle, for 92 initial reserved
+requests. Probe receipt counts make subsequent deployment idempotent. The new
+key is encrypted with a temporary RSA public key before SSM transfer; plaintext
+credentials are not embedded in SSM command history. Existing budgets, cadence,
+collection expiry and training schedule are preserved.
 
 To change budget, edit the private server `.env`. To change cadence, edit
 `/etc/systemd/system/capstone-collector.timer` and run `systemctl daemon-reload`

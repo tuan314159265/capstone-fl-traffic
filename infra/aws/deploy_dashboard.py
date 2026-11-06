@@ -58,12 +58,12 @@ def main():
     GRANT CONNECT ON DATABASE capstone_traffic TO traffic_dashboard;
     GRANT USAGE ON SCHEMA public TO traffic_dashboard;
     GRANT SELECT ON sample_intersections, sample_query_points, data_source_assignments,
-      road_segments, traffic_observations TO traffic_dashboard;
+      road_segments, traffic_observations, provider_events TO traffic_dashboard;
     """
     subprocess.run(ssh+["cd /opt/capstone-traffic && sudo docker compose exec -T db psql -X -q -v ON_ERROR_STOP=1 -U capstone -d capstone_traffic"], input=sql, text=True, check=True)
     archive = STATE / "dashboard-source.tar.gz"
     with tarfile.open(archive,"w:gz") as bundle:
-        for name in ["dashboard/sync_site.py", "infra/aws/Dockerfile.dashboard", "infra/aws/compose.dashboard.yml", ".dockerignore"]:
+        for name in ["dashboard/sync_site.py", "dashboard/database_browser.py", "infra/aws/Dockerfile.dashboard", "infra/aws/compose.dashboard.yml", ".dockerignore"]:
             bundle.add(ROOT/name, arcname=name)
     subprocess.run(["scp",*ssh[1:-1],str(archive),f"ubuntu@{host}:/tmp/dashboard-source.tar.gz"],check=True)
     subprocess.run(ssh+["tar -xzf /tmp/dashboard-source.tar.gz -C /opt/capstone-traffic"],check=True)

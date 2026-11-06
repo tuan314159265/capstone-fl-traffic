@@ -1,0 +1,543 @@
+{
+  "created_at": "2026-11-05T09:16:34.072250+00:00",
+  "activation_status": "superseded_by_validated_sample_files",
+  "source": "OpenStreetMap cached road reference",
+  "osm_snapshot_id": "722bceadf54e0c90b09df0cd77eb64772b44ab1e782a7511560826c9e4475486",
+  "osm_fetched_at": "2026-11-02T08:34:07.578110+00:00",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "ODbL 1.0",
+  "points": 45,
+  "groups": [
+    {
+      "id": "extra_1",
+      "key_env": "API_TOMTOM_EXTRA_1",
+      "budget_env": "TOMTOM_EXTRA_1_MONTHLY_REQUEST_BUDGET",
+      "budget_state": "request-budget-extra-1.json",
+      "points": [
+        {
+          "planned_id": "te1_01",
+          "latitude": 10.7697023,
+          "longitude": 106.7079169,
+          "osm_edge_key": "f0ec41174c0cacb8e46136d6bf363d7b7cffd8c7c0c746499d8b8909c9c57ebb",
+          "osm_name": "Hầm Sông Sài Gòn",
+          "highway": "primary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te1_02",
+          "latitude": 10.7674822,
+          "longitude": 106.6989167,
+          "osm_edge_key": "b65d0bfeb81df27f22c5c4a85f35a24310ab946b03fd33b6d2dd3403e82e71c7",
+          "osm_name": "Hẻm 165 Nguyễn Thái Bình",
+          "highway": "residential",
+          "oneway": false,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te1_03",
+          "latitude": 10.7782475,
+          "longitude": 106.7044721,
+          "osm_edge_key": "1d02966cf8989bf146525471bc69f8ebac45c405f38ade32cc0057ea04ccb820",
+          "osm_name": "Cao Bá Quát",
+          "highway": "residential",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te1_04",
+          "latitude": 10.7680526,
+          "longitude": 106.7029677,
+          "osm_edge_key": "4d3810d090e485f9e9188c2374b95cf075b860245033a9a4bcb5256db030ec82",
+          "osm_name": "Võ Văn Kiệt",
+          "highway": "primary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te1_05",
+          "latitude": 10.7743671,
+          "longitude": 106.6992952,
+          "osm_edge_key": "e2ecc989e9f34d6006c2a2ae9dfbd779ef3271b82e333ada044ffb80c0b41da1",
+          "osm_name": "Lê Thánh Tôn",
+          "highway": "tertiary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te1_06",
+          "latitude": 10.7695755,
+          "longitude": 106.6962833,
+          "osm_edge_key": "d385422c5177e975616cf9ef73ec888fbd2fef657b0ee11a90942873e4e6c159",
+          "osm_name": "Yersin",
+          "highway": "secondary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te1_07",
+          "latitude": 10.7763094,
+          "longitude": 106.6975281,
+          "osm_edge_key": "44a4a1f22909fd42ca1a32488ed84b9edcd65cf249a9c2a69b71fdc41fca7ff3",
+          "osm_name": "Nguyễn Du",
+          "highway": "tertiary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te1_08",
+          "latitude": 10.7785773,
+          "longitude": 106.7016067,
+          "osm_edge_key": "9c948e5ede457e89181a3bd537d0a77031bdb292728168a7104cc24a39d91f7b",
+          "osm_name": "Lý Tự Trọng",
+          "highway": "tertiary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te1_09",
+          "latitude": 10.7676684,
+          "longitude": 106.7009976,
+          "osm_edge_key": "daf65720d7a4f6fa5342acdf9e57b940116ffdec1ee66f6f2b2fa7c43c8e62aa",
+          "osm_name": "Phó Đức Chính",
+          "highway": "tertiary",
+          "oneway": false,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te1_10",
+          "latitude": 10.7725218,
+          "longitude": 106.6973621,
+          "osm_edge_key": "b43444e3a364ae8f4763e4a2e221a805fd5dee97cd9f60a90d6bafe1fa5f0e8a",
+          "osm_name": "Phan Chu Trinh",
+          "highway": "residential",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te1_11",
+          "latitude": 10.7733066,
+          "longitude": 106.704245,
+          "osm_edge_key": "73d26ccd5fe4352c3f31e896d73f336e3a735c77d38ecfcd5433086b21795056",
+          "osm_name": "Nguyễn Huệ",
+          "highway": "tertiary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te1_12",
+          "latitude": 10.7700091,
+          "longitude": 106.6923627,
+          "osm_edge_key": "33cd00574b065ed626f30ff7447b0e96c59be9cb11f3d1f528a9f3d107528d97",
+          "osm_name": "Nguyễn Văn Tráng",
+          "highway": "residential",
+          "oneway": false,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te1_13",
+          "latitude": 10.7732885,
+          "longitude": 106.6940157,
+          "osm_edge_key": "89612475742569e46e9f6dabaab3fd22b6886107e662f550b35c94abfdfa6603",
+          "osm_name": "Nguyễn Du",
+          "highway": "tertiary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te1_14",
+          "latitude": 10.7737106,
+          "longitude": 106.7012669,
+          "osm_edge_key": "1b81a0606d4fcdfbb775b3725ef2e91119fc8f3c971d813c75aedcd1b9d17395",
+          "osm_name": "Pasteur",
+          "highway": "secondary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te1_15",
+          "latitude": 10.7750745,
+          "longitude": 106.7006839,
+          "osm_edge_key": "170abaaac8ad77b29bf0c0986fcc97f68fe9f42ebe306bc4adfd5e3a01b48340",
+          "osm_name": "Pasteur",
+          "highway": "secondary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        }
+      ]
+    },
+    {
+      "id": "extra_2",
+      "key_env": "API_TOMTOM_EXTRA_2",
+      "budget_env": "TOMTOM_EXTRA_2_MONTHLY_REQUEST_BUDGET",
+      "budget_state": "request-budget-extra-2.json",
+      "points": [
+        {
+          "planned_id": "te2_01",
+          "latitude": 10.7709876,
+          "longitude": 106.6902296,
+          "osm_edge_key": "1cb67f39023fea4067a4511159370f5576f134b3c79f1fb4578cd0f81a39bbdb",
+          "osm_name": "Lê Thị Riêng",
+          "highway": "tertiary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te2_02",
+          "latitude": 10.772573,
+          "longitude": 106.7022505,
+          "osm_edge_key": "846f395ac1327527157c10127b23caaa7edeff3ab27049a340c0a3f47374b6bf",
+          "osm_name": "Huỳnh Thúc Kháng",
+          "highway": "residential",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te2_03",
+          "latitude": 10.7779681,
+          "longitude": 106.6934977,
+          "osm_edge_key": "18c62a42e91ad5d70b089d879aa604b8fafffa0b78ea4abc4942350ffdbd14d0",
+          "osm_name": "Nguyễn Thị Minh Khai",
+          "highway": "primary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te2_04",
+          "latitude": 10.7711927,
+          "longitude": 106.6986747,
+          "osm_edge_key": "c3e3a2334f8684707efca25765a38228f0a69bd5801f9d84ff0dfb2101a2185f",
+          "osm_name": "Công trường Quách Thị Trang",
+          "highway": "primary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te2_05",
+          "latitude": 10.7750844,
+          "longitude": 106.7041466,
+          "osm_edge_key": "95294c9ce5c5014e886ad7a03d9fa126d42083ef86c13c214443c7af71d103bc",
+          "osm_name": "Đồng Khởi",
+          "highway": "tertiary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te2_06",
+          "latitude": 10.7754652,
+          "longitude": 106.6922916,
+          "osm_edge_key": "90d96f076f4c06515bfd93e82a46f836106ed9f8827a2b6b4af056c5192a7b1a",
+          "osm_name": [
+            "Trương Định",
+            "Nguyễn Thị Minh Khai"
+          ],
+          "highway": [
+            "tertiary",
+            "primary"
+          ],
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te2_07",
+          "latitude": 10.770332,
+          "longitude": 106.7036673,
+          "osm_edge_key": "4d743641e74235e8b8da10b4d0b2fabb718737249d222d6f240d9da4f29fe31d",
+          "osm_name": "Tôn Thất Đạm",
+          "highway": "residential",
+          "oneway": false,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te2_08",
+          "latitude": 10.7689131,
+          "longitude": 106.6910878,
+          "osm_edge_key": "7bb4d323048efc6a579a690ad015c4fea03416b5b9673ee8d949b0ec5d59a514",
+          "osm_name": "Lê Lai",
+          "highway": "secondary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te2_09",
+          "latitude": 10.7763115,
+          "longitude": 106.6994842,
+          "osm_edge_key": "6110196e5360102ec7b237b0366525ce691ec8d91131fc2d9599fc0487e7f6af",
+          "osm_name": "Lý Tự Trọng",
+          "highway": "tertiary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te2_10",
+          "latitude": 10.7781776,
+          "longitude": 106.6974633,
+          "osm_edge_key": "119c649eeabe0edb546dcb880893915852a69f3f7554a079832a21e055ec8b63",
+          "osm_name": "Hàn Thuyên",
+          "highway": "residential",
+          "oneway": false,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te2_11",
+          "latitude": 10.7678236,
+          "longitude": 106.6963721,
+          "osm_edge_key": "3e4b0ab465288a01217107de2f8fe19caf7060760a3e42533e0184c2518cb06f",
+          "osm_name": "Lê Thị Hồng Gấm",
+          "highway": "residential",
+          "oneway": false,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te2_12",
+          "latitude": 10.7727088,
+          "longitude": 106.6994206,
+          "osm_edge_key": "64a9b82062872badb5cc720751a2093f33a571719cd7a2875dd2c36886991304",
+          "osm_name": "Lê Lợi",
+          "highway": "tertiary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te2_13",
+          "latitude": 10.769033,
+          "longitude": 106.7001632,
+          "osm_edge_key": "1140c281ed4f7c8aef7933e3ae5c7119b588f6b96adec1df6a965875f5774ae0",
+          "osm_name": "Phó Đức Chính",
+          "highway": "tertiary",
+          "oneway": false,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te2_14",
+          "latitude": 10.7748358,
+          "longitude": 106.6974946,
+          "osm_edge_key": "19d94ffe6d5488cdab328feb531c31c62be6148091606a79788ab8db5a600180",
+          "osm_name": null,
+          "highway": "residential",
+          "oneway": false,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te2_15",
+          "latitude": 10.7773859,
+          "longitude": 106.7004694,
+          "osm_edge_key": "9ae8ad2a793bfbd7626408c03aa31a59db0efee6c988630ebc99e17c6c2d6e85",
+          "osm_name": "Lý Tự Trọng",
+          "highway": "tertiary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        }
+      ]
+    },
+    {
+      "id": "extra_3",
+      "key_env": "API_TOMTOM_EXTRA_3",
+      "budget_env": "TOMTOM_EXTRA_3_MONTHLY_REQUEST_BUDGET",
+      "budget_state": "request-budget-extra-3.json",
+      "points": [
+        {
+          "planned_id": "te3_01",
+          "latitude": 10.778272,
+          "longitude": 106.6993224,
+          "osm_edge_key": "8b14a92eac3bb6923936613e4eb02eba1fe67280424b890ca1d50cf0315a080b",
+          "osm_name": "Nguyễn Du",
+          "highway": "tertiary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te3_02",
+          "latitude": 10.7733505,
+          "longitude": 106.6956455,
+          "osm_edge_key": "91db7e26fef3f9ad685ab20a2cbe54bffe889fc97e3e04d7f98da6897f49fc40",
+          "osm_name": "Hẻm 174-176 Lý Tự Trọng",
+          "highway": "residential",
+          "oneway": false,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te3_03",
+          "latitude": 10.7680437,
+          "longitude": 106.6936387,
+          "osm_edge_key": "ed08f2cd0512f9a907a973f732f09f575039653c3cf31d709ae41fff496f6e31",
+          "osm_name": "Ðề Thám",
+          "highway": "residential",
+          "oneway": false,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te3_04",
+          "latitude": 10.7720994,
+          "longitude": 106.7055415,
+          "osm_edge_key": "adf205b667f9a829237c72f8f3768589322d4d423c532bd69d2667f01bc3e735",
+          "osm_name": "Nguyễn Huệ",
+          "highway": "tertiary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te3_05",
+          "latitude": 10.7711559,
+          "longitude": 106.6935811,
+          "osm_edge_key": "9e7d13e3247b1b0ebd73368fff166ce75cc511111e6ecb7a53c1fbb41c18e8fe",
+          "osm_name": "Nguyễn Thị Nghĩa",
+          "highway": "primary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te3_06",
+          "latitude": 10.7761576,
+          "longitude": 106.7016719,
+          "osm_edge_key": "8dcf831e3883b84e6043b6647b984a4f7ad1f37656dda68b4e6e0d3a5a38f9a1",
+          "osm_name": "Nguyễn Huệ",
+          "highway": "tertiary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te3_07",
+          "latitude": 10.7705479,
+          "longitude": 106.7011333,
+          "osm_edge_key": "54f1392b810c8561e918f1fdc31321f2156063a126acf8457286bc324454cff9",
+          "osm_name": "Nguyễn Thái Bình",
+          "highway": "residential",
+          "oneway": false,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te3_08",
+          "latitude": 10.7760928,
+          "longitude": 106.6945577,
+          "osm_edge_key": "c8bcc585f71e96659f6569791bc72cdf60d8a544aa41d323e741560eb2db9217",
+          "osm_name": "Huyền Trân Công Chúa",
+          "highway": "residential",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te3_09",
+          "latitude": 10.77223,
+          "longitude": 106.6919782,
+          "osm_edge_key": "acedba3fe5579bdeb680dbed685c6d22a38c51c76f31de8e8e9b127caa1c4790",
+          "osm_name": "Cách Mạng Tháng Tám",
+          "highway": "primary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te3_10",
+          "latitude": 10.7714401,
+          "longitude": 106.695404,
+          "osm_edge_key": "d04262bfe1cdb960d668715bfeaa19c287159e422576dd0769132b744243efb1",
+          "osm_name": "Lê Anh Xuân",
+          "highway": "residential",
+          "oneway": false,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te3_11",
+          "latitude": 10.7695964,
+          "longitude": 106.6945304,
+          "osm_edge_key": "9fc670f59e41e722a974cee8c6a987fe44c280acab05b55c0a79da408fe9e209",
+          "osm_name": "Nguyễn Thị Nghĩa",
+          "highway": "primary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te3_12",
+          "latitude": 10.7696151,
+          "longitude": 106.697923,
+          "osm_edge_key": "8627adbbe02d7c23c0a93248c78e2ed98f6c572ac11e00d492f0d09efdbcfe93",
+          "osm_name": "Calmette",
+          "highway": "secondary",
+          "oneway": false,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te3_13",
+          "latitude": 10.7764633,
+          "longitude": 106.7035015,
+          "osm_edge_key": "b4625ec52a0d12343006133e4eb0a8df6658ffffefd62f104428e822960852b3",
+          "osm_name": "Công trường Lam Sơn",
+          "highway": "residential",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te3_14",
+          "latitude": 10.7747052,
+          "longitude": 106.7027214,
+          "osm_edge_key": "f0e4921664ec14fc87aa78692ec1edfdec867ed5290a9f735f94aea53b6ec296",
+          "osm_name": "Nguyễn Huệ",
+          "highway": "tertiary",
+          "oneway": true,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        },
+        {
+          "planned_id": "te3_15",
+          "latitude": 10.7693898,
+          "longitude": 106.7024786,
+          "osm_edge_key": "383d779a494358a015e9042a492bdf205239dc61314ea960c216606155e764f1",
+          "osm_name": "Nguyễn Công Trứ",
+          "highway": "tertiary",
+          "oneway": false,
+          "tomtom_segment_key": null,
+          "coverage_status": "not_probed"
+        }
+      ]
+    }
+  ],
+  "next_step": "Provide 3 independent account keys; probe coverage with counted requests, deduplicate returned TomTom segments, replace rejected candidates, then deploy. This file is not collector input.",
+  "deployed_point_files": [
+    "data/sample_tomtom_extra_1_15.json",
+    "data/sample_tomtom_extra_2_15.json",
+    "data/sample_tomtom_extra_3_15.json"
+  ]
+}

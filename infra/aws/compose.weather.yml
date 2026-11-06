@@ -1,0 +1,23 @@
+services:
+  weather_collector:
+    profiles: [weather]
+    build:
+      context: .
+      dockerfile: infra/aws/Dockerfile.weather
+    image: capstone-weather-collector:latest
+    restart: "no"
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-capstone}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-capstone_traffic}
+    volumes:
+      - /var/lib/capstone-traffic/weather:/state:rw
+    mem_limit: 192m
+    cpus: 0.25
+    pids_limit: 64
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    logging:
+      driver: json-file
+      options:
+        max-size: "3m"
+        max-file: "2"

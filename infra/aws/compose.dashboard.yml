@@ -8,6 +8,7 @@ services:
     env_file: .dashboard.env
     environment:
       WEB_SNAPSHOT_DIR: /publish
+      DB_BROWSER_BIND: 0.0.0.0:8081
     volumes:
       - /var/lib/capstone-traffic:/state:ro
       - /var/lib/capstone-traffic/web-snapshot:/publish:rw

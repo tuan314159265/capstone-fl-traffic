@@ -2,7 +2,7 @@
 
 Only a small allowlist of project files is uploaded. AWS credentials and the
 project's original .env are never uploaded; .state/cloud.env contains only the
-TomTom key and separate database credentials. Run this from the repository root.
+traffic keys and separate database credentials. Run this from the repository root.
 """
 
 from datetime import datetime, timedelta, timezone
@@ -37,9 +37,13 @@ def main():
                 values[key.strip()] = value.strip().strip("\"'")
         return values
     local_env, cloud_env = read_env(ROOT / ".env"), read_env(STATE / "cloud.env")
-    for name in ["API_TOMTOM", "API_TOMTOM_TRAFFIC", "TOMTOM_MONTHLY_REQUEST_BUDGET", "TOMTOM_TRAFFIC_MONTHLY_REQUEST_BUDGET"]:
+    for name in ["API_TOMTOM", "API_TOMTOM_TRAFFIC", "API_TOMTOM_TRAFFIC_FLOW", "TOMTOM_MONTHLY_REQUEST_BUDGET", "TOMTOM_TRAFFIC_MONTHLY_REQUEST_BUDGET", "TOMTOM_FLOW_MONTHLY_REQUEST_BUDGET", "HERE_API", "HERE_MONTHLY_REQUEST_CAP"]:
         if local_env.get(name):
             cloud_env[name] = local_env[name]
+    configured_groups=json.loads((INFRA/'collection_groups.json').read_text())['groups']
+    for group in configured_groups:
+        for name in (group['key_env'],group['budget_env']):
+            if local_env.get(name):cloud_env[name]=local_env[name]
     temporary_env = STATE / "cloud.env.tmp"
     temporary_env.write_text("".join(f"{name}={value}\n" for name, value in cloud_env.items()))
     temporary_env.chmod(0o600)
@@ -84,7 +88,8 @@ def main():
     )
 
     files = [ROOT / "docker-compose.yml", ROOT / ".dockerignore", ROOT / "data/scripts/collect_tomtom.py",
-             ROOT / "data/sample_tomtom_ben_thanh_15.json", ROOT / "data/sample_tomtom_traffic_15.json"]
+             ROOT / "data/sample_tomtom_ben_thanh_15.json", ROOT / "data/sample_tomtom_traffic_15.json", ROOT / "data/sample_tomtom_flow_15.json"]
+    files.extend(ROOT/g['points'] for g in configured_groups if ROOT/g['points'] not in files)
     files.extend(sorted((ROOT / "database/init").glob("*.sql")))
     files.extend(INFRA / name for name in [
         "Dockerfile.collector", "requirements-collector.txt", "compose.cloud.yml",
@@ -106,19 +111,23 @@ def main():
     run(["scp", *options, str(timer), f"{target}:/opt/capstone-traffic/infra/aws/capstone-expiry.timer"])
     # Account for the one-time API coverage probes without resetting either
     # durable monthly counter. Receipt IDs make repeated deployment idempotent.
-    receipt_path = STATE / "traffic-probe-receipt.json"
-    if receipt_path.exists():
+    for receipt_name, budget_name in [("traffic-probe-receipt.json", "request-budget-traffic.json"),
+                                      ("flow-probe-receipt.json", "request-budget-flow.json")]:
+        receipt_path = STATE / receipt_name
+        if not receipt_path.exists():
+            continue
         receipt = json.loads(receipt_path.read_text())
         encoded = base64.b64encode(json.dumps(receipt).encode()).decode()
         script = (
             "import base64,json,pathlib; "
             f"r=json.loads(base64.b64decode('{encoded}')); "
-            "p=pathlib.Path('/var/lib/capstone-traffic/request-budget-traffic.json'); "
+            f"p=pathlib.Path('/var/lib/capstone-traffic/{budget_name}'); "
             "s=json.loads(p.read_text()) if p.exists() else {}; "
             "ids=s.get('_probe_receipts',[]); "
-            "fresh=r['receipt_id'] not in ids; "
-            "s[r['month_utc']]=s.get(r['month_utc'],0)+(r['attempts'] if fresh else 0); "
-            "s['_probe_receipts']=ids+([r['receipt_id']] if fresh else []); "
+            "counts=s.setdefault('_probe_receipt_counts',{}); "
+            "prior=counts.get(r['receipt_id'],r['attempts'] if r['receipt_id'] in ids else 0); "
+            "s[r['month_utc']]=s.get(r['month_utc'],0)+max(0,r['attempts']-prior); "
+            "counts[r['receipt_id']]=max(prior,r['attempts']); "
             "t=p.with_suffix('.tmp'); t.write_text(json.dumps(s)); t.chmod(0o600); t.replace(p)"
         )
         import shlex

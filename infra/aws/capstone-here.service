@@ -1,0 +1,13 @@
+[Unit]
+Description=Collect HERE traffic flow independently into PostGIS
+Requires=docker.service
+After=docker.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/capstone-traffic
+ExecStart=/usr/bin/python3 /opt/capstone-traffic/infra/aws/run_here_snapshot.py
+TimeoutStartSec=120
+UMask=0077
+

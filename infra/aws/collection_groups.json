@@ -13,6 +13,34 @@
       "points": "data/sample_tomtom_traffic_15.json",
       "budget_env": "TOMTOM_TRAFFIC_MONTHLY_REQUEST_BUDGET",
       "budget_state": "request-budget-traffic.json"
+    },
+    {
+      "id": "traffic_flow",
+      "key_env": "API_TOMTOM_TRAFFIC_FLOW",
+      "points": "data/sample_tomtom_flow_15.json",
+      "budget_env": "TOMTOM_FLOW_MONTHLY_REQUEST_BUDGET",
+      "budget_state": "request-budget-flow.json"
+    },
+    {
+      "id": "extra_1",
+      "key_env": "API_TOMTOM_2",
+      "points": "data/sample_tomtom_extra_1_15.json",
+      "budget_env": "TOMTOM_EXTRA_1_MONTHLY_REQUEST_BUDGET",
+      "budget_state": "request-budget-extra-1.json"
+    },
+    {
+      "id": "extra_2",
+      "key_env": "API_TOMTOM_TRAFFIC_2",
+      "points": "data/sample_tomtom_extra_2_15.json",
+      "budget_env": "TOMTOM_EXTRA_2_MONTHLY_REQUEST_BUDGET",
+      "budget_state": "request-budget-extra-2.json"
+    },
+    {
+      "id": "extra_3",
+      "key_env": "API_TOMTOM_TRAFFIC_FLOW_2",
+      "points": "data/sample_tomtom_extra_3_15.json",
+      "budget_env": "TOMTOM_EXTRA_3_MONTHLY_REQUEST_BUDGET",
+      "budget_state": "request-budget-extra-3.json"
     }
   ]
 }
