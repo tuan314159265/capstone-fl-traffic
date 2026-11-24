@@ -51,7 +51,8 @@ def main():
             runs.append(item)
             print(json.dumps({'method':method,'seed':seed,'macro_mae':item['macro_mae_kmh']}),flush=True)
     metric_keys=['macro_mae_kmh','micro_mae_kmh','rmse_kmh','worst_node_mae_kmh','worst_decile_mae_kmh','node_mae_std_kmh']
-    names={'persistence':'Persistence','local':'Local GRU','centralized':'Centralized GRU','fedavg':'FedAvg','fedprox':'FedProx'}
+    names={'persistence':'Persistence','local':'Local GRU','centralized':'Centralized GRU','fedavg':'FedAvg','fedprox':'FedProx',
+           'scaffold':'SCAFFOLD','ditto':'Ditto (Personalized)','adaptive':'Adaptive Aggregation'}
     methods=[];curves=[]
     for method in config['methods']:
         selected=[r for r in runs if r['method']==method]

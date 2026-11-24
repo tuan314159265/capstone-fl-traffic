@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "created_at": "2026-11-25T03:00:00Z",
+  "protocol": "ownership_90_v1",
+  "total_points": 90,
+  "parties": {
+    "A": {
+      "name": "Tuấn",
+      "role": "Client & Personalization",
+      "points_count": 45,
+      "unique_segments_count": 41,
+      "file": "points_A_tuan.json",
+      "sha256": "441711d2f6925c3191d1b65524fab315d3e736fc4307b59f0227c9fe52d98ff7"
+    },
+    "B": {
+      "name": "Trọng",
+      "role": "Server & Evaluation",
+      "points_count": 45,
+      "unique_segments_count": 41,
+      "file": "points_B_trong.json",
+      "sha256": "be9e656683f01b633a3f9074b5850d9895c76c52d069db75597e71db864d52ff"
+    }
+  }
+}

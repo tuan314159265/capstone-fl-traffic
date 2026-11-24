@@ -9,9 +9,15 @@ Chạy:
   - t_epoch_shard: thời gian 1 epoch trên 1 shard (1/num_clients data)
 """
 import argparse
+import sys
 import time
 import yaml
 from pathlib import Path
+
+# Fix UTF-8 encoding on Windows console
+if sys.platform == "win32":
+    sys.stdout.reconfigure(encoding="utf-8")
+
 
 # Ước tính lý thuyết dựa trên §3.2 docs/05_COMPUTE_RESOURCES.md
 THEORETICAL = {

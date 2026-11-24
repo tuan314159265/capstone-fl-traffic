@@ -2,7 +2,15 @@
 
 import argparse
 from datetime import datetime, timezone
-import fcntl
+try:
+    import fcntl
+except ImportError:
+    class _FcntlDummy:
+        LOCK_EX = 1
+        LOCK_NB = 2
+        @staticmethod
+        def flock(fd, op): pass
+    fcntl = _FcntlDummy()
 import json
 import os
 from pathlib import Path
