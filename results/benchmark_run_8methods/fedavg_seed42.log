@@ -1,0 +1,106 @@
+[92mINFO [0m:      Starting CheckedFedAvg strategy:
+[92mINFO [0m:      	├── Number of rounds: 5
+[92mINFO [0m:      	├── ArrayRecord (0.00 MB)
+[92mINFO [0m:      	├── ConfigRecord (train): {'lr': 0.003}
+[92mINFO [0m:      	├── ConfigRecord (evaluate): (empty!)
+[92mINFO [0m:      	├──> Sampling:
+[92mINFO [0m:      	│	├──Fraction: train (1.00) | evaluate ( 1.00)
+[92mINFO [0m:      	│	├──Minimum nodes: train (82) | evaluate (82)
+[92mINFO [0m:      	│	└──Minimum available nodes: 82
+[92mINFO [0m:      	└──> Keys in records:
+[92mINFO [0m:      		├── Weighted by: 'num-examples'
+[92mINFO [0m:      		├── ArrayRecord key: 'arrays'
+[92mINFO [0m:      		└── ConfigRecord key: 'config'
+[92mINFO [0m:      
+[92mINFO [0m:      Initial global evaluation results: {'mae_kmh': 12.486571131682977}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 1/5]
+[92mINFO [0m:      configure_train: Sampled 82 nodes (out of 82)
+[92mINFO [0m:      aggregate_train: Received 82 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.011324748861461514}
+[92mINFO [0m:      configure_evaluate: Sampled 82 nodes (out of 82)
+[92mINFO [0m:      aggregate_evaluate: Received 82 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'loss': 0.018121221589654485, 'mae_kmh': 8.74983467125311, 'mae_15m_kmh': 8.74983467125311}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'mae_kmh': 8.749834671253112}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 2/5]
+[92mINFO [0m:      configure_train: Sampled 82 nodes (out of 82)
+[92mINFO [0m:      aggregate_train: Received 82 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.006990677006275774}
+[92mINFO [0m:      configure_evaluate: Sampled 82 nodes (out of 82)
+[92mINFO [0m:      aggregate_evaluate: Received 82 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'loss': 0.015404335175741926, 'mae_kmh': 7.8992035941379815, 'mae_15m_kmh': 7.8992035941379815}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'mae_kmh': 7.899203594137982}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 3/5]
+[92mINFO [0m:      configure_train: Sampled 82 nodes (out of 82)
+[92mINFO [0m:      aggregate_train: Received 82 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.005974788198084913}
+[92mINFO [0m:      configure_evaluate: Sampled 82 nodes (out of 82)
+[92mINFO [0m:      aggregate_evaluate: Received 82 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'loss': 0.013068098631755145, 'mae_kmh': 7.219299996771466, 'mae_15m_kmh': 7.219299996771466}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'mae_kmh': 7.219299996771464}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 4/5]
+[92mINFO [0m:      configure_train: Sampled 82 nodes (out of 82)
+[92mINFO [0m:      aggregate_train: Received 82 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.005111525074835085}
+[92mINFO [0m:      configure_evaluate: Sampled 82 nodes (out of 82)
+[92mINFO [0m:      aggregate_evaluate: Received 82 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'loss': 0.011574366179414224, 'mae_kmh': 6.7874831542736125, 'mae_15m_kmh': 6.7874831542736125}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'mae_kmh': 6.787483154273614}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 5/5]
+[92mINFO [0m:      configure_train: Sampled 82 nodes (out of 82)
+[92mINFO [0m:      aggregate_train: Received 82 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.004742466520568924}
+[92mINFO [0m:      configure_evaluate: Sampled 82 nodes (out of 82)
+[92mINFO [0m:      aggregate_evaluate: Received 82 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'loss': 0.010769524330477469, 'mae_kmh': 6.4832998019893, 'mae_15m_kmh': 6.4832998019893}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'mae_kmh': 6.4832998019893}
+[92mINFO [0m:      
+[92mINFO [0m:      Strategy execution finished in 56.28s
+[92mINFO [0m:      
+[92mINFO [0m:      Final results:
+[92mINFO [0m:      
+[92mINFO [0m:      	Global Arrays:
+[92mINFO [0m:      		ArrayRecord (0.005 MB)
+[92mINFO [0m:      	
+[92mINFO [0m:      	Aggregated ClientApp-side Train Metrics:
+[92mINFO [0m:      	{ 1: {'train_loss': '1.1325e-02'},
+[92mINFO [0m:      	  2: {'train_loss': '6.9907e-03'},
+[92mINFO [0m:      	  3: {'train_loss': '5.9748e-03'},
+[92mINFO [0m:      	  4: {'train_loss': '5.1115e-03'},
+[92mINFO [0m:      	  5: {'train_loss': '4.7425e-03'}}
+[92mINFO [0m:      	
+[92mINFO [0m:      	Aggregated ClientApp-side Evaluate Metrics:
+[92mINFO [0m:      	{ 1: { 'loss': '1.8121e-02',
+[92mINFO [0m:      	       'mae_15m_kmh': '8.7498e+00',
+[92mINFO [0m:      	       'mae_kmh': '8.7498e+00'},
+[92mINFO [0m:      	  2: { 'loss': '1.5404e-02',
+[92mINFO [0m:      	       'mae_15m_kmh': '7.8992e+00',
+[92mINFO [0m:      	       'mae_kmh': '7.8992e+00'},
+[92mINFO [0m:      	  3: { 'loss': '1.3068e-02',
+[92mINFO [0m:      	       'mae_15m_kmh': '7.2193e+00',
+[92mINFO [0m:      	       'mae_kmh': '7.2193e+00'},
+[92mINFO [0m:      	  4: { 'loss': '1.1574e-02',
+[92mINFO [0m:      	       'mae_15m_kmh': '6.7875e+00',
+[92mINFO [0m:      	       'mae_kmh': '6.7875e+00'},
+[92mINFO [0m:      	  5: { 'loss': '1.0770e-02',
+[92mINFO [0m:      	       'mae_15m_kmh': '6.4833e+00',
+[92mINFO [0m:      	       'mae_kmh': '6.4833e+00'}}
+[92mINFO [0m:      	
+[92mINFO [0m:      	ServerApp-side Evaluate Metrics:
+[92mINFO [0m:      	{ 0: {'mae_kmh': '1.2487e+01'},
+[92mINFO [0m:      	  1: {'mae_kmh': '8.7498e+00'},
+[92mINFO [0m:      	  2: {'mae_kmh': '7.8992e+00'},
+[92mINFO [0m:      	  3: {'mae_kmh': '7.2193e+00'},
+[92mINFO [0m:      	  4: {'mae_kmh': '6.7875e+00'},
+[92mINFO [0m:      	  5: {'mae_kmh': '6.4833e+00'}}
+[92mINFO [0m:      
+{"method": "fedavg", "seed": 42, "mae": 6.443689471305306}

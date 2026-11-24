@@ -39,13 +39,16 @@ def main():
     (args.output/'data_manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
     (args.output/'quality.json').write_text(json.dumps(quality,indent=2)+'\n')
     runs=[]
+    venv_py = ROOT / '.venv/Scripts/python.exe' if sys.platform == 'win32' else ROOT / '.venv/bin/python'
+    py_exec = str(venv_py) if venv_py.exists() else sys.executable
     for method in config['methods']:
         for seed in config['seeds']:
             output=args.output/f'{method}_seed{seed}'
-            with (args.output/f'{method}_seed{seed}.log').open('w') as log:
-                subprocess.run([sys.executable,'experiments/comparison_worker.py','--config',str(args.output/'config.json'),
-                    '--method',method,'--seed',str(seed),'--output',str(output)],stdout=log,stderr=subprocess.STDOUT,
-                    timeout=180,check=True,cwd=ROOT)
+            if not (output/'metrics.json').exists():
+                with (args.output/f'{method}_seed{seed}.log').open('w') as log:
+                    subprocess.run([py_exec,'experiments/comparison_worker.py','--config',str(args.output/'config.json'),
+                        '--method',method,'--seed',str(seed),'--output',str(output)],stdout=log,stderr=subprocess.STDOUT,
+                        timeout=600,check=True,cwd=ROOT)
             item=json.loads((output/'metrics.json').read_text())
             if item['snapshot_sha256']!=manifest['sha256']:raise RuntimeError('Worker snapshot changed')
             runs.append(item)

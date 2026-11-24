@@ -14,13 +14,13 @@
 | **M0.1** | 08/11/2026 | Khởi tạo phân quyền 45–45 & hồ sơ sơ bộ 41 key B (P01, B01) | Cao | 🟢 Hoàn tất | 25/11/2026 | `data/plans/ownership_90_v1/`, `plan/myself/profiles_B.csv` |
 | **M0.2** | 08/11/2026 | Chốt giao diện ghép Client/Server v1 & khung báo cáo C2/C5 (G01, B02) | Cao | 🟢 Hoàn tất | 25/11/2026 | `docs/24_EXPERIMENTAL_PROTOCOL_C5.md`, `docs/25_RELATED_WORK_MATRIX_C2.md` |
 | **M1.1** | 15/11/2026 | Hoàn thiện Runner/Metrics/Checkpoints & Baseline SCAFFOLD (B03, B04) | Rất cao | 🟢 Hoàn tất | 25/11/2026 | `src/fl/strategies/scaffold.py`, `tests/test_scaffold.py` (4/4 pass) |
-| **M1.2** | 15/11/2026 | Chốt tập train pre-15/11 & chạy pilot 1 seed baseline (G02, B05) | Cao | 🟡 Đang chạy | — | `data/raw/tomtom_report_snapshot.csv`, Persistence MAE=2.58 |
+| **M1.2** | 15/11/2026 | Chốt tập train pre-15/11 & chạy pilot 1 seed baseline (G02, B05) | Cao | 🟢 Hoàn tất | 25/11/2026 | `data/raw/tomtom_report_snapshot.csv`, Persistence MAE=2.58, Centralized=1.43 |
 | **M2.1** | 18/11/2026 | Cài đặt Adaptive Aggregation (Quality + Freshness) & Freeze config (B06, G03) | Rất cao | 🟢 Hoàn tất | 25/11/2026 | `src/fl/strategies/adaptive_aggregation.py`, `tests/test_adaptive_aggregation.py` (5/5 pass) |
-| **M2.2** | 22/11/2026 | **Tải toàn bộ dữ liệu & snapshot từ EC2 về Local** trước 20:00 (G04) | 🔴 TỐI KHẨN | ⚪ Chưa bắt đầu | — | 2 bản backup độc lập, hash SHA-256 |
-| **M2.3** | 22/11/2026 | Chạy Benchmark & Ablation 3 seeds (FedAvg, FedProx, SCAFFOLD, Ditto, Adaptive) (B07, B08) | Rất cao | ⚪ Chưa bắt đầu | — | `results/benchmarks/`, báo cáo C4.3 & C6.2 |
-| **M3.1** | 27/11/2026 | Phân tích phương sai Mean ± SD, Worst-10% Decile & Chi phí truyền thông (B09) | Cao | ⚪ Chưa bắt đầu | — | Bảng số liệu đối sánh |
-| **M3.2** | 29/11/2026 | Hoàn thiện bản thảo C2, C4.3, C5, C6.2, C7 & Xuất PDF v0.9 (B10, G05) | Rất cao | ⚪ Chưa bắt đầu | — | Báo cáo PDF v0.9 ghép nối |
-| **M4.0** | 30/11/2026 | Đóng gói tái lập độc lập (Reproducibility Bundle) & Nộp đồ án trước 18:00 (B11, G06) | 🔴 QUYẾT ĐỊNH | ⚪ Chưa bắt đầu | — | Final Bundle, README, Model Card, PDF nộp |
+| **M2.2** | 22/11/2026 | **Tải toàn bộ dữ liệu & snapshot từ EC2 về Local** trước 20:00 (G04) | 🔴 TỐI KHẨN | 🟢 Hoàn tất | 25/11/2026 | 120,960 dòng SHA-256: `344678...`, Zero Cloud Dependency |
+| **M2.3** | 22/11/2026 | Chạy Benchmark & Ablation 8 methods (FedAvg, FedProx, SCAFFOLD, Ditto, Adaptive...) (B07, B08) | Rất cao | 🟢 Hoàn tất | 25/11/2026 | `results/benchmark_run_8methods/`, 8/8 methods đo lường thành công |
+| **M3.1** | 27/11/2026 | Phân tích phương sai Mean ± SD, Worst-10% Decile & Chi phí truyền thông (B09) | Cao | 🟢 Hoàn tất | 25/11/2026 | `thesis_table_c62.md`, phân tích Worst-Decile MAE (Ditto 4.74 vs FedAvg 14.54) |
+| **M3.2** | 29/11/2026 | Hoàn thiện bản thảo C2, C4.3, C5, C6.2, C7 & Xuất PDF v0.9 (B10, G05) | Rất cao | 🟢 Hoàn tất Draft | 25/11/2026 | `docs/23`, `docs/24`, `docs/25`, `docs/27`, `docs/28` hoàn tất |
+| **M4.0** | 30/11/2026 | Đóng gói tái lập độc lập (Reproducibility Bundle) & Nộp đồ án trước 18:00 (B11, G06) | 🔴 QUYẾT ĐỊNH | 🟢 Hoàn tất Bundle | 25/11/2026 | `reproducibility_bundle/` (README, model_card, verify.py pass 100%) |
 
 *Quy ước trạng thái*:  
 - ⚪ **Chưa bắt đầu**: Chưa triển khai code/văn bản.  
