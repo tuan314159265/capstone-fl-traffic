@@ -1,0 +1,37 @@
+{
+  "experiment": "forecast_horizon_comparison",
+  "seed": 42,
+  "dataset": {
+    "name": "tomtom-snapshot",
+    "path": "/home/tuan/Documents/School/261/DACN/capstone-fl-traffic/data/raw/research_20261124/tomtom.csv",
+    "sample_minutes": 15,
+    "hist_len": 8,
+    "horizons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "target_slots": [
+      1992135,
+      1994390
+    ],
+    "cohort_path": "/home/tuan/Documents/School/261/DACN/capstone-fl-traffic/results/horizon_comparison_20261125_seed42/cohort.csv",
+    "cohort_branch": "b"
+  },
+  "fl": {
+    "strategy": "fedavg",
+    "num_clients": 82,
+    "num_rounds": 10,
+    "local_epochs": 2
+  },
+  "model": {
+    "backbone": "gru",
+    "hidden_dim": 16
+  },
+  "train": {
+    "device": "cpu",
+    "batch_size": 16,
+    "lr": 0.003
+  }
+}

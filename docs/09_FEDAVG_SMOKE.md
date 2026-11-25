@@ -30,7 +30,7 @@ sau đó tải `metrics.json` và `model.pt` về
 Đầu ra này được Git ignore. Không upload `.env`, AWS credentials, dataset thật,
 Terraform state hoặc SSH private key vào container train.
 
-Config: `configs/fedavg_smoke.yaml`:
+Config: `configs/examples/fedavg_smoke.yaml`:
 
 - Ba client, ba vòng FedAvg, một local epoch mỗi vòng.
 - GRU hidden dimension 16; cả backbone và head được tổng hợp ở baseline này.

@@ -5,7 +5,7 @@
     "city": "Ho Chi Minh City",
     "country_code": "VN",
     "latitude": 10.7722,
-    "longitude": 106.6980,
+    "longitude": 106.698,
     "approach_label": "junction_center",
     "assigned_provider": "tomtom",
     "acquisition_mode": "flow_segment",
@@ -22,8 +22,8 @@
     "assigned_provider": "google_maps",
     "acquisition_mode": "routes_traffic_crosscheck",
     "provider_config": {
-      "origin": {"latitude": 10.7828, "longitude": 106.6946},
-      "destination": {"latitude": 10.7844, "longitude": 106.6970}
+      "origin": { "latitude": 10.7828, "longitude": 106.6946 },
+      "destination": { "latitude": 10.7844, "longitude": 106.697 }
     }
   },
   {
@@ -36,6 +36,6 @@
     "approach_label": "junction_center",
     "assigned_provider": "waze",
     "acquisition_mode": "partner_data_feed",
-    "provider_config": {"managed_area": "Ho Chi Minh City"}
+    "provider_config": { "managed_area": "Ho Chi Minh City" }
   }
 ]

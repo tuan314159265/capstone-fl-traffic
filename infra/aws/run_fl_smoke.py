@@ -33,7 +33,7 @@ def main():
     remote = "/opt/capstone-traffic/fl-smoke"
     state = INFRA / ".state"
     archive = state / "fl-smoke-code.tar.gz"
-    paths = [ROOT / "experiments/run_experiment.py", ROOT / "configs/fedavg_smoke.yaml"]
+    paths = [ROOT / "experiments/run_experiment.py", ROOT / "configs/examples/fedavg_smoke.yaml"]
     paths.extend(sorted((ROOT / "src").rglob("*.py")))
     with tarfile.open(archive, "w:gz") as bundle:
         for path in paths:
@@ -54,7 +54,7 @@ def main():
                "--security-opt=no-new-privileges:true", "--tmpfs=/tmp:rw,nosuid,size=64m",
                "--mount", f"type=bind,src={remote},dst=/app,readonly",
                "--mount", f"type=bind,src={remote}/results,dst=/app/results",
-               "capstone-fedavg:cpu", "--config", "configs/fedavg_smoke.yaml",
+               "capstone-fedavg:cpu", "--config", "configs/examples/fedavg_smoke.yaml",
                "--output-dir", f"results/{run_name}"]
     print(f"Running {run_name}: 1 CPU, 768 MiB RAM, no network...", flush=True)
     log_path = state / f"{run_name}.log"

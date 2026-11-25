@@ -1,0 +1,17 @@
+{
+  "snapshot_sha256": "9b614d115e8c6746072fe5cc23b52479a4b32bfd0f3034f29521878f34258855",
+  "common_clients": 59,
+  "common_validation_windows": 18713,
+  "validation_sha256": "5eeb251994a1f1b3495fbc6f195b9624f13cce1a82a3ba93a1c81ed2b9581159",
+  "excluded_source_clients": [
+    {
+      "segment_key": "a738b31f06dd564b7622a590b1807da038a4c9f0d8be607278242ec95893bf78",
+      "train_windows": 0,
+      "validation_windows": 70,
+      "previously_evaluated": true,
+      "reason": "fewer_than_three_train_windows"
+    }
+  ],
+  "train_clients": 81,
+  "train_windows": 25178
+}

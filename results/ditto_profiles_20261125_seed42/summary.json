@@ -1,0 +1,35 @@
+{
+  "seed": 42,
+  "evaluation_split": "validation",
+  "ditto_round": 10,
+  "train_segments_by_group": {
+    "insufficient_support": 45,
+    "low": 11,
+    "middle": 14,
+    "high": 12
+  },
+  "validation_segments_by_group": {
+    "insufficient_support": 45,
+    "middle": 4,
+    "low": 5,
+    "high": 6
+  },
+  "validation_windows": 19265,
+  "validation_sha256": "5a872d7a11d49f43a270b28fdb56c01ef6c9c0ae9cef755908992724d5b3ddac",
+  "segments_with_h_in_both_train_halves": 22,
+  "h_rank_correlation_train_halves": 0.49632975719932243,
+  "references": {
+    "persistence_macro_mae_kmh": 1.2708056875064826,
+    "fedavg_macro_mae_kmh": 3.04586467842261,
+    "fine_tune_10_macro_mae_kmh": 1.625803252061208
+  },
+  "common_macro_mae_kmh": 2.3059120893478395,
+  "profile_macro_mae_kmh": 2.294244741400083,
+  "oracle_macro_mae_kmh": 2.1647468318541843,
+  "improvement_kmh": 0.01166734794775645,
+  "common_worst_decile_mae_kmh": 4.59686021010081,
+  "profile_worst_decile_mae_kmh": 4.59686021010081,
+  "segments_improved": 7,
+  "segments_tied": 49,
+  "segments_worsened": 4
+}

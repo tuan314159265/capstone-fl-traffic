@@ -1,8 +1,12 @@
 flowchart LR
-    IR[traffic_integration_runs] --> V["traffic_multisource_latest · VIEW"]
-    SL[traffic_source_links] --> V
-    OS[osm_road_snapshots] --> V
-    OE[osm_road_edges] --> V
-    TT[traffic_observations] --> V
-    RS[road_segments] --> V
-    HF[here_flow_observations] --> V
+    traffic_source_links --> traffic_multisource_latest
+    traffic_observations --> traffic_multisource_latest
+    here_flow_observations --> traffic_multisource_latest
+    osm_road_edges --> traffic_multisource_latest
+    tomtom_osm_matches --> tomtom_osm_latest
+    tomtom_osm_match_edges --> tomtom_osm_latest
+    tomtom_osm_match_reviews --> tomtom_osm_latest
+    traffic_observations --> tomtom_osm_latest
+    weather_observations --> traffic_weather_latest
+    weather_point_assignments --> traffic_weather_latest
+    traffic_observations --> traffic_weather_latest

@@ -3,7 +3,7 @@
 import torch
 from torch import nn
 
-from src.data.synthetic import SPEED_SCALE
+from src.data.constants import SPEED_SCALE
 from src.models.backbone import GRUBackbone
 from src.models.head import ForecastHead
 
@@ -13,16 +13,20 @@ def make_model(config):
     return nn.Sequential(GRUBackbone(hidden_dim=hidden), ForecastHead(hidden, len(config["dataset"]["horizons"])))
 
 
-def train_local(model, loader, epochs: int, learning_rate: float, proximal_mu: float = 0.0):
+def train_local(model, loader, epochs: int, learning_rate: float, proximal_mu: float = 0.0,
+                *, optimizer=None, proximal_reference=None):
     model.train()
-    optimizer = torch.optim.Adam(model.parameters(), lr=learning_rate)
-    reference = [p.detach().clone() for p in model.parameters()] if proximal_mu else None
+    if optimizer is None:
+        optimizer = torch.optim.Adam(model.parameters(), lr=learning_rate)
+    reference = proximal_reference
+    if proximal_mu and reference is None:
+        reference = [p.detach().clone() for p in model.parameters()]
     total, examples = 0.0, 0
     for _ in range(epochs):
         for x, y in loader:
             optimizer.zero_grad(set_to_none=True)
             loss = nn.functional.mse_loss(model(x), y)
-            if reference is not None:
+            if proximal_mu:
                 from src.fl.strategies.fedprox import proximal_penalty
                 loss = loss + proximal_penalty(model.parameters(), reference, proximal_mu)
             if not torch.isfinite(loss):

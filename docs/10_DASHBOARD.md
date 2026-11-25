@@ -117,6 +117,8 @@ bridge đang chạy; khi cập nhật website, dùng lại Site ID và quyền x
 EC2 vẫn có lịch tự dừng ngày 23/11/2026. Nếu EC2 dừng hoặc nguồn bị gián đoạn,
 web vẫn giữ snapshot cuối và báo độ cũ của dữ liệu.
 
-Tab **Database** trên web AWS đọc trực tiếp schema và top 10 của 14 bảng/1 view,
+Tab **Database** trên web AWS đọc trực tiếp schema và top 10 của 22 bảng/3 view (cập nhật 06/11),
 qua role chỉ đọc và đăng nhập hiện tại. Lệnh xem từ laptop, SQL mẫu và cách deploy:
 [Live Database Explorer](18_LIVE_DATABASE_EXPLORER.md).
+
+Chọn điểm ở bản đồ để xem [ánh xạ TomTom–OSM](21_TOMTOM_OSM_CROSSWALK.md) và [thời tiết Open-Meteo](22_OPEN_METEO.md). Bảng kiểm tra ánh xạ phía dưới phân biệt phạm vi OSM, độ phủ, hướng và điều kiện dùng feature. Thời tiết tự đọc lại từ DB mỗi 30 giây; watcher thu 15 phút. Pipeline train vẫn giữ input cũ.

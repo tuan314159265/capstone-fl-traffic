@@ -1,0 +1,1772 @@
+[
+  {
+    "segment_key": "0259d081490c0d658578bd42c0a9e2c74da233d0af69fef5494a45b1f967bfdf",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.9343282777871659,
+        "fedavg_mae_kmh": 2.1664929982441574,
+        "fine_tune_mae_kmh": 1.3997546277829072
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.2746268115826507,
+        "fedavg_mae_kmh": 2.7678707720628424,
+        "fine_tune_mae_kmh": 1.5699064635518771
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.567164132132459,
+        "fedavg_mae_kmh": 3.2137727531034557,
+        "fine_tune_mae_kmh": 1.6839553452249783
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.946268589105179,
+        "fedavg_mae_kmh": 3.8639320821904426,
+        "fine_tune_mae_kmh": 2.036752082340753
+      }
+    ]
+  },
+  {
+    "segment_key": "0ea75d1ff7deb9353261a0a6358c696e75bd77a43f7d707499b86b7933e040bb",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.8119401059933562,
+        "fedavg_mae_kmh": 2.171276216720467,
+        "fine_tune_mae_kmh": 2.0338973023998204
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 2.268656563047153,
+        "fedavg_mae_kmh": 2.4790876240872626,
+        "fine_tune_mae_kmh": 2.20771146247636
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 2.3970148058079963,
+        "fedavg_mae_kmh": 2.6987099090618876,
+        "fine_tune_mae_kmh": 2.2401319994855284
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.555223624741853,
+        "fedavg_mae_kmh": 3.0647883879604625,
+        "fine_tune_mae_kmh": 2.3529712120098853
+      }
+    ]
+  },
+  {
+    "segment_key": "10315718bd899bd38ed8ed5f2c6c32728ceee15c7780570b9636be0681cd5855",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.0597015046361667,
+        "fedavg_mae_kmh": 11.545999616651393,
+        "fine_tune_mae_kmh": 1.2306545036942211
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 0.11940301140742515,
+        "fedavg_mae_kmh": 13.905379533056003,
+        "fine_tune_mae_kmh": 1.3796419720151532
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 0.1791045181786836,
+        "fedavg_mae_kmh": 17.003998440415113,
+        "fine_tune_mae_kmh": 1.491134486269595
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 0.23283588138978872,
+        "fedavg_mae_kmh": 20.419203556117726,
+        "fine_tune_mae_kmh": 1.9629920048500176
+      }
+    ]
+  },
+  {
+    "segment_key": "1138e7c964e52c9991c9f0d0fe326fa29f5987cfbca9def396c1a36fd62cbef2",
+    "validation_windows": 323,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.7925695136604662,
+        "fedavg_mae_kmh": 3.8172578512699613,
+        "fine_tune_mae_kmh": 2.1687674724465182
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 2.0309596024799643,
+        "fedavg_mae_kmh": 4.73311284987181,
+        "fine_tune_mae_kmh": 2.179698358840618
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 2.1857583699949754,
+        "fedavg_mae_kmh": 5.740896364483671,
+        "fine_tune_mae_kmh": 1.9416424205797744
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.3250772816477916,
+        "fedavg_mae_kmh": 6.890716788015868,
+        "fine_tune_mae_kmh": 2.24212616534425
+      }
+    ]
+  },
+  {
+    "segment_key": "11c3b085457b17a94bfdaaf95624edb3a85caf24c64eea79dcc258b0f2ee2291",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.2746266688873518,
+        "fedavg_mae_kmh": 3.15800124424607,
+        "fine_tune_mae_kmh": 1.5713447179367293
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.641790805645843,
+        "fedavg_mae_kmh": 3.9492749897401724,
+        "fine_tune_mae_kmh": 1.8054503294958997
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.8955220912819477,
+        "fedavg_mae_kmh": 4.659559828843643,
+        "fine_tune_mae_kmh": 1.824062879049956
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.289551891141863,
+        "fedavg_mae_kmh": 5.60680144971876,
+        "fine_tune_mae_kmh": 1.8866534987492347
+      }
+    ]
+  },
+  {
+    "segment_key": "15957043ac1b5fc1f272b3e5b467a57bc4c0d6ae3e42b0adc30d151fde57967c",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.1970150769646488,
+        "fedavg_mae_kmh": 1.6587487514339276,
+        "fine_tune_mae_kmh": 1.4860656871724485
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.435821030389017,
+        "fedavg_mae_kmh": 2.0012753072069653,
+        "fine_tune_mae_kmh": 1.7279576100520233
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.7522390369159073,
+        "fedavg_mae_kmh": 2.228952287738003,
+        "fine_tune_mae_kmh": 2.08737990251228
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.071642042629754,
+        "fedavg_mae_kmh": 2.535083470237789,
+        "fine_tune_mae_kmh": 2.8063229055547003
+      }
+    ]
+  },
+  {
+    "segment_key": "15fe5cb583f0efad4a8caa2ad5be395bf5f75dd863f24872874b1d2de0c63088",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.6417908593789856,
+        "fedavg_mae_kmh": 11.574639152412983,
+        "fine_tune_mae_kmh": 3.3526533881230143
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 2.6179101460015595,
+        "fedavg_mae_kmh": 14.034398262892196,
+        "fine_tune_mae_kmh": 4.145336627248508
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 3.3761190830771604,
+        "fedavg_mae_kmh": 16.932326047811934,
+        "fine_tune_mae_kmh": 4.372085419341699
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 3.9791041306595303,
+        "fedavg_mae_kmh": 20.24412606403009,
+        "fine_tune_mae_kmh": 4.81360398406413
+      }
+    ]
+  },
+  {
+    "segment_key": "1e366bfa0e41c29e6e298ed710bc2c642e5be3ee84b141fd54bd1dc32aa8a864",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.8865671061757785,
+        "fedavg_mae_kmh": 0.9300463108874079,
+        "fine_tune_mae_kmh": 0.9885260124704731
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.0358208336047272,
+        "fedavg_mae_kmh": 1.060460629925799,
+        "fine_tune_mae_kmh": 1.111711272019059
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.2328357902925406,
+        "fedavg_mae_kmh": 1.1738918069583266,
+        "fine_tune_mae_kmh": 1.413124189448001
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.4865670727260076,
+        "fedavg_mae_kmh": 1.2645043132910088,
+        "fine_tune_mae_kmh": 1.732927004792797
+      }
+    ]
+  },
+  {
+    "segment_key": "2322c443d599605fadc208b1f101385054f585a9cad2c6de6c48ac3f235fbe70",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.0477612306822592,
+        "fedavg_mae_kmh": 3.040617025432302,
+        "fine_tune_mae_kmh": 1.7984404734711148
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.4059701759423782,
+        "fedavg_mae_kmh": 3.8636793600979136,
+        "fine_tune_mae_kmh": 2.2304170658339317
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.752238807037695,
+        "fedavg_mae_kmh": 4.616318493102914,
+        "fine_tune_mae_kmh": 2.7696781226058507
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.1432835863597357,
+        "fedavg_mae_kmh": 5.586129828709275,
+        "fine_tune_mae_kmh": 3.199717714181587
+      }
+    ]
+  },
+  {
+    "segment_key": "2dc5ed546a1ed082834dacea9dcfd1caf6d7891a8468e712d6ba31f5de608d75",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.8298506267035186,
+        "fedavg_mae_kmh": 3.625119220142934,
+        "fine_tune_mae_kmh": 2.0086284570729553
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.934328215869505,
+        "fedavg_mae_kmh": 4.461940276266923,
+        "fine_tune_mae_kmh": 1.7926706424399987
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 2.0746267311608615,
+        "fedavg_mae_kmh": 5.37142204277551,
+        "fine_tune_mae_kmh": 1.960371828879883
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.322387955793694,
+        "fedavg_mae_kmh": 6.443362220543534,
+        "fine_tune_mae_kmh": 2.024277456660769
+      }
+    ]
+  },
+  {
+    "segment_key": "31f07ac26139318cd49d4b80de2995c4cee8c0566e1dd5ecd764f374301c776d",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.9940297995040666,
+        "fedavg_mae_kmh": 1.5606335065258083,
+        "fine_tune_mae_kmh": 1.4285779187928385
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.310447756212149,
+        "fedavg_mae_kmh": 1.9149610711567437,
+        "fine_tune_mae_kmh": 1.3938308900861598
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.605970175230681,
+        "fedavg_mae_kmh": 2.3135401987317783,
+        "fine_tune_mae_kmh": 1.4982600478983636
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.9582089879619542,
+        "fedavg_mae_kmh": 2.6457387737373805,
+        "fine_tune_mae_kmh": 1.6543672202238395
+      }
+    ]
+  },
+  {
+    "segment_key": "329a8729bca5678b20ed8834d2d528a08f4e480f33eb4dcf98af829ede568be0",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.2119401985139988,
+        "fedavg_mae_kmh": 1.5567956166480905,
+        "fine_tune_mae_kmh": 1.5275406072388833
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.6149253204687317,
+        "fedavg_mae_kmh": 1.9668055803028506,
+        "fine_tune_mae_kmh": 1.9404448087535688
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 2.107462579100879,
+        "fedavg_mae_kmh": 2.227474653365007,
+        "fine_tune_mae_kmh": 2.6095555565250454
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.5701491754446457,
+        "fedavg_mae_kmh": 2.5074236535314305,
+        "fine_tune_mae_kmh": 3.2753904387132446
+      }
+    ]
+  },
+  {
+    "segment_key": "359f4fcd4b6e232b63958fb0343dbb6c8f92c29de6c0e5dae8083a355280ea9d",
+    "validation_windows": 310,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.016128977652519,
+        "fedavg_mae_kmh": 1.7962357859457694,
+        "fine_tune_mae_kmh": 1.2648362232792763
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.0806450970711248,
+        "fedavg_mae_kmh": 2.1884846287388955,
+        "fine_tune_mae_kmh": 1.3935990556593865
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.4354837805994096,
+        "fedavg_mae_kmh": 2.5490245588364138,
+        "fine_tune_mae_kmh": 2.3587221995476755
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.6387095782064622,
+        "fedavg_mae_kmh": 3.0840331615940215,
+        "fine_tune_mae_kmh": 2.5580769092805924
+      }
+    ]
+  },
+  {
+    "segment_key": "37f3f5217f6def430dea21613b61d86ed630fdd401fa1857c1b19d6d84dd88ea",
+    "validation_windows": 259,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.0888030225245648,
+        "fedavg_mae_kmh": 1.5294377147921263,
+        "fine_tune_mae_kmh": 1.2303828392249736
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.185328080387189,
+        "fedavg_mae_kmh": 1.735487153401246,
+        "fine_tune_mae_kmh": 1.2126813178817277
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.4054053336036711,
+        "fedavg_mae_kmh": 2.0813550139025834,
+        "fine_tune_mae_kmh": 1.3531779230331362
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.5482624985536553,
+        "fedavg_mae_kmh": 2.357287940831718,
+        "fine_tune_mae_kmh": 1.483109646552318
+      }
+    ]
+  },
+  {
+    "segment_key": "38fdce750e7867a24b7c06573fc0cd4d35a7d4dacddf59b0bd075a68d6c5a0f9",
+    "validation_windows": 165,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.751515133453138,
+        "fedavg_mae_kmh": 2.1832602363644225,
+        "fine_tune_mae_kmh": 1.9576170899651266
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 2.1757575728676537,
+        "fedavg_mae_kmh": 2.5059790286150845,
+        "fine_tune_mae_kmh": 2.183838047403278
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 2.2424241073203808,
+        "fedavg_mae_kmh": 2.799054337270332,
+        "fine_tune_mae_kmh": 2.367131649364125
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.6181817892825965,
+        "fedavg_mae_kmh": 3.041996903852983,
+        "fine_tune_mae_kmh": 2.4887714833924264
+      }
+    ]
+  },
+  {
+    "segment_key": "41de2b3218bb17b36127ff0eb4b0b3ac8afc7c6cdd5f32e0397866b147be4594",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.997014997966254,
+        "fedavg_mae_kmh": 2.365207754676022,
+        "fine_tune_mae_kmh": 2.437758263723174
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 2.3641792283129335,
+        "fedavg_mae_kmh": 2.6643234368580493,
+        "fine_tune_mae_kmh": 2.7014482866472274
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 2.4119404650446192,
+        "fedavg_mae_kmh": 2.871868714289879,
+        "fine_tune_mae_kmh": 2.6410607209846155
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.644776322948399,
+        "fedavg_mae_kmh": 3.1481726109091914,
+        "fine_tune_mae_kmh": 2.6403143274250316
+      }
+    ]
+  },
+  {
+    "segment_key": "426cd7941ba19822506c2b558cefeba9b22a87144f22e829e38a7504dfcf572a",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.9373132904963707,
+        "fedavg_mae_kmh": 1.7079344293964442,
+        "fine_tune_mae_kmh": 1.2066734143157503
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.1582088342353478,
+        "fedavg_mae_kmh": 2.061981990266202,
+        "fine_tune_mae_kmh": 1.2165691188911893
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.3820893842782547,
+        "fedavg_mae_kmh": 2.5059731161416465,
+        "fine_tune_mae_kmh": 1.3102439978229465
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.6358206777430293,
+        "fedavg_mae_kmh": 2.8990108797799294,
+        "fine_tune_mae_kmh": 1.4884382699852559
+      }
+    ]
+  },
+  {
+    "segment_key": "43a8220946196d58f7c28d702d8f8818135987ed044a5b980dac99f0c6dca331",
+    "validation_windows": 292,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 2.4691780478986973,
+        "fedavg_mae_kmh": 3.150767486899683,
+        "fine_tune_mae_kmh": 2.2222607504219223
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 2.6232876540863352,
+        "fedavg_mae_kmh": 3.7248635290011967,
+        "fine_tune_mae_kmh": 2.5059328013903475
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 2.945205483534565,
+        "fedavg_mae_kmh": 4.419473639089767,
+        "fine_tune_mae_kmh": 3.122648601152309
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 3.130136999365402,
+        "fedavg_mae_kmh": 5.2246856019921495,
+        "fine_tune_mae_kmh": 2.96632093864761
+      }
+    ]
+  },
+  {
+    "segment_key": "4784ffcbfa975312bc580fd84f1c9cfe1c18a2c4321acb486222fb8dbd8e9fb2",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.4567161777126256,
+        "fedavg_mae_kmh": 2.9534152141257897,
+        "fine_tune_mae_kmh": 1.780069647618194
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.9014922846609088,
+        "fedavg_mae_kmh": 3.644231567098134,
+        "fine_tune_mae_kmh": 2.3194790099983784
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.9671638801916322,
+        "fedavg_mae_kmh": 4.312986564636231,
+        "fine_tune_mae_kmh": 1.9773705069698504
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.101492298539005,
+        "fedavg_mae_kmh": 5.249405637072093,
+        "fine_tune_mae_kmh": 2.0255256417971936
+      }
+    ]
+  },
+  {
+    "segment_key": "489af985463b1cda09d77805c6c5ce6d9924513ba576e7cb41e32f48f4086e13",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 2.8179102904761018,
+        "fedavg_mae_kmh": 2.635419589014196,
+        "fine_tune_mae_kmh": 2.5330378377615514
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 2.8149252927125388,
+        "fedavg_mae_kmh": 2.716476271045742,
+        "fine_tune_mae_kmh": 2.643718899185978
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 2.919402855545727,
+        "fedavg_mae_kmh": 2.8673476201384815,
+        "fine_tune_mae_kmh": 2.669638434630721
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 3.0776118207333694,
+        "fedavg_mae_kmh": 3.023403253484128,
+        "fine_tune_mae_kmh": 2.994173819093562
+      }
+    ]
+  },
+  {
+    "segment_key": "49bfcfbed61032014f059fb3cfc4e4a1a2e6f728960f5957159e8045448d5582",
+    "validation_windows": 273,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.5824174946481055,
+        "fedavg_mae_kmh": 1.694639613121857,
+        "fine_tune_mae_kmh": 1.6695383726022182
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 2.0036629084702375,
+        "fedavg_mae_kmh": 1.9570867722724383,
+        "fine_tune_mae_kmh": 1.8608528751156705
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.95238084146828,
+        "fedavg_mae_kmh": 2.015344740051926,
+        "fine_tune_mae_kmh": 1.9084364171429868
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.091574932629372,
+        "fedavg_mae_kmh": 2.143421042969812,
+        "fine_tune_mae_kmh": 1.9740306767788562
+      }
+    ]
+  },
+  {
+    "segment_key": "4bb4430ce25cabd9c22f9d2a8fb7431b21e6c9b04a012bed5d0797ef44dd81d7",
+    "validation_windows": 294,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 2.809523530557853,
+        "fedavg_mae_kmh": 3.0991367971410555,
+        "fine_tune_mae_kmh": 3.3004920381267056
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 3.0068024494210066,
+        "fedavg_mae_kmh": 3.414067280738532,
+        "fine_tune_mae_kmh": 3.6839919661989016
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 3.442176490413899,
+        "fedavg_mae_kmh": 3.7002952802343434,
+        "fine_tune_mae_kmh": 3.798827976596599
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 3.5068023788685703,
+        "fedavg_mae_kmh": 3.89673827537874,
+        "fine_tune_mae_kmh": 4.910988307120848
+      }
+    ]
+  },
+  {
+    "segment_key": "4c0f3f7dedf54ae2d8e015f96dec5dc9aabc35b96a32814a871b75d29b20f57c",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.8597014982308915,
+        "fedavg_mae_kmh": 2.0195338779420995,
+        "fine_tune_mae_kmh": 1.3650989753096852
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.0955224183068346,
+        "fedavg_mae_kmh": 2.6111569635903655,
+        "fine_tune_mae_kmh": 1.3835251779698614
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.4328357735676551,
+        "fedavg_mae_kmh": 3.0730406003211863,
+        "fine_tune_mae_kmh": 1.4124600524332986
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.7283581367179528,
+        "fedavg_mae_kmh": 3.73209242500476,
+        "fine_tune_mae_kmh": 1.4256089744283191
+      }
+    ]
+  },
+  {
+    "segment_key": "509823ef2a40db67d29ea3ad7ca5bee272402e9743396c277c53c4d5ae72cd8f",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.3492535356265396,
+        "fedavg_mae_kmh": 4.395108812246749,
+        "fine_tune_mae_kmh": 2.558337228689621
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.5701490640640259,
+        "fedavg_mae_kmh": 5.501092884789652,
+        "fine_tune_mae_kmh": 3.192412673181562
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.716417670249939,
+        "fedavg_mae_kmh": 6.610427272853567,
+        "fine_tune_mae_kmh": 3.564473609781977
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.9432833422475786,
+        "fedavg_mae_kmh": 8.005594433599443,
+        "fine_tune_mae_kmh": 4.262383145360804
+      }
+    ]
+  },
+  {
+    "segment_key": "51f2f5ea2b16a63799aa3027bf92dffefec432e5811c4fff1edbdcd43a83994f",
+    "validation_windows": 266,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.2631580793767943,
+        "fedavg_mae_kmh": 1.5915676565994894,
+        "fine_tune_mae_kmh": 2.4079308577049945
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.5225565895102078,
+        "fedavg_mae_kmh": 1.9109561317845394,
+        "fine_tune_mae_kmh": 2.492038591463763
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.7593986441318255,
+        "fedavg_mae_kmh": 2.059672157343169,
+        "fine_tune_mae_kmh": 2.791272683699328
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.105263389590988,
+        "fedavg_mae_kmh": 2.3186227757679787,
+        "fine_tune_mae_kmh": 3.0743805869181355
+      }
+    ]
+  },
+  {
+    "segment_key": "5566fce9b515aeb1d097840b117bc49380421d4dcf6b3ea0e27e9eb97704cf2f",
+    "validation_windows": 236,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 3.5974573856693204,
+        "fedavg_mae_kmh": 3.6318913213277266,
+        "fine_tune_mae_kmh": 4.222481119430672
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 3.5805082472704224,
+        "fedavg_mae_kmh": 3.9993118009829924,
+        "fine_tune_mae_kmh": 4.804520466696408
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 3.766948938369751,
+        "fedavg_mae_kmh": 4.408564413755627,
+        "fine_tune_mae_kmh": 3.7744353688874486
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 4.114406531139956,
+        "fedavg_mae_kmh": 5.000691612140607,
+        "fine_tune_mae_kmh": 4.2656770861249855
+      }
+    ]
+  },
+  {
+    "segment_key": "57d4f200d6ef84ad9a68e607ace7dbf4ea91318955d9bf8f64720d04d52ec671",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.9283582520129076,
+        "fedavg_mae_kmh": 2.189986817516498,
+        "fine_tune_mae_kmh": 1.56402948792301
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.2746268589105179,
+        "fedavg_mae_kmh": 2.831229838328575,
+        "fine_tune_mae_kmh": 1.8877378534914842
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.5880596986457483,
+        "fedavg_mae_kmh": 3.3265137957103215,
+        "fine_tune_mae_kmh": 1.9092308916262726
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.9283581591364163,
+        "fedavg_mae_kmh": 4.052415622881989,
+        "fine_tune_mae_kmh": 1.9617628424914915
+      }
+    ]
+  },
+  {
+    "segment_key": "57d84945149017d59a2546a8b309777a72493f9a61390dafbe9b42c535b279fb",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.8059700649176071,
+        "fedavg_mae_kmh": 3.4589546264107547,
+        "fine_tune_mae_kmh": 1.276453706755567
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 0.9432834514931067,
+        "fedavg_mae_kmh": 4.278750016440206,
+        "fine_tune_mae_kmh": 1.4110630117245575
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 0.8835819642935226,
+        "fedavg_mae_kmh": 5.131409391716345,
+        "fine_tune_mae_kmh": 1.2106604188235839
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.0865670168577735,
+        "fedavg_mae_kmh": 6.260664846648031,
+        "fine_tune_mae_kmh": 1.3135874271392822
+      }
+    ]
+  },
+  {
+    "segment_key": "5bf6c334f68acb49d8eef6f181f6e0526c1388dcbb0956ff73cb0772de9c3a87",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.7552238204585973,
+        "fedavg_mae_kmh": 2.3141226768493652,
+        "fine_tune_mae_kmh": 1.111235303665275
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.0149252432495801,
+        "fedavg_mae_kmh": 2.983295903277041,
+        "fine_tune_mae_kmh": 1.2477796383758089
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.3611939373301036,
+        "fedavg_mae_kmh": 3.529777393412234,
+        "fine_tune_mae_kmh": 1.4519790553334933
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.6776118442193786,
+        "fedavg_mae_kmh": 4.320146551061033,
+        "fine_tune_mae_kmh": 1.5385269268235164
+      }
+    ]
+  },
+  {
+    "segment_key": "71c584a0b8ac0453912ce687f06225b197f3ad504edf1170f7057247d7ac7586",
+    "validation_windows": 226,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.0,
+        "fedavg_mae_kmh": 5.354879328634887,
+        "fine_tune_mae_kmh": 0.12768902609833574
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 0.0,
+        "fedavg_mae_kmh": 6.729238081822353,
+        "fine_tune_mae_kmh": 0.1232980099399533
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 0.0,
+        "fedavg_mae_kmh": 8.199212840173097,
+        "fine_tune_mae_kmh": 0.16808272463030519
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 0.04867257481127714,
+        "fedavg_mae_kmh": 10.02810212468679,
+        "fine_tune_mae_kmh": 0.18555018121162348
+      }
+    ]
+  },
+  {
+    "segment_key": "7350d06d2553a4c655ce37864edea48cfb2e38382a20cc9f12ba1ca5aaa6224e",
+    "validation_windows": 323,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.1486066642560457,
+        "fedavg_mae_kmh": 2.5991303363451648,
+        "fine_tune_mae_kmh": 2.015759407551296
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.5510833791165899,
+        "fedavg_mae_kmh": 3.286428406880736,
+        "fine_tune_mae_kmh": 2.0339964598694085
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.8823526680654048,
+        "fedavg_mae_kmh": 3.822544598357965,
+        "fine_tune_mae_kmh": 2.1455264855464544
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.1114548396768953,
+        "fedavg_mae_kmh": 4.597673361515482,
+        "fine_tune_mae_kmh": 2.281268379636593
+      }
+    ]
+  },
+  {
+    "segment_key": "78a07c06ae5aafa54ea2a56739a099a9a5ab6a71fbb25c4badd4fb4a9b0982cc",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.719403003934604,
+        "fedavg_mae_kmh": 1.3738361954689027,
+        "fine_tune_mae_kmh": 1.2421136864975317
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 0.8477612555916629,
+        "fedavg_mae_kmh": 1.739846724716585,
+        "fine_tune_mae_kmh": 1.243533094427479
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.0746269848809313,
+        "fedavg_mae_kmh": 2.018060045989592,
+        "fine_tune_mae_kmh": 1.0999372955578477
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.346268774502313,
+        "fedavg_mae_kmh": 2.4824264291507094,
+        "fine_tune_mae_kmh": 1.158396287106756
+      }
+    ]
+  },
+  {
+    "segment_key": "8000db8464a4a38fea54f09268c3f7c84a7b993fd82d5105cfa8b0049711a20c",
+    "validation_windows": 305,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.37704913029905224,
+        "fedavg_mae_kmh": 2.080560796768939,
+        "fine_tune_mae_kmh": 0.685590582206601
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 0.28524586450858197,
+        "fedavg_mae_kmh": 2.617483093699471,
+        "fine_tune_mae_kmh": 0.6970718149278985
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 0.39999994684438234,
+        "fedavg_mae_kmh": 3.104387137147247,
+        "fine_tune_mae_kmh": 0.8451642333484087
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 0.39999994684438234,
+        "fedavg_mae_kmh": 3.7264631455061865,
+        "fine_tune_mae_kmh": 0.7734058497381993
+      }
+    ]
+  },
+  {
+    "segment_key": "85cb56d0886b73cf1f43a3e807616055d1d007cec461767dbf6ffcc004ea4cf5",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.28656716489080175,
+        "fedavg_mae_kmh": 5.948011380522998,
+        "fine_tune_mae_kmh": 1.3818270854095915
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 0.38208954832447106,
+        "fedavg_mae_kmh": 7.390679738414821,
+        "fine_tune_mae_kmh": 1.187864236333477
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 0.4895522160316581,
+        "fedavg_mae_kmh": 9.003168200734835,
+        "fine_tune_mae_kmh": 1.2927073311449877
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 0.6208954996137477,
+        "fedavg_mae_kmh": 10.92668594531159,
+        "fine_tune_mae_kmh": 1.1473421748004742
+      }
+    ]
+  },
+  {
+    "segment_key": "8dc9eba24c8b2648b23e3a952087d8ad89b58aa46c3a4bd0a3ba134c27e41c5f",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.42089516760698,
+        "fedavg_mae_kmh": 6.27535550024972,
+        "fine_tune_mae_kmh": 2.1055689676484066
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.5761190891265868,
+        "fedavg_mae_kmh": 7.742196662034561,
+        "fine_tune_mae_kmh": 1.981002091649753
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.6686563477587344,
+        "fedavg_mae_kmh": 9.424066980205366,
+        "fine_tune_mae_kmh": 2.1478300454011605
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.9850741948654402,
+        "fedavg_mae_kmh": 11.4387780232216,
+        "fine_tune_mae_kmh": 2.457888215691296
+      }
+    ]
+  },
+  {
+    "segment_key": "8f00b13613c00ee9cb7c2df6420f011fb3dfe122fb86a44939c52817715c15b5",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.256716248526502,
+        "fedavg_mae_kmh": 1.695885986356593,
+        "fine_tune_mae_kmh": 1.3915487428209674
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.6238804788731818,
+        "fedavg_mae_kmh": 2.0691190902866534,
+        "fine_tune_mae_kmh": 1.7494341216870208
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.7910446622478429,
+        "fedavg_mae_kmh": 2.438465124991403,
+        "fine_tune_mae_kmh": 2.1063160390996223
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.9671640584717935,
+        "fedavg_mae_kmh": 2.7472197890281675,
+        "fine_tune_mae_kmh": 2.570835670784338
+      }
+    ]
+  },
+  {
+    "segment_key": "97e6ba30376cd7863185b0a7c1e56b0a0bed91a2813cde2f9ea062aa322b5f1b",
+    "validation_windows": 247,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.6963563698988694,
+        "fedavg_mae_kmh": 2.0542229136474703,
+        "fine_tune_mae_kmh": 1.7981280867870038
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 0.7570851032550519,
+        "fedavg_mae_kmh": 2.5753072939421,
+        "fine_tune_mae_kmh": 2.0710889598136006
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 0.9514170986438087,
+        "fedavg_mae_kmh": 2.971628465150532,
+        "fine_tune_mae_kmh": 2.305426959084113
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 0.9311741759419924,
+        "fedavg_mae_kmh": 3.5133419270940154,
+        "fine_tune_mae_kmh": 2.5328163876224625
+      }
+    ]
+  },
+  {
+    "segment_key": "98c035e44c5d82a33ebdc4bef23adc20f9e95dd087780286ce0564e14c3aae66",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.8119404230544817,
+        "fedavg_mae_kmh": 4.107776318379303,
+        "fine_tune_mae_kmh": 1.277180542162995
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 0.9791045551869406,
+        "fedavg_mae_kmh": 5.168144543135344,
+        "fine_tune_mae_kmh": 1.5174312388719018
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.191044857964587,
+        "fedavg_mae_kmh": 6.268462777493605,
+        "fine_tune_mae_kmh": 1.6358135988463216
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.2268657292892684,
+        "fedavg_mae_kmh": 7.669267329884999,
+        "fine_tune_mae_kmh": 1.7508506661030783
+      }
+    ]
+  },
+  {
+    "segment_key": "98d93e287a3343a94381373c1d60adf0a942abb2ed16d2c64fa2dd7887597228",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.21791046946796,
+        "fedavg_mae_kmh": 2.2794445804695584,
+        "fine_tune_mae_kmh": 1.5702302640943384
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.4985075149963152,
+        "fedavg_mae_kmh": 2.842358591841228,
+        "fine_tune_mae_kmh": 2.3769280483473594
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.7194030473481363,
+        "fedavg_mae_kmh": 3.2944236975997243,
+        "fine_tune_mae_kmh": 3.015007257105699
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.1671642758953036,
+        "fedavg_mae_kmh": 3.967939305839254,
+        "fine_tune_mae_kmh": 4.262754427852915
+      }
+    ]
+  },
+  {
+    "segment_key": "9a986755025b75ecb8df5e7c4062b9cf4fd935a239fe9e99195860c0f20b5b53",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.0,
+        "fedavg_mae_kmh": 16.0866841615136,
+        "fine_tune_mae_kmh": 1.1793738158781137
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 0.0,
+        "fedavg_mae_kmh": 18.976088560873002,
+        "fine_tune_mae_kmh": 2.171684008214011
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 0.0,
+        "fedavg_mae_kmh": 23.162585859156366,
+        "fine_tune_mae_kmh": 2.5363017758326745
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 0.0,
+        "fedavg_mae_kmh": 27.57294939525092,
+        "fine_tune_mae_kmh": 3.533747211143152
+      }
+    ]
+  },
+  {
+    "segment_key": "9adffb5b770f4527255b2c7145f12f111e6eff1ec6f573fad1609fe3debd43ca",
+    "validation_windows": 323,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 3.139318906116781,
+        "fedavg_mae_kmh": 3.2770148893997026,
+        "fine_tune_mae_kmh": 2.66739792794266
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 3.1114551238600314,
+        "fedavg_mae_kmh": 3.6109708202512643,
+        "fine_tune_mae_kmh": 2.627194584154123
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 3.198142393454679,
+        "fedavg_mae_kmh": 4.055449356235587,
+        "fine_tune_mae_kmh": 2.8061851648723377
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 3.2476780222665416,
+        "fedavg_mae_kmh": 4.621236912237232,
+        "fine_tune_mae_kmh": 2.72545195917596
+      }
+    ]
+  },
+  {
+    "segment_key": "9b3a45b3ce18745be38c9e897568bc3aa8ed3900d730c9a3ba7b2f930712cbdc",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.438805906096501,
+        "fedavg_mae_kmh": 1.8584625336661267,
+        "fine_tune_mae_kmh": 1.6415466845925175
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.659701440583414,
+        "fedavg_mae_kmh": 2.1244098825241204,
+        "fine_tune_mae_kmh": 1.6358666501828094
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.8119402387248935,
+        "fedavg_mae_kmh": 2.463098588274486,
+        "fine_tune_mae_kmh": 1.7640023670979401
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.062686493147665,
+        "fedavg_mae_kmh": 2.8399814016783416,
+        "fine_tune_mae_kmh": 1.579093529395203
+      }
+    ]
+  },
+  {
+    "segment_key": "9ecaa443cb42bb42f6a694ccded3cd833b853d0ffb893a1f6daa72617f0407a4",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.1582088399289259,
+        "fedavg_mae_kmh": 3.5469696560902384,
+        "fine_tune_mae_kmh": 2.082926943764758
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.6865671147161456,
+        "fedavg_mae_kmh": 4.560453901006214,
+        "fine_tune_mae_kmh": 2.5779352387385583
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 2.155223807292198,
+        "fedavg_mae_kmh": 5.425171315314165,
+        "fine_tune_mae_kmh": 3.024048288900461
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.4985073399187914,
+        "fedavg_mae_kmh": 6.465231739763004,
+        "fine_tune_mae_kmh": 3.31902713455371
+      }
+    ]
+  },
+  {
+    "segment_key": "a1c22083a6f281abb9f3e677cefaa73733bc4dfd24b2ebce48fe32ec1b1d5f19",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.146268323997953,
+        "fedavg_mae_kmh": 3.6833805027292734,
+        "fine_tune_mae_kmh": 1.368030084424944
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.137313118265636,
+        "fedavg_mae_kmh": 4.5996840003711075,
+        "fine_tune_mae_kmh": 1.2713682929081704
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.238805609674596,
+        "fedavg_mae_kmh": 5.505384892848,
+        "fine_tune_mae_kmh": 1.384907667672456
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.1731339792707074,
+        "fedavg_mae_kmh": 6.692851097548186,
+        "fine_tune_mae_kmh": 1.5110420216375322
+      }
+    ]
+  },
+  {
+    "segment_key": "bcc18bae4b1c24c691098c93c484baa206a10329e027c834030ed716184287b3",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.2656716446378338,
+        "fedavg_mae_kmh": 3.658787429154809,
+        "fine_tune_mae_kmh": 1.9004930385902747
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.4358208727480761,
+        "fedavg_mae_kmh": 4.580655939543425,
+        "fine_tune_mae_kmh": 2.0641714850468422
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.6597014526822673,
+        "fedavg_mae_kmh": 5.46209914079353,
+        "fine_tune_mae_kmh": 2.3961500157171223
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.7582088989997977,
+        "fedavg_mae_kmh": 6.657490393652845,
+        "fine_tune_mae_kmh": 2.621278121222311
+      }
+    ]
+  },
+  {
+    "segment_key": "bf5036e414fd039efe7450451fed7ec54d1db56b1655742c5511e971e2d94846",
+    "validation_windows": 311,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.012861661205721,
+        "fedavg_mae_kmh": 1.665823406153553,
+        "fine_tune_mae_kmh": 1.3396176187938433
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.2700963970932546,
+        "fedavg_mae_kmh": 1.9870877200767543,
+        "fine_tune_mae_kmh": 1.3375391891148312
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.536977421432446,
+        "fedavg_mae_kmh": 2.4144443288876696,
+        "fine_tune_mae_kmh": 1.4190727510636258
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.8553053696439197,
+        "fedavg_mae_kmh": 2.766140112347925,
+        "fine_tune_mae_kmh": 1.5036491132625813
+      }
+    ]
+  },
+  {
+    "segment_key": "c11c1e8770e5345cfa143d9b0b3082870b3df5e6b26ce60e584f2a354b40070a",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.8238806632027698,
+        "fedavg_mae_kmh": 3.8243611752097286,
+        "fine_tune_mae_kmh": 1.1642293314435588
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.053731294888169,
+        "fedavg_mae_kmh": 4.840592122789639,
+        "fine_tune_mae_kmh": 1.5250292560947476
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.2447760678049344,
+        "fedavg_mae_kmh": 5.851861175138559,
+        "fine_tune_mae_kmh": 1.7433807212914993
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.4985074089534247,
+        "fedavg_mae_kmh": 7.18300422163152,
+        "fine_tune_mae_kmh": 1.8058432810342133
+      }
+    ]
+  },
+  {
+    "segment_key": "c852af5c23744daa7fc5bd8164aab2e959bb327c71e245bbfbd749c49ea022fb",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.6208952900189072,
+        "fedavg_mae_kmh": 3.5819001809874575,
+        "fine_tune_mae_kmh": 1.099885293263108
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 0.7402982644180753,
+        "fedavg_mae_kmh": 4.574952609859296,
+        "fine_tune_mae_kmh": 1.2661673036973868
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 0.9134325813891283,
+        "fedavg_mae_kmh": 5.532602048987773,
+        "fine_tune_mae_kmh": 1.2826095605964092
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.0626862547290858,
+        "fedavg_mae_kmh": 6.770988778213956,
+        "fine_tune_mae_kmh": 1.4425769588840542
+      }
+    ]
+  },
+  {
+    "segment_key": "cd9a37c2828471152c2bffc50ebee6f81bf05419fbb9302052a11245a2fa4cc5",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 3.056716006193588,
+        "fedavg_mae_kmh": 3.1527684889622587,
+        "fine_tune_mae_kmh": 3.070496808592953
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 3.420895052312025,
+        "fedavg_mae_kmh": 3.378081903528811,
+        "fine_tune_mae_kmh": 3.416396515227076
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 3.3731338668225415,
+        "fedavg_mae_kmh": 3.5443628720383145,
+        "fine_tune_mae_kmh": 3.304942909461349
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 3.7014920707958847,
+        "fedavg_mae_kmh": 3.8497356727941714,
+        "fine_tune_mae_kmh": 3.601878703530155
+      }
+    ]
+  },
+  {
+    "segment_key": "d18b3a7f6b74fab9926b4044b3fd437786f37f58bcaa632a3b5aea6694af51e7",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.1641790763655706,
+        "fedavg_mae_kmh": 1.3867947501922722,
+        "fine_tune_mae_kmh": 1.6530012351363452
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.5552238699215561,
+        "fedavg_mae_kmh": 1.673135373485622,
+        "fine_tune_mae_kmh": 2.051019173771588
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.84477605855287,
+        "fedavg_mae_kmh": 1.8186658017670931,
+        "fine_tune_mae_kmh": 2.116359628136478
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.020895437696087,
+        "fedavg_mae_kmh": 1.9178735992801723,
+        "fine_tune_mae_kmh": 2.29356114188237
+      }
+    ]
+  },
+  {
+    "segment_key": "d85061f15c55e2368c39a9dd82128a7e69d6142095c61fdafebac71c541e93b6",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.6567163798346448,
+        "fedavg_mae_kmh": 0.8099485338623844,
+        "fine_tune_mae_kmh": 0.8204615858063768
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 0.9761194179307169,
+        "fedavg_mae_kmh": 1.0020453054513505,
+        "fine_tune_mae_kmh": 1.0728864184066431
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.3343283856092993,
+        "fedavg_mae_kmh": 1.179724470359176,
+        "fine_tune_mae_kmh": 1.2231506253356363
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.7402985597724345,
+        "fedavg_mae_kmh": 1.3265655131482366,
+        "fine_tune_mae_kmh": 1.3456665138700115
+      }
+    ]
+  },
+  {
+    "segment_key": "de09507dbebb61c5e1993b054cd849a6c754fd5ebb3c06be252ccff077a6591b",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.9970149150535242,
+        "fedavg_mae_kmh": 3.279170544111907,
+        "fine_tune_mae_kmh": 1.2566395175990774
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.0567164104376265,
+        "fedavg_mae_kmh": 4.054583454487929,
+        "fine_tune_mae_kmh": 1.3194427849641486
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.1880597054068722,
+        "fedavg_mae_kmh": 4.808269207513154,
+        "fine_tune_mae_kmh": 1.3338441873664286
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.2656716389442557,
+        "fedavg_mae_kmh": 5.827448098339252,
+        "fine_tune_mae_kmh": 1.3963925507531236
+      }
+    ]
+  },
+  {
+    "segment_key": "e0e47c3e451b23427a487ac01780ad5387b25a6ef247fcb517c75ac6a9d57765",
+    "validation_windows": 311,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.13504823266118285,
+        "fedavg_mae_kmh": 4.208570972516222,
+        "fine_tune_mae_kmh": 1.097767890841248
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 0.22508039313497266,
+        "fedavg_mae_kmh": 5.3107882945100595,
+        "fine_tune_mae_kmh": 0.9945734237167996
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 0.2700964446236466,
+        "fedavg_mae_kmh": 6.456500069121456,
+        "fine_tune_mae_kmh": 1.076170975372339
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 0.36655945793225453,
+        "fedavg_mae_kmh": 7.86055995528721,
+        "fine_tune_mae_kmh": 1.0278149187756505
+      }
+    ]
+  },
+  {
+    "segment_key": "e1615abe186d62abd579cbeead461b2dec9fe65aabc22a9bfffd1f8f48c2cbe2",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.5373134694882293,
+        "fedavg_mae_kmh": 5.026837628990856,
+        "fine_tune_mae_kmh": 1.4492312940198984
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 0.7582089844034678,
+        "fedavg_mae_kmh": 6.274944591522217,
+        "fine_tune_mae_kmh": 1.1962465905431492
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 0.7552238951868085,
+        "fedavg_mae_kmh": 7.648251310391212,
+        "fine_tune_mae_kmh": 1.3348100776103005
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 0.8149254702810032,
+        "fedavg_mae_kmh": 9.329252579318943,
+        "fine_tune_mae_kmh": 1.200922204843208
+      }
+    ]
+  },
+  {
+    "segment_key": "e43082d7c22ce5141f4c841186469cf359cc1c5dd87093d187c626fff1d22f78",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.0,
+        "fedavg_mae_kmh": 1.8044587501839027,
+        "fine_tune_mae_kmh": 0.04318538886397632
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 0.0,
+        "fedavg_mae_kmh": 2.380995419843873,
+        "fine_tune_mae_kmh": 0.05262462950464505
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 0.0,
+        "fedavg_mae_kmh": 2.8622958820257614,
+        "fine_tune_mae_kmh": 0.08487250377882773
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 0.0,
+        "fedavg_mae_kmh": 3.517471517377825,
+        "fine_tune_mae_kmh": 0.0881332781777453
+      }
+    ]
+  },
+  {
+    "segment_key": "e82dd2c84509847af2d1602912a438c78a18aa00dd4b8d0bd58e8b86bce7f7f3",
+    "validation_windows": 274,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 2.259123844821958,
+        "fedavg_mae_kmh": 2.8423778662716384,
+        "fine_tune_mae_kmh": 2.432308617734561
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 2.583941333485346,
+        "fedavg_mae_kmh": 3.3603462929273173,
+        "fine_tune_mae_kmh": 2.57501319725148
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 2.8759120815861836,
+        "fedavg_mae_kmh": 3.7159469458308534,
+        "fine_tune_mae_kmh": 2.6750932061759225
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 3.116787956578888,
+        "fedavg_mae_kmh": 4.2314440760299235,
+        "fine_tune_mae_kmh": 2.882519810739225
+      }
+    ]
+  },
+  {
+    "segment_key": "f5bf036f4040c02eb22ecfd38a945410f4c8f52868e9ca7246ba039a8d3bde78",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.785074619748699,
+        "fedavg_mae_kmh": 1.9265929006818514,
+        "fine_tune_mae_kmh": 1.6292892794110883
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.9850746738376903,
+        "fedavg_mae_kmh": 2.1433157774939464,
+        "fine_tune_mae_kmh": 1.942269833408185
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 2.083582092399028,
+        "fedavg_mae_kmh": 2.3840390691116675,
+        "fine_tune_mae_kmh": 1.9238424240653194
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 2.262686604172436,
+        "fedavg_mae_kmh": 2.651749816937233,
+        "fine_tune_mae_kmh": 1.8358931114424522
+      }
+    ]
+  },
+  {
+    "segment_key": "fb2d7492f8c4d36636de772cba20e617c0033b9ca37f49c857f0d8e50fd97344",
+    "validation_windows": 335,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 0.6388059808247125,
+        "fedavg_mae_kmh": 3.5485627836255884,
+        "fine_tune_mae_kmh": 1.2233345391145394
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 0.8119403141648022,
+        "fedavg_mae_kmh": 4.5434957863679575,
+        "fine_tune_mae_kmh": 1.4372537299768249
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 0.9641791112387358,
+        "fedavg_mae_kmh": 5.4824130520891785,
+        "fine_tune_mae_kmh": 1.3189095635912311
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.017910436374038,
+        "fedavg_mae_kmh": 6.6985027231387235,
+        "fine_tune_mae_kmh": 1.5565953514469204
+      }
+    ]
+  },
+  {
+    "segment_key": "ffa6d3564ff0255d20be7842e8d0b6a2d44c15468055d4868a2dd943ff1dce23",
+    "validation_windows": 313,
+    "horizons": [
+      {
+        "minutes": 15,
+        "persistence_mae_kmh": 1.0191692810850783,
+        "fedavg_mae_kmh": 2.6462215055672886,
+        "fine_tune_mae_kmh": 1.4683059408260992
+      },
+      {
+        "minutes": 30,
+        "persistence_mae_kmh": 1.3035143217720544,
+        "fedavg_mae_kmh": 3.3281710269732976,
+        "fine_tune_mae_kmh": 1.6238333268668323
+      },
+      {
+        "minutes": 45,
+        "persistence_mae_kmh": 1.5623002277014735,
+        "fedavg_mae_kmh": 3.9068751826453894,
+        "fine_tune_mae_kmh": 1.8120291412067109
+      },
+      {
+        "minutes": 60,
+        "persistence_mae_kmh": 1.8690094189902844,
+        "fedavg_mae_kmh": 4.774275829235966,
+        "fine_tune_mae_kmh": 2.1066323815824126
+      }
+    ]
+  }
+]

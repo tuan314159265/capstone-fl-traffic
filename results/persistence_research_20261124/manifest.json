@@ -1,0 +1,87 @@
+{
+  "weather_rows": 26409,
+  "weather_last_collected_at_utc": "2026-11-23T13:27:11.880250+00:00",
+  "source_sha256": {
+    "snapshot.csv": "fe1f0a8ee01039f6e4429ff603439bf1572fcd7bbda99d003309c25ca6036743",
+    "tomtom.csv": "9b614d115e8c6746072fe5cc23b52479a4b32bfd0f3034f29521878f34258855",
+    "segments.csv": "41da103cf222831c2b84ab94645f3c22d04aba699ab1b76c38c861dfed604b5d",
+    "weather.csv": "4861896ec5d30c1c64d51362afc198ae30606ad308405b1ba79fe0d1f4ce2e62",
+    "weather_mapping.csv": "64981d85fd7d02f432cbf2506e223a3ec41da49cf938b2b2f1c3bf5e151bf942",
+    "weather_cells.csv": "208da53b8c4357f947540086531edd51284339a6d7c3c546182c4a9e6cb19bd8"
+  },
+  "exported_at_utc": "2026-11-23T21:11:34.638593+00:00",
+  "raw_rows": 108167,
+  "rejected": {
+    "off_grid_or_future": 123,
+    "invalid_speed_or_confidence": 1416,
+    "duplicate_segment_slot": 10865
+  },
+  "valid_segment_slots": 95763,
+  "candidate_windows": 90819,
+  "history": 8,
+  "horizon_minutes": 15,
+  "periods": {
+    "full": {
+      "target_slots": [
+        1992135,
+        1994390
+      ],
+      "target_range_utc": [
+        "2026-10-25T09:45:00+00:00",
+        "2026-11-17T21:30:00+00:00"
+      ],
+      "cutoffs_utc": [
+        "2026-11-06T03:30:00+00:00",
+        "2026-11-09T16:00:00+00:00",
+        "2026-11-13T04:45:00+00:00"
+      ],
+      "eligible_clients": 60,
+      "train": 26551,
+      "eligible_train": 6009,
+      "validation": 26461,
+      "eligible_validation": 19265,
+      "test_local_aux": 20886,
+      "eligible_test_local_aux": 19025,
+      "test_final": 16921,
+      "eligible_test_final": 16921,
+      "legacy_runner_client_limit": 30,
+      "fits_legacy_runner_client_limit": false,
+      "persistence_validation_macro_mae_kmh": 1.2708057555686594
+    },
+    "from_06_nov": {
+      "target_slots": [
+        1993220,
+        1994390
+      ],
+      "target_range_utc": [
+        "2026-11-05T17:00:00+00:00",
+        "2026-11-17T21:30:00+00:00"
+      ],
+      "cutoffs_utc": [
+        "2026-11-11T19:15:00+00:00",
+        "2026-11-13T15:00:00+00:00",
+        "2026-11-15T11:00:00+00:00"
+      ],
+      "eligible_clients": 45,
+      "train": 43067,
+      "eligible_train": 25090,
+      "validation": 9839,
+      "eligible_validation": 7430,
+      "test_local_aux": 7994,
+      "eligible_test_local_aux": 7639,
+      "test_final": 6596,
+      "eligible_test_final": 6596,
+      "legacy_runner_client_limit": 30,
+      "fits_legacy_runner_client_limit": false,
+      "persistence_validation_macro_mae_kmh": 1.4333669940281402
+    }
+  },
+  "artifact_sha256": {
+    "coverage_daily.csv": "ab8c0ed17a92a1347c9ad2c2a3babb84c41fb5729d2a0feac668e996c7f108fd",
+    "coverage_split.csv": "7f830a5a02d258ee998d282c7467612d9a88350f55d487efa7c034b85c4da2ca",
+    "persistence_validation.csv": "3dae362097678795b19de1d189457c903cc287989c7466f5736db1beb5e0aaec",
+    "point_segment_mapping.csv": "4679fa65c8f15b6cbbeccf4636211bd79b80b037f75f69aac9dfd12271cc4e67",
+    "segment_geometry_hashes.csv": "e3434cf7d96c573dc6b66e43dfca4b675eebb56264096643e1f8b0436108258a",
+    "segment_slots.csv": "1c4cb7ba11bac500b2f92983363ea0780df69609575b75a588de32e45b6865d9"
+  }
+}

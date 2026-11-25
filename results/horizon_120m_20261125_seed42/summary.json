@@ -1,0 +1,63 @@
+{
+  "seed": 42,
+  "split": "validation",
+  "fine_tune_epochs": 10,
+  "snapshot_sha256": "9b614d115e8c6746072fe5cc23b52479a4b32bfd0f3034f29521878f34258855",
+  "common_clients": 59,
+  "common_validation_windows": 18713,
+  "validation_sha256": "5eeb251994a1f1b3495fbc6f195b9624f13cce1a82a3ba93a1c81ed2b9581159",
+  "excluded_source_clients": [
+    {
+      "segment_key": "a738b31f06dd564b7622a590b1807da038a4c9f0d8be607278242ec95893bf78",
+      "train_windows": 0,
+      "validation_windows": 70,
+      "previously_evaluated": true,
+      "reason": "fewer_than_three_train_windows"
+    }
+  ],
+  "train_clients": 81,
+  "train_windows": 25178,
+  "horizons": [
+    {
+      "minutes": 120,
+      "persistence_macro_mae_kmh": 2.595931512592355,
+      "fedavg_macro_mae_kmh": 8.432548527454038,
+      "fine_tune_macro_mae_kmh": 3.1277945715181126,
+      "fine_tune_segments_beating_persistence": 34,
+      "change_groups": [
+        {
+          "change_kmh": "unchanged",
+          "windows": 8390,
+          "share": 0.4483514134558863,
+          "persistence_mae_kmh": 0.0,
+          "fedavg_mae_kmh": 11.417572227678082,
+          "fine_tune_mae_kmh": 3.2749166226074435
+        },
+        {
+          "change_kmh": "0_to_2",
+          "windows": 3771,
+          "share": 0.2015176615187303,
+          "persistence_mae_kmh": 1.447096181908453,
+          "fedavg_mae_kmh": 5.414187093149032,
+          "fine_tune_mae_kmh": 2.556719694702482
+        },
+        {
+          "change_kmh": "2_to_5",
+          "windows": 3119,
+          "share": 0.16667557313097847,
+          "persistence_mae_kmh": 3.8207756842356075,
+          "fedavg_mae_kmh": 5.781545449178469,
+          "fine_tune_mae_kmh": 2.639795552111467
+        },
+        {
+          "change_kmh": "above_5",
+          "windows": 3433,
+          "share": 0.18345535189440496,
+          "persistence_mae_kmh": 9.099038402436253,
+          "fedavg_mae_kmh": 7.6822921276057805,
+          "fine_tune_mae_kmh": 3.9772112982512007
+        }
+      ]
+    }
+  ]
+}

@@ -13,7 +13,7 @@ import yaml
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--config", type=Path, default=ROOT / "configs/fedavg_smoke.yaml")
+    parser.add_argument("--config", type=Path, default=ROOT / "configs/examples/fedavg_smoke.yaml")
     parser.add_argument("--output-dir", type=Path, default=ROOT / "results/fedavg_smoke")
     args = parser.parse_args()
     config = yaml.safe_load(args.config.read_text())
@@ -28,8 +28,8 @@ def main():
         (args.output_dir / "data_manifest.json").write_text(json.dumps(manifest, indent=2)+"\n")
     if config["train"]["device"] != "cpu":
         parser.error("The bounded smoke runner currently supports CPU only.")
-    if not 2 <= config["fl"]["num_clients"] <= 30 or not 1 <= config["fl"]["num_rounds"] <= 10:
-        parser.error("Runs require 2-30 clients and 1-10 rounds.")
+    if not 2 <= config["fl"]["num_clients"] <= 100 or not 1 <= config["fl"]["num_rounds"] <= 10:
+        parser.error("Runs require 2-100 clients and 1-10 rounds.")
     print("REAL TOMTOM: small-data pilot, not a research benchmark." if real else "SYNTHETIC DATA: pipeline check only.", flush=True)
     from src.fl.server import run_fedavg
     report = run_fedavg(config, args.output_dir)

@@ -1,0 +1,61 @@
+{
+  "method": "ditto",
+  "seed": 42,
+  "config": {
+    "experiment": "fedavg_cohort_comparison",
+    "seed": 42,
+    "dataset": {
+      "name": "tomtom-snapshot",
+      "path": "/home/tuan/Documents/School/261/DACN/capstone-fl-traffic/data/raw/research_20261124/tomtom.csv",
+      "sample_minutes": 15,
+      "hist_len": 8,
+      "horizons": [
+        1
+      ],
+      "target_slots": [
+        1992135,
+        1994390
+      ],
+      "cohort_path": "/home/tuan/Documents/School/261/DACN/capstone-fl-traffic/data/plans/fedavg_cohorts_research_20261124.csv",
+      "cohort_branch": "b"
+    },
+    "fl": {
+      "strategy": "fedavg",
+      "num_clients": 82,
+      "num_rounds": 10,
+      "local_epochs": 2,
+      "ditto": {
+        "lambda": 0.01,
+        "local_epochs": 1,
+        "lr": 0.003
+      }
+    },
+    "model": {
+      "backbone": "gru",
+      "hidden_dim": 16
+    },
+    "train": {
+      "device": "cpu",
+      "batch_size": 16,
+      "lr": 0.003
+    }
+  },
+  "snapshot_sha256": "9b614d115e8c6746072fe5cc23b52479a4b32bfd0f3034f29521878f34258855",
+  "validation_sha256": "5a872d7a11d49f43a270b28fdb56c01ef6c9c0ae9cef755908992724d5b3ddac",
+  "reference_checkpoint": "/home/tuan/Documents/School/261/DACN/capstone-fl-traffic/results/cohort_main_20261124_seed42_verified/b/model.pt",
+  "global_branch_matches_fedavg": true,
+  "validation_segments": 60,
+  "validation_windows": 19265,
+  "evaluation_split": "validation",
+  "selected_round": 10,
+  "ditto_macro_mae_kmh": 2.739906891187032,
+  "fedavg_macro_mae_kmh": 3.04586467842261,
+  "persistence_macro_mae_kmh": 1.2708056875064826,
+  "macro_improvement_vs_fedavg_kmh": 0.3059577872355779,
+  "segments_improved_vs_fedavg": 26,
+  "segments_equal_vs_fedavg": 0,
+  "segments_worsened_vs_fedavg": 34,
+  "segments_beating_persistence": 0,
+  "personal_train_window_presentations": 265510,
+  "logical_model_bytes": 10086000
+}

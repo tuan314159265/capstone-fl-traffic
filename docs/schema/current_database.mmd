@@ -2,190 +2,345 @@ erDiagram
     direction LR
 
     sample_intersections {
-        text intersection_id PK "NOT NULL"
-        text name "NOT NULL"
-        text city "NOT NULL"
-        char country_code "NOT NULL"
-        text assigned_provider "NOT NULL"
+        text intersection_id PK "text; NOT NULL"
+        text name "text; NOT NULL"
+        text city "text; NOT NULL"
+        character country_code "character(2); NOT NULL"
+        text assigned_provider "text; NOT NULL"
         geometry location "geometry(Point,4326); NOT NULL"
-        timestamptz created_at "NOT NULL"
+        timestamp_with_time_zone created_at "timestamp with time zone; NOT NULL"
     }
 
     sample_query_points {
-        text query_point_id PK "NOT NULL"
-        text intersection_id FK "NOT NULL"
-        text approach_label "NOT NULL"
+        text query_point_id PK "text; NOT NULL"
+        text intersection_id FK "text; NOT NULL"
+        text approach_label "text; NOT NULL"
         geometry location "geometry(Point,4326); NOT NULL"
-        timestamptz created_at "NOT NULL"
+        timestamp_with_time_zone created_at "timestamp with time zone; NOT NULL"
     }
 
     data_source_assignments {
-        text intersection_id PK, FK "NOT NULL"
-        text provider "NOT NULL"
-        text acquisition_mode "NOT NULL"
-        text access_status "NOT NULL"
-        jsonb provider_config "NOT NULL"
-        timestamptz updated_at "NOT NULL"
+        text intersection_id PK, FK "text; NOT NULL"
+        text provider "text; NOT NULL"
+        text acquisition_mode "text; NOT NULL"
+        text access_status "text; NOT NULL"
+        jsonb provider_config "jsonb; NOT NULL"
+        timestamp_with_time_zone updated_at "timestamp with time zone; NOT NULL"
     }
 
     road_segments {
-        bigint segment_id PK "NOT NULL"
-        text provider "NOT NULL"
-        text segment_key "NOT NULL"
-        text functional_road_class
+        bigint segment_id PK "bigint; NOT NULL"
+        text provider "text; NOT NULL"
+        text segment_key "text; NOT NULL"
+        text functional_road_class "text"
         geometry geometry "geometry(LineString,4326); NOT NULL"
-        timestamptz first_seen_at "NOT NULL"
-        timestamptz last_seen_at "NOT NULL"
+        timestamp_with_time_zone first_seen_at "timestamp with time zone; NOT NULL"
+        timestamp_with_time_zone last_seen_at "timestamp with time zone; NOT NULL"
     }
 
     traffic_observations {
-        bigint observation_id PK "NOT NULL"
-        text query_point_id FK "NOT NULL"
-        bigint segment_id FK "NOT NULL"
-        text provider "NOT NULL"
-        timestamptz source_updated_at
-        timestamptz collected_at "NOT NULL"
-        float8 current_speed_kmh
-        float8 free_flow_speed_kmh
-        float8 current_travel_time_s
-        float8 free_flow_travel_time_s
-        float8 confidence
-        bool road_closed
-        jsonb raw_response "NOT NULL"
+        bigint observation_id PK "bigint; NOT NULL"
+        text query_point_id FK "text; NOT NULL"
+        bigint segment_id FK "bigint; NOT NULL"
+        text provider "text; NOT NULL"
+        timestamp_with_time_zone source_updated_at "timestamp with time zone"
+        timestamp_with_time_zone collected_at "timestamp with time zone; NOT NULL"
+        double_precision current_speed_kmh "double precision"
+        double_precision free_flow_speed_kmh "double precision"
+        double_precision current_travel_time_s "double precision"
+        double_precision free_flow_travel_time_s "double precision"
+        double_precision confidence "double precision"
+        boolean road_closed "boolean"
+        jsonb raw_response "jsonb; NOT NULL"
     }
 
     provider_events {
-        bigint event_id PK "NOT NULL"
-        text intersection_id FK
-        text provider "NOT NULL"
-        text provider_event_id
-        text event_type "NOT NULL"
-        timestamptz observed_at
-        timestamptz collected_at "NOT NULL"
+        bigint event_id PK "bigint; NOT NULL"
+        text intersection_id FK "text"
+        text provider "text; NOT NULL"
+        text provider_event_id "text"
+        text event_type "text; NOT NULL"
+        timestamp_with_time_zone observed_at "timestamp with time zone"
+        timestamp_with_time_zone collected_at "timestamp with time zone; NOT NULL"
         geometry geometry "geometry(Geometry,4326)"
-        float8 speed_kmh
-        float8 regular_speed_kmh
-        float8 reliability
-        float8 confidence
-        jsonb raw_payload "NOT NULL"
+        double_precision speed_kmh "double precision"
+        double_precision regular_speed_kmh "double precision"
+        double_precision reliability "double precision"
+        double_precision confidence "double precision"
+        jsonb raw_payload "jsonb; NOT NULL"
     }
 
     here_ingestion_runs {
-        uuid run_id PK "NOT NULL"
-        text area_id "NOT NULL"
-        timestamptz slot_start "NOT NULL"
-        timestamptz collected_at "NOT NULL"
-        timestamptz source_updated_at
-        int http_status
-        text status "NOT NULL"
-        text payload_sha256
-        jsonb raw_payload
-        int inserted_records "NOT NULL"
-        int duplicate_records "NOT NULL"
-        int rejected_records "NOT NULL"
-        text error_type
-        text adapter_version "NOT NULL"
+        uuid run_id PK "uuid; NOT NULL"
+        text area_id "text; NOT NULL"
+        timestamp_with_time_zone slot_start "timestamp with time zone; NOT NULL"
+        timestamp_with_time_zone collected_at "timestamp with time zone; NOT NULL"
+        timestamp_with_time_zone source_updated_at "timestamp with time zone"
+        integer http_status "integer"
+        text status "text; NOT NULL"
+        text payload_sha256 "text"
+        jsonb raw_payload "jsonb"
+        integer inserted_records "integer; NOT NULL"
+        integer duplicate_records "integer; NOT NULL"
+        integer rejected_records "integer; NOT NULL"
+        text error_type "text"
+        text adapter_version "text; NOT NULL"
     }
 
     here_flow_segments {
-        text segment_key PK "NOT NULL"
-        text description
-        float8 length_m
+        text segment_key PK "text; NOT NULL"
+        text description "text"
+        double_precision length_m "double precision"
         geometry geometry "geometry(MultiLineString,4326); NOT NULL"
-        timestamptz first_seen_at "NOT NULL"
-        timestamptz last_seen_at "NOT NULL"
+        timestamp_with_time_zone first_seen_at "timestamp with time zone; NOT NULL"
+        timestamp_with_time_zone last_seen_at "timestamp with time zone; NOT NULL"
     }
 
     here_flow_observations {
-        bigint observation_id PK "NOT NULL"
-        uuid run_id FK "NOT NULL"
-        text segment_key FK "NOT NULL"
-        timestamptz source_updated_at "NOT NULL"
-        timestamptz collected_at "NOT NULL"
-        float8 current_speed_kmh
-        float8 free_flow_speed_kmh
-        float8 speed_uncapped_kmh
-        float8 confidence
-        text data_basis "NOT NULL"
-        float8 jam_factor
-        text traversability
-        text item_sha256 "NOT NULL"
+        bigint observation_id PK "bigint; NOT NULL"
+        uuid run_id FK "uuid; NOT NULL"
+        text segment_key FK "text; NOT NULL"
+        timestamp_with_time_zone source_updated_at "timestamp with time zone; NOT NULL"
+        timestamp_with_time_zone collected_at "timestamp with time zone; NOT NULL"
+        double_precision current_speed_kmh "double precision"
+        double_precision free_flow_speed_kmh "double precision"
+        double_precision speed_uncapped_kmh "double precision"
+        double_precision confidence "double precision"
+        text data_basis "text; NOT NULL"
+        double_precision jam_factor "double precision"
+        text traversability "text"
+        text item_sha256 "text; NOT NULL"
     }
 
     osm_road_snapshots {
-        text snapshot_id PK "NOT NULL"
-        timestamptz fetched_at "NOT NULL"
-        timestamptz osm_base_at
-        jsonb metadata "NOT NULL"
+        text snapshot_id PK "text; NOT NULL"
+        timestamp_with_time_zone fetched_at "timestamp with time zone; NOT NULL"
+        timestamp_with_time_zone osm_base_at "timestamp with time zone"
+        jsonb metadata "jsonb; NOT NULL"
     }
 
     osm_road_edges {
-        text snapshot_id PK, FK "NOT NULL"
-        text edge_key PK "NOT NULL"
-        jsonb tags "NOT NULL"
-        jsonb directed_edges "NOT NULL"
+        text snapshot_id PK, FK "text; NOT NULL"
+        text edge_key PK "text; NOT NULL"
+        jsonb tags "jsonb; NOT NULL"
+        jsonb directed_edges "jsonb; NOT NULL"
         geometry geometry "geometry(LineString,4326); NOT NULL"
     }
 
     osm_road_nodes {
-        text snapshot_id PK, FK "NOT NULL"
-        bigint node_id PK "NOT NULL"
+        text snapshot_id PK, FK "text; NOT NULL"
+        bigint node_id PK "bigint; NOT NULL"
         geometry location "geometry(Point,4326); NOT NULL"
-        int street_count
+        integer street_count "integer"
     }
 
     traffic_integration_runs {
-        text integration_id PK "NOT NULL"
-        text osm_snapshot_id FK "NOT NULL"
-        timestamptz built_at "NOT NULL"
-        text method "NOT NULL"
-        text source_geometry_sha256 "NOT NULL"
-        jsonb audit "NOT NULL"
+        text integration_id PK "text; NOT NULL"
+        text osm_snapshot_id FK "text; NOT NULL"
+        timestamp_with_time_zone built_at "timestamp with time zone; NOT NULL"
+        text method "text; NOT NULL"
+        text source_geometry_sha256 "text; NOT NULL"
+        jsonb audit "jsonb; NOT NULL"
     }
 
     traffic_source_links {
-        text integration_id PK, FK "NOT NULL"
-        text query_point_id PK, FK "NOT NULL"
-        text tomtom_segment_key "NOT NULL; Logical reference - no SQL FK"
-        text here_segment_key FK
-        text osm_snapshot_id FK "NOT NULL"
-        text osm_edge_key FK
-        text status "NOT NULL"
-        float8 spatial_score
-        bool direction_resolved "NOT NULL"
-        jsonb metrics "NOT NULL"
+        text integration_id PK, FK "text; NOT NULL"
+        text query_point_id PK, FK "text; NOT NULL"
+        text tomtom_segment_key "text; NOT NULL"
+        text here_segment_key FK "text"
+        text osm_snapshot_id FK "text; NOT NULL"
+        text osm_edge_key FK "text"
+        text status "text; NOT NULL"
+        double_precision spatial_score "double precision"
+        boolean direction_resolved "boolean; NOT NULL"
+        jsonb metrics "jsonb; NOT NULL"
     }
 
-    %% SQL VIEW: no physical PK or FK
     traffic_multisource_latest {
-        text query_point_id "VIEW - no physical FK"
-        text integration_id
-        timestamptz mapping_available_at
-        text mapping_status
-        float8 spatial_score
-        bool direction_resolved
-        jsonb metrics
-        text osm_snapshot_id
-        text osm_edge_key
-        timestamptz osm_available_at
-        jsonb osm_tags
-        text mapped_tomtom_segment_key
-        text current_tomtom_segment_key
-        bigint tomtom_observation_id
-        timestamptz tomtom_collected_at
-        float8 tomtom_speed_kmh
-        float8 tomtom_confidence
-        text here_segment_key
-        bigint here_observation_id
-        timestamptz here_collected_at
-        timestamptz here_source_updated_at
-        float8 here_speed_kmh
-        float8 here_confidence
-        text here_data_basis
-        numeric here_availability_lag_s
-        numeric here_source_age_s
-        bool here_feature_eligible
-        text integration_readiness
+        text query_point_id "VIEW; text"
+        text integration_id "VIEW; text"
+        timestamp_with_time_zone mapping_available_at "VIEW; timestamp with time zone"
+        text mapping_status "VIEW; text"
+        double_precision spatial_score "VIEW; double precision"
+        boolean direction_resolved "VIEW; boolean"
+        jsonb metrics "VIEW; jsonb"
+        text osm_snapshot_id "VIEW; text"
+        text osm_edge_key "VIEW; text"
+        timestamp_with_time_zone osm_available_at "VIEW; timestamp with time zone"
+        jsonb osm_tags "VIEW; jsonb"
+        text mapped_tomtom_segment_key "VIEW; text"
+        text current_tomtom_segment_key "VIEW; text"
+        bigint tomtom_observation_id "VIEW; bigint"
+        timestamp_with_time_zone tomtom_collected_at "VIEW; timestamp with time zone"
+        double_precision tomtom_speed_kmh "VIEW; double precision"
+        double_precision tomtom_confidence "VIEW; double precision"
+        text here_segment_key "VIEW; text"
+        bigint here_observation_id "VIEW; bigint"
+        timestamp_with_time_zone here_collected_at "VIEW; timestamp with time zone"
+        timestamp_with_time_zone here_source_updated_at "VIEW; timestamp with time zone"
+        double_precision here_speed_kmh "VIEW; double precision"
+        double_precision here_confidence "VIEW; double precision"
+        text here_data_basis "VIEW; text"
+        numeric here_availability_lag_s "VIEW; numeric"
+        numeric here_source_age_s "VIEW; numeric"
+        boolean here_feature_eligible "VIEW; boolean"
+        text integration_readiness "VIEW; text"
+    }
+
+    tomtom_osm_match_runs {
+        text run_id PK "text; NOT NULL"
+        text osm_snapshot_id FK "text; NOT NULL"
+        timestamp_with_time_zone built_at "timestamp with time zone; NOT NULL"
+        timestamp_with_time_zone imported_at "timestamp with time zone; NOT NULL"
+        timestamp_with_time_zone source_exported_at "timestamp with time zone; NOT NULL"
+        text source_sha256 "text; NOT NULL"
+        jsonb policy "jsonb; NOT NULL"
+        jsonb summary "jsonb; NOT NULL"
+    }
+
+    tomtom_osm_matches {
+        text run_id PK, FK "text; NOT NULL"
+        text query_point_id PK, FK "text; NOT NULL"
+        text osm_snapshot_id FK "text; NOT NULL"
+        bigint tomtom_segment_id FK "bigint"
+        text tomtom_segment_key "text"
+        bigint source_observation_id FK "bigint"
+        timestamp_with_time_zone source_collected_at "timestamp with time zone"
+        text status "text; NOT NULL"
+        text geometry_status "text; NOT NULL"
+        text direction_status "text; NOT NULL"
+        boolean osm_forward_allowed "boolean; NOT NULL"
+        boolean osm_reverse_allowed "boolean; NOT NULL"
+        double_precision score "double precision"
+        jsonb metrics "jsonb; NOT NULL"
+        jsonb alternatives "jsonb; NOT NULL"
+    }
+
+    tomtom_osm_match_edges {
+        text run_id PK, FK "text; NOT NULL"
+        text query_point_id PK, FK "text; NOT NULL"
+        text osm_snapshot_id FK "text; NOT NULL"
+        text osm_edge_key PK, FK "text; NOT NULL"
+        integer sequence "integer; NOT NULL"
+        bigint from_node_id FK "bigint"
+        bigint to_node_id FK "bigint"
+        boolean geometry_forward "boolean"
+        boolean forward_allowed "boolean; NOT NULL"
+        boolean reverse_allowed "boolean; NOT NULL"
+        double_precision covered_tomtom_m "double precision; NOT NULL"
+        double_precision reference_weight "double precision; NOT NULL"
+    }
+
+    tomtom_osm_match_reviews {
+        bigint review_id PK "bigint; NOT NULL"
+        text run_id FK "text; NOT NULL"
+        text query_point_id FK "text; NOT NULL"
+        text decision "text; NOT NULL"
+        text travel_direction "text; NOT NULL"
+        text reviewer "text; NOT NULL"
+        text evidence "text; NOT NULL"
+        timestamp_with_time_zone reviewed_at "timestamp with time zone; NOT NULL"
+    }
+
+    tomtom_osm_latest {
+        text run_id "VIEW; text"
+        timestamp_with_time_zone mapping_available_at "VIEW; timestamp with time zone"
+        text osm_snapshot_id "VIEW; text"
+        timestamp_with_time_zone osm_available_at "VIEW; timestamp with time zone"
+        text query_point_id "VIEW; text"
+        bigint mapped_segment_id "VIEW; bigint"
+        text mapped_segment_key "VIEW; text"
+        text automatic_status "VIEW; text"
+        text geometry_status "VIEW; text"
+        double_precision score "VIEW; double precision"
+        jsonb metrics "VIEW; jsonb"
+        jsonb alternatives "VIEW; jsonb"
+        boolean osm_forward_allowed "VIEW; boolean"
+        boolean osm_reverse_allowed "VIEW; boolean"
+        bigint current_observation_id "VIEW; bigint"
+        bigint current_segment_id "VIEW; bigint"
+        text current_segment_key "VIEW; text"
+        timestamp_with_time_zone tomtom_collected_at "VIEW; timestamp with time zone"
+        double_precision tomtom_speed_kmh "VIEW; double precision"
+        double_precision tomtom_confidence "VIEW; double precision"
+        bigint review_id "VIEW; bigint"
+        text decision "VIEW; text"
+        text travel_direction "VIEW; text"
+        text reviewer "VIEW; text"
+        text evidence "VIEW; text"
+        timestamp_with_time_zone reviewed_at "VIEW; timestamp with time zone"
+        integer edge_count "VIEW; integer"
+        jsonb edges "VIEW; jsonb"
+        boolean review_valid "VIEW; boolean"
+        text status "VIEW; text"
+        text direction_status "VIEW; text"
+        boolean eligible_for_training "VIEW; boolean"
+    }
+
+    weather_cells {
+        text cell_id PK "text; NOT NULL"
+        geometry location "geometry(Point,4326); NOT NULL"
+        double_precision cell_size_degrees "double precision; NOT NULL"
+        timestamp_with_time_zone created_at "timestamp with time zone; NOT NULL"
+    }
+
+    weather_point_assignments {
+        text config_version PK "text; NOT NULL"
+        text query_point_id PK, FK "text; NOT NULL"
+        text cell_id FK "text; NOT NULL"
+        timestamp_with_time_zone available_at "timestamp with time zone; NOT NULL"
+    }
+
+    weather_ingestion_runs {
+        uuid run_id PK "uuid; NOT NULL"
+        text cell_id FK "text; NOT NULL"
+        timestamp_with_time_zone slot_start "timestamp with time zone; NOT NULL"
+        timestamp_with_time_zone collected_at "timestamp with time zone; NOT NULL"
+        integer http_status "integer"
+        text status "text; NOT NULL"
+        text error_type "text"
+        text payload_sha256 "text"
+        jsonb raw_payload "jsonb"
+    }
+
+    weather_observations {
+        bigint observation_id PK "bigint; NOT NULL"
+        uuid run_id FK "uuid; NOT NULL"
+        text cell_id FK "text; NOT NULL"
+        timestamp_with_time_zone observed_at "timestamp with time zone; NOT NULL"
+        timestamp_with_time_zone collected_at "timestamp with time zone; NOT NULL"
+        integer interval_seconds "integer; NOT NULL"
+        double_precision temperature_c "double precision"
+        double_precision relative_humidity_pct "double precision"
+        double_precision precipitation_mm "double precision"
+        double_precision rain_mm "double precision"
+        double_precision wind_speed_kmh "double precision"
+        integer weather_code "integer"
+        double_precision model_latitude "double precision; NOT NULL"
+        double_precision model_longitude "double precision; NOT NULL"
+        text payload_sha256 "text; NOT NULL"
+    }
+
+    traffic_weather_latest {
+        text query_point_id "VIEW; text"
+        bigint tomtom_observation_id "VIEW; bigint"
+        timestamp_with_time_zone tomtom_collected_at "VIEW; timestamp with time zone"
+        double_precision tomtom_speed_kmh "VIEW; double precision"
+        text config_version "VIEW; text"
+        text cell_id "VIEW; text"
+        timestamp_with_time_zone assignment_available_at "VIEW; timestamp with time zone"
+        bigint weather_observation_id "VIEW; bigint"
+        timestamp_with_time_zone weather_observed_at "VIEW; timestamp with time zone"
+        timestamp_with_time_zone weather_collected_at "VIEW; timestamp with time zone"
+        integer interval_seconds "VIEW; integer"
+        double_precision temperature_c "VIEW; double precision"
+        double_precision relative_humidity_pct "VIEW; double precision"
+        double_precision precipitation_mm "VIEW; double precision"
+        double_precision rain_mm "VIEW; double precision"
+        double_precision wind_speed_kmh "VIEW; double precision"
+        integer weather_code "VIEW; integer"
+        numeric weather_age_s "VIEW; numeric"
+        boolean weather_feature_eligible "VIEW; boolean"
     }
 
     sample_intersections ||--o| data_source_assignments : "intersection_id"
@@ -195,6 +350,16 @@ erDiagram
     osm_road_snapshots ||--o{ osm_road_nodes : "snapshot_id"
     sample_intersections |o..o{ provider_events : "intersection_id"
     sample_intersections ||..o{ sample_query_points : "intersection_id"
+    osm_road_nodes |o..o{ tomtom_osm_match_edges : "osm_snapshot_id, from_node_id"
+    osm_road_edges ||..o{ tomtom_osm_match_edges : "osm_snapshot_id, osm_edge_key"
+    osm_road_nodes |o..o{ tomtom_osm_match_edges : "osm_snapshot_id, to_node_id"
+    tomtom_osm_matches ||..o{ tomtom_osm_match_edges : "run_id, query_point_id, osm_snapshot_id"
+    tomtom_osm_matches ||..o{ tomtom_osm_match_reviews : "run_id, query_point_id"
+    osm_road_snapshots ||..o{ tomtom_osm_match_runs : "osm_snapshot_id"
+    sample_query_points ||--o{ tomtom_osm_matches : "query_point_id"
+    tomtom_osm_match_runs ||..o{ tomtom_osm_matches : "run_id, osm_snapshot_id"
+    traffic_observations |o..o{ tomtom_osm_matches : "source_observation_id"
+    road_segments |o..o{ tomtom_osm_matches : "tomtom_segment_id"
     osm_road_snapshots ||..o{ traffic_integration_runs : "osm_snapshot_id"
     sample_query_points ||..o{ traffic_observations : "query_point_id"
     road_segments ||..o{ traffic_observations : "segment_id"
@@ -202,3 +367,7 @@ erDiagram
     traffic_integration_runs ||--o{ traffic_source_links : "integration_id"
     osm_road_edges |o..o{ traffic_source_links : "osm_snapshot_id, osm_edge_key"
     sample_query_points ||--o{ traffic_source_links : "query_point_id"
+    weather_cells ||..o{ weather_ingestion_runs : "cell_id"
+    weather_ingestion_runs ||..o{ weather_observations : "run_id, cell_id"
+    weather_cells ||..o{ weather_point_assignments : "cell_id"
+    sample_query_points ||--o{ weather_point_assignments : "query_point_id"

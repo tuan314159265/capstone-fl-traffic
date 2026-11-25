@@ -20,7 +20,7 @@ File `data/processed/client_<id>.npz` chứa `x: [samples, hist_len, N, F]`, `y:
 
 ## 2. Partition non-IID
 
-`data/scripts/partition_noniid.py` hỗ trợ:
+Thiết kế phân chia cho bộ dữ liệu cảm biến dự kiến bao gồm:
 - Dirichlet theo phân bố không gian (sensor cluster)
 - Temporal shift (freshness khác nhau)
 - Lượng data lệch (quantity skew)
@@ -37,4 +37,4 @@ Output: `data/processed/partition.json` map `client_id -> indices`.
 
 MAE / RMSE / MAPE trên horizon 3/6/12. Log vào `results/<exp_id>.json`.
 
-Tham khảo template petri ở `docs/03_DATA_SCHEMA.md.rule_example`.
+Tham khảo [mẫu schema của petri-analyzer](templates/03_DATA_SCHEMA.md.rule_example).

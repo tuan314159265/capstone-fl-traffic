@@ -1,0 +1,722 @@
+[
+  {
+    "segment_key": "0259d081490c0d658578bd42c0a9e2c74da233d0af69fef5494a45b1f967bfdf",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 0.9674555359507454,
+    "fedavg_mae_kmh": 2.0523734092712402,
+    "fine_tune_10_mae_kmh": 1.2037100791931152,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.929928779602051,
+      "0.1": 2.212385892868042,
+      "1.0": 3.0986649990081787
+    }
+  },
+  {
+    "segment_key": "0ea75d1ff7deb9353261a0a6358c696e75bd77a43f7d707499b86b7933e040bb",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 1.8165678540630454,
+    "fedavg_mae_kmh": 2.141057252883911,
+    "fine_tune_10_mae_kmh": 1.9211198091506958,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 3.48632550239563,
+      "0.1": 2.6551058292388916,
+      "1.0": 2.928067207336426
+    }
+  },
+  {
+    "segment_key": "10315718bd899bd38ed8ed5f2c6c32728ceee15c7780570b9636be0681cd5855",
+    "best_lambda_on_validation_at_selected_round": 0.01,
+    "persistence_mae_kmh": 0.05917160962460309,
+    "fedavg_mae_kmh": 9.961065292358398,
+    "fine_tune_10_mae_kmh": 1.167852520942688,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 1.1537644863128662,
+      "0.1": 2.6469295024871826,
+      "1.0": 7.866049289703369
+    }
+  },
+  {
+    "segment_key": "1138e7c964e52c9991c9f0d0fe326fa29f5987cfbca9def396c1a36fd62cbef2",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 1.7963524404630111,
+    "fedavg_mae_kmh": 3.444690704345703,
+    "fine_tune_10_mae_kmh": 1.676427960395813,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 3.8036694526672363,
+      "0.1": 2.0528879165649414,
+      "1.0": 2.2221548557281494
+    }
+  },
+  {
+    "segment_key": "11c3b085457b17a94bfdaaf95624edb3a85caf24c64eea79dcc258b0f2ee2291",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 1.2633134144297717,
+    "fedavg_mae_kmh": 2.945415496826172,
+    "fine_tune_10_mae_kmh": 1.5925323963165283,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 1.7228063344955444,
+      "0.1": 1.5055339336395264,
+      "1.0": 1.5152418613433838
+    }
+  },
+  {
+    "segment_key": "15957043ac1b5fc1f272b3e5b467a57bc4c0d6ae3e42b0adc30d151fde57967c",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 1.22781081524121,
+    "fedavg_mae_kmh": 1.6542032957077026,
+    "fine_tune_10_mae_kmh": 1.5200097560882568,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.4802160263061523,
+      "0.1": 2.1610007286071777,
+      "1.0": 2.1311895847320557
+    }
+  },
+  {
+    "segment_key": "15fe5cb583f0efad4a8caa2ad5be395bf5f75dd863f24872874b1d2de0c63088",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 1.650887385275237,
+    "fedavg_mae_kmh": 10.16495418548584,
+    "fine_tune_10_mae_kmh": 3.008458375930786,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 4.08444356918335,
+      "0.1": 3.8729515075683594,
+      "1.0": 6.894211292266846
+    }
+  },
+  {
+    "segment_key": "1e366bfa0e41c29e6e298ed710bc2c642e5be3ee84b141fd54bd1dc32aa8a864",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 0.8964496558234536,
+    "fedavg_mae_kmh": 0.9157581925392151,
+    "fine_tune_10_mae_kmh": 1.0077669620513916,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.034611225128174,
+      "0.1": 1.6868233680725098,
+      "1.0": 2.014092445373535
+    }
+  },
+  {
+    "segment_key": "2322c443d599605fadc208b1f101385054f585a9cad2c6de6c48ac3f235fbe70",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 1.0917160126584522,
+    "fedavg_mae_kmh": 2.8159120082855225,
+    "fine_tune_10_mae_kmh": 1.7452627420425415,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.4566822052001953,
+      "0.1": 1.9342331886291504,
+      "1.0": 2.1474084854125977
+    }
+  },
+  {
+    "segment_key": "2dc5ed546a1ed082834dacea9dcfd1caf6d7891a8468e712d6ba31f5de608d75",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 1.8343194123555924,
+    "fedavg_mae_kmh": 3.2635247707366943,
+    "fine_tune_10_mae_kmh": 1.7473424673080444,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 3.3444485664367676,
+      "0.1": 2.4951415061950684,
+      "1.0": 1.8528337478637695
+    }
+  },
+  {
+    "segment_key": "31f07ac26139318cd49d4b80de2995c4cee8c0566e1dd5ecd764f374301c776d",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 0.9881656310967439,
+    "fedavg_mae_kmh": 1.4336484670639038,
+    "fine_tune_10_mae_kmh": 1.3404449224472046,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 3.8617794513702393,
+      "0.1": 2.1368472576141357,
+      "1.0": 1.7566992044448853
+    }
+  },
+  {
+    "segment_key": "329a8729bca5678b20ed8834d2d528a08f4e480f33eb4dcf98af829ede568be0",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 1.2130176583690757,
+    "fedavg_mae_kmh": 1.5089930295944214,
+    "fine_tune_10_mae_kmh": 1.4741064310073853,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 3.593745708465576,
+      "0.1": 2.7492284774780273,
+      "1.0": 2.5681774616241455
+    }
+  },
+  {
+    "segment_key": "359f4fcd4b6e232b63958fb0343dbb6c8f92c29de6c0e5dae8083a355280ea9d",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 1.0253164021274712,
+    "fedavg_mae_kmh": 1.715949296951294,
+    "fine_tune_10_mae_kmh": 1.3311853408813477,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 1.8858063220977783,
+      "0.1": 1.5495951175689697,
+      "1.0": 2.9880318641662598
+    }
+  },
+  {
+    "segment_key": "37f3f5217f6def430dea21613b61d86ed630fdd401fa1857c1b19d6d84dd88ea",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 1.1371840587161508,
+    "fedavg_mae_kmh": 1.4322177171707153,
+    "fine_tune_10_mae_kmh": 1.157423496246338,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 1.5595555305480957,
+      "0.1": 1.361579179763794,
+      "1.0": 1.2037546634674072
+    }
+  },
+  {
+    "segment_key": "38fdce750e7867a24b7c06573fc0cd4d35a7d4dacddf59b0bd075a68d6c5a0f9",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 1.8453608358029239,
+    "fedavg_mae_kmh": 2.1972503662109375,
+    "fine_tune_10_mae_kmh": 1.9994986057281494,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.313427209854126,
+      "0.1": 2.133845806121826,
+      "1.0": 2.532090902328491
+    }
+  },
+  {
+    "segment_key": "41de2b3218bb17b36127ff0eb4b0b3ac8afc7c6cdd5f32e0397866b147be4594",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 2.0029586546519806,
+    "fedavg_mae_kmh": 2.277916431427002,
+    "fine_tune_10_mae_kmh": 2.1949703693389893,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 3.0066680908203125,
+      "0.1": 2.44024920463562,
+      "1.0": 2.4615912437438965
+    }
+  },
+  {
+    "segment_key": "426cd7941ba19822506c2b558cefeba9b22a87144f22e829e38a7504dfcf572a",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 0.9378696814091247,
+    "fedavg_mae_kmh": 1.5341140031814575,
+    "fine_tune_10_mae_kmh": 1.0578272342681885,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 1.0529253482818604,
+      "0.1": 1.0122684240341187,
+      "1.0": 1.040325403213501
+    }
+  },
+  {
+    "segment_key": "43a8220946196d58f7c28d702d8f8818135987ed044a5b980dac99f0c6dca331",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 2.5328946882172634,
+    "fedavg_mae_kmh": 2.9966957569122314,
+    "fine_tune_10_mae_kmh": 2.4088428020477295,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 3.576347827911377,
+      "0.1": 2.483274459838867,
+      "1.0": 2.698451280593872
+    }
+  },
+  {
+    "segment_key": "4784ffcbfa975312bc580fd84f1c9cfe1c18a2c4321acb486222fb8dbd8e9fb2",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 1.4704139546529782,
+    "fedavg_mae_kmh": 2.7505502700805664,
+    "fine_tune_10_mae_kmh": 1.8446593284606934,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.494641065597534,
+      "0.1": 2.0849449634552,
+      "1.0": 1.9070391654968262
+    }
+  },
+  {
+    "segment_key": "489af985463b1cda09d77805c6c5ce6d9924513ba576e7cb41e32f48f4086e13",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 2.8195264727406246,
+    "fedavg_mae_kmh": 2.5927624702453613,
+    "fine_tune_10_mae_kmh": 2.7156200408935547,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 4.38226842880249,
+      "0.1": 3.0964882373809814,
+      "1.0": 2.795755386352539
+    }
+  },
+  {
+    "segment_key": "49bfcfbed61032014f059fb3cfc4e4a1a2e6f728960f5957159e8045448d5582",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 1.6070174530932777,
+    "fedavg_mae_kmh": 1.707094669342041,
+    "fine_tune_10_mae_kmh": 1.7000948190689087,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.263047933578491,
+      "0.1": 2.086239814758301,
+      "1.0": 1.6497653722763062
+    }
+  },
+  {
+    "segment_key": "4bb4430ce25cabd9c22f9d2a8fb7431b21e6c9b04a012bed5d0797ef44dd81d7",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 2.843136971292932,
+    "fedavg_mae_kmh": 3.026601552963257,
+    "fine_tune_10_mae_kmh": 3.9564571380615234,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 4.638455390930176,
+      "0.1": 3.7485945224761963,
+      "1.0": 3.7366790771484375
+    }
+  },
+  {
+    "segment_key": "4c0f3f7dedf54ae2d8e015f96dec5dc9aabc35b96a32814a871b75d29b20f57c",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 0.8609467512051735,
+    "fedavg_mae_kmh": 1.8784267902374268,
+    "fine_tune_10_mae_kmh": 1.2964808940887451,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.9570207595825195,
+      "0.1": 2.6777875423431396,
+      "1.0": 2.9646661281585693
+    }
+  },
+  {
+    "segment_key": "509823ef2a40db67d29ea3ad7ca5bee272402e9743396c277c53c4d5ae72cd8f",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 1.3698222771198791,
+    "fedavg_mae_kmh": 3.9747257232666016,
+    "fine_tune_10_mae_kmh": 2.9148576259613037,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 4.914523601531982,
+      "0.1": 3.8860909938812256,
+      "1.0": 4.911379814147949
+    }
+  },
+  {
+    "segment_key": "51f2f5ea2b16a63799aa3027bf92dffefec432e5811c4fff1edbdcd43a83994f",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 1.2852114577528457,
+    "fedavg_mae_kmh": 1.615221381187439,
+    "fine_tune_10_mae_kmh": 1.4801931381225586,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.715834379196167,
+      "0.1": 2.658363103866577,
+      "1.0": 3.6401619911193848
+    }
+  },
+  {
+    "segment_key": "5566fce9b515aeb1d097840b117bc49380421d4dcf6b3ea0e27e9eb97704cf2f",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 3.534615154449756,
+    "fedavg_mae_kmh": 3.5570590496063232,
+    "fine_tune_10_mae_kmh": 3.681124448776245,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 7.106954574584961,
+      "0.1": 4.119694709777832,
+      "1.0": 3.6462206840515137
+    }
+  },
+  {
+    "segment_key": "57d4f200d6ef84ad9a68e607ace7dbf4ea91318955d9bf8f64720d04d52ec671",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 0.9289941255157516,
+    "fedavg_mae_kmh": 2.0357651710510254,
+    "fine_tune_10_mae_kmh": 1.5845413208007812,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 3.304203510284424,
+      "0.1": 2.217897891998291,
+      "1.0": 3.0184478759765625
+    }
+  },
+  {
+    "segment_key": "57d84945149017d59a2546a8b309777a72493f9a61390dafbe9b42c535b279fb",
+    "best_lambda_on_validation_at_selected_round": 0.01,
+    "persistence_mae_kmh": 0.7988164844597585,
+    "fedavg_mae_kmh": 3.177272081375122,
+    "fine_tune_10_mae_kmh": 1.2652482986450195,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 1.4060697555541992,
+      "0.1": 1.6340832710266113,
+      "1.0": 4.0448126792907715
+    }
+  },
+  {
+    "segment_key": "5bf6c334f68acb49d8eef6f181f6e0526c1388dcbb0956ff73cb0772de9c3a87",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 0.7573963900994972,
+    "fedavg_mae_kmh": 2.1293859481811523,
+    "fine_tune_10_mae_kmh": 1.0207695960998535,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 1.2525756359100342,
+      "0.1": 1.0478947162628174,
+      "1.0": 0.9403792023658752
+    }
+  },
+  {
+    "segment_key": "71c584a0b8ac0453912ce687f06225b197f3ad504edf1170f7057247d7ac7586",
+    "best_lambda_on_validation_at_selected_round": 0.01,
+    "persistence_mae_kmh": 0.04435484640059933,
+    "fedavg_mae_kmh": 4.804738521575928,
+    "fine_tune_10_mae_kmh": 0.10935407131910324,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 0.5924864411354065,
+      "0.1": 1.0278562307357788,
+      "1.0": 1.227726697921753
+    }
+  },
+  {
+    "segment_key": "7350d06d2553a4c655ce37864edea48cfb2e38382a20cc9f12ba1ca5aaa6224e",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 1.1276594302574552,
+    "fedavg_mae_kmh": 2.4462685585021973,
+    "fine_tune_10_mae_kmh": 1.6703053712844849,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.112276315689087,
+      "0.1": 1.7900166511535645,
+      "1.0": 3.0740678310394287
+    }
+  },
+  {
+    "segment_key": "78a07c06ae5aafa54ea2a56739a099a9a5ab6a71fbb25c4badd4fb4a9b0982cc",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 0.7248520956942316,
+    "fedavg_mae_kmh": 1.3132009506225586,
+    "fine_tune_10_mae_kmh": 0.9345868229866028,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.771925449371338,
+      "0.1": 1.603421688079834,
+      "1.0": 2.3439769744873047
+    }
+  },
+  {
+    "segment_key": "8000db8464a4a38fea54f09268c3f7c84a7b993fd82d5105cfa8b0049711a20c",
+    "best_lambda_on_validation_at_selected_round": 0.01,
+    "persistence_mae_kmh": 0.43949039119064426,
+    "fedavg_mae_kmh": 1.9608150720596313,
+    "fine_tune_10_mae_kmh": 0.8162128329277039,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 1.2408790588378906,
+      "0.1": 1.2789403200149536,
+      "1.0": 3.0361616611480713
+    }
+  },
+  {
+    "segment_key": "85cb56d0886b73cf1f43a3e807616055d1d007cec461767dbf6ffcc004ea4cf5",
+    "best_lambda_on_validation_at_selected_round": 0.01,
+    "persistence_mae_kmh": 0.2840236693444337,
+    "fedavg_mae_kmh": 5.278573989868164,
+    "fine_tune_10_mae_kmh": 1.0608655214309692,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 1.5256853103637695,
+      "0.1": 2.2644598484039307,
+      "1.0": 5.325424671173096
+    }
+  },
+  {
+    "segment_key": "8dc9eba24c8b2648b23e3a952087d8ad89b58aa46c3a4bd0a3ba134c27e41c5f",
+    "best_lambda_on_validation_at_selected_round": 0.01,
+    "persistence_mae_kmh": 1.408283672036504,
+    "fedavg_mae_kmh": 5.604088306427002,
+    "fine_tune_10_mae_kmh": 1.9155585765838623,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.7232871055603027,
+      "0.1": 3.2241995334625244,
+      "1.0": 5.995751857757568
+    }
+  },
+  {
+    "segment_key": "8f00b13613c00ee9cb7c2df6420f011fb3dfe122fb86a44939c52817715c15b5",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 1.278106339584441,
+    "fedavg_mae_kmh": 1.5946645736694336,
+    "fine_tune_10_mae_kmh": 1.3769711256027222,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.548414468765259,
+      "0.1": 1.9715179204940796,
+      "1.0": 1.9512757062911987
+    }
+  },
+  {
+    "segment_key": "97e6ba30376cd7863185b0a7c1e56b0a0bed91a2813cde2f9ea062aa322b5f1b",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 0.8030888933012384,
+    "fedavg_mae_kmh": 2.006985664367676,
+    "fine_tune_10_mae_kmh": 1.7640396356582642,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 6.024229526519775,
+      "0.1": 5.359342098236084,
+      "1.0": 5.0938401222229
+    }
+  },
+  {
+    "segment_key": "98c035e44c5d82a33ebdc4bef23adc20f9e95dd087780286ce0564e14c3aae66",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 0.8047338512522229,
+    "fedavg_mae_kmh": 3.7093629837036133,
+    "fine_tune_10_mae_kmh": 1.2129111289978027,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.3429484367370605,
+      "0.1": 2.2038819789886475,
+      "1.0": 4.1409525871276855
+    }
+  },
+  {
+    "segment_key": "98d93e287a3343a94381373c1d60adf0a942abb2ed16d2c64fa2dd7887597228",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 1.230769255104855,
+    "fedavg_mae_kmh": 2.1802313327789307,
+    "fine_tune_10_mae_kmh": 1.496769666671753,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.822876453399658,
+      "0.1": 2.2186522483825684,
+      "1.0": 2.401794910430908
+    }
+  },
+  {
+    "segment_key": "9a986755025b75ecb8df5e7c4062b9cf4fd935a239fe9e99195860c0f20b5b53",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 0.0,
+    "fedavg_mae_kmh": 13.707140922546387,
+    "fine_tune_10_mae_kmh": 0.9272224307060242,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 3.393958568572998,
+      "0.1": 3.2721030712127686,
+      "1.0": 9.040956497192383
+    }
+  },
+  {
+    "segment_key": "9adffb5b770f4527255b2c7145f12f111e6eff1ec6f573fad1609fe3debd43ca",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 3.1580547257397313,
+    "fedavg_mae_kmh": 3.1349778175354004,
+    "fine_tune_10_mae_kmh": 2.713268995285034,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 3.6000630855560303,
+      "0.1": 2.7270429134368896,
+      "1.0": 2.754441976547241
+    }
+  },
+  {
+    "segment_key": "9b3a45b3ce18745be38c9e897568bc3aa8ed3900d730c9a3ba7b2f930712cbdc",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 1.440828337471866,
+    "fedavg_mae_kmh": 1.71249520778656,
+    "fine_tune_10_mae_kmh": 1.2960898876190186,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 3.4861533641815186,
+      "0.1": 2.2925097942352295,
+      "1.0": 2.654331684112549
+    }
+  },
+  {
+    "segment_key": "9ecaa443cb42bb42f6a694ccded3cd833b853d0ffb893a1f6daa72617f0407a4",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 1.1745560987461248,
+    "fedavg_mae_kmh": 3.2773730754852295,
+    "fine_tune_10_mae_kmh": 1.877600908279419,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 3.6983823776245117,
+      "0.1": 2.9259867668151855,
+      "1.0": 3.338853359222412
+    }
+  },
+  {
+    "segment_key": "a1c22083a6f281abb9f3e677cefaa73733bc4dfd24b2ebce48fe32ec1b1d5f19",
+    "best_lambda_on_validation_at_selected_round": 0.01,
+    "persistence_mae_kmh": 1.1360943447908707,
+    "fedavg_mae_kmh": 3.382723569869995,
+    "fine_tune_10_mae_kmh": 1.321689248085022,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 1.815355658531189,
+      "0.1": 1.8678274154663086,
+      "1.0": 3.731992483139038
+    }
+  },
+  {
+    "segment_key": "a738b31f06dd564b7622a590b1807da038a4c9f0d8be607278242ec95893bf78",
+    "best_lambda_on_validation_at_selected_round": 0.01,
+    "persistence_mae_kmh": 2.4112904100648818,
+    "fedavg_mae_kmh": 3.5497326850891113,
+    "fine_tune_10_mae_kmh": 3.1455745697021484,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 5.099174976348877,
+      "0.1": 6.341104507446289,
+      "1.0": 6.8750901222229
+    }
+  },
+  {
+    "segment_key": "bcc18bae4b1c24c691098c93c484baa206a10329e027c834030ed716184287b3",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 1.2692307748738125,
+    "fedavg_mae_kmh": 3.3475916385650635,
+    "fine_tune_10_mae_kmh": 1.8269520998001099,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 3.3347723484039307,
+      "0.1": 2.707627534866333,
+      "1.0": 3.8585078716278076
+    }
+  },
+  {
+    "segment_key": "bf5036e414fd039efe7450451fed7ec54d1db56b1655742c5511e971e2d94846",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 1.0187499210238458,
+    "fedavg_mae_kmh": 1.4948701858520508,
+    "fine_tune_10_mae_kmh": 1.1879937648773193,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 1.1682130098342896,
+      "0.1": 1.1428210735321045,
+      "1.0": 1.0491505861282349
+    }
+  },
+  {
+    "segment_key": "c11c1e8770e5345cfa143d9b0b3082870b3df5e6b26ce60e584f2a354b40070a",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 0.8313610151674621,
+    "fedavg_mae_kmh": 3.442718029022217,
+    "fine_tune_10_mae_kmh": 1.1193040609359741,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 1.7303740978240967,
+      "0.1": 1.6009812355041504,
+      "1.0": 3.1063477993011475
+    }
+  },
+  {
+    "segment_key": "c852af5c23744daa7fc5bd8164aab2e959bb327c71e245bbfbd749c49ea022fb",
+    "best_lambda_on_validation_at_selected_round": 0.01,
+    "persistence_mae_kmh": 0.615384385077911,
+    "fedavg_mae_kmh": 3.2300522327423096,
+    "fine_tune_10_mae_kmh": 1.0414929389953613,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 1.325698733329773,
+      "0.1": 1.3749957084655762,
+      "1.0": 1.5679289102554321
+    }
+  },
+  {
+    "segment_key": "cd9a37c2828471152c2bffc50ebee6f81bf05419fbb9302052a11245a2fa4cc5",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 3.0621297638091813,
+    "fedavg_mae_kmh": 3.145923137664795,
+    "fine_tune_10_mae_kmh": 3.0204415321350098,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 5.515235900878906,
+      "0.1": 4.001977443695068,
+      "1.0": 4.340543746948242
+    }
+  },
+  {
+    "segment_key": "d18b3a7f6b74fab9926b4044b3fd437786f37f58bcaa632a3b5aea6694af51e7",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 1.20710056385345,
+    "fedavg_mae_kmh": 1.3828359842300415,
+    "fine_tune_10_mae_kmh": 1.545249104499817,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 3.384230852127075,
+      "0.1": 2.2947516441345215,
+      "1.0": 2.344161033630371
+    }
+  },
+  {
+    "segment_key": "d85061f15c55e2368c39a9dd82128a7e69d6142095c61fdafebac71c541e93b6",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 0.6775147565723171,
+    "fedavg_mae_kmh": 0.7840735912322998,
+    "fine_tune_10_mae_kmh": 0.9138119220733643,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 0.9089860916137695,
+      "0.1": 0.9524485468864441,
+      "1.0": 0.8774749040603638
+    }
+  },
+  {
+    "segment_key": "de09507dbebb61c5e1993b054cd849a6c754fd5ebb3c06be252ccff077a6591b",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 0.9881656702453568,
+    "fedavg_mae_kmh": 3.0215322971343994,
+    "fine_tune_10_mae_kmh": 1.4685380458831787,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.019641160964966,
+      "0.1": 2.0328290462493896,
+      "1.0": 1.9872267246246338
+    }
+  },
+  {
+    "segment_key": "e0e47c3e451b23427a487ac01780ad5387b25a6ef247fcb517c75ac6a9d57765",
+    "best_lambda_on_validation_at_selected_round": 0.01,
+    "persistence_mae_kmh": 0.16249999813735486,
+    "fedavg_mae_kmh": 3.775097608566284,
+    "fine_tune_10_mae_kmh": 0.756396472454071,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 1.3108896017074585,
+      "0.1": 1.455674171447754,
+      "1.0": 4.613675594329834
+    }
+  },
+  {
+    "segment_key": "e1615abe186d62abd579cbeead461b2dec9fe65aabc22a9bfffd1f8f48c2cbe2",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 0.532544415025316,
+    "fedavg_mae_kmh": 4.478991508483887,
+    "fine_tune_10_mae_kmh": 1.0714753866195679,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 1.2768266201019287,
+      "0.1": 1.2112088203430176,
+      "1.0": 4.360067367553711
+    }
+  },
+  {
+    "segment_key": "e43082d7c22ce5141f4c841186469cf359cc1c5dd87093d187c626fff1d22f78",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 0.0,
+    "fedavg_mae_kmh": 1.6446036100387573,
+    "fine_tune_10_mae_kmh": 0.06391579657793045,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 0.6592423319816589,
+      "0.1": 0.634483277797699,
+      "1.0": 0.8878383040428162
+    }
+  },
+  {
+    "segment_key": "e82dd2c84509847af2d1602912a438c78a18aa00dd4b8d0bd58e8b86bce7f7f3",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 2.342560280565572,
+    "fedavg_mae_kmh": 2.8302934169769287,
+    "fine_tune_10_mae_kmh": 2.338024616241455,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 3.559788703918457,
+      "0.1": 3.0911829471588135,
+      "1.0": 4.23838996887207
+    }
+  },
+  {
+    "segment_key": "f5bf036f4040c02eb22ecfd38a945410f4c8f52868e9ca7246ba039a8d3bde78",
+    "best_lambda_on_validation_at_selected_round": 1.0,
+    "persistence_mae_kmh": 1.816568047337278,
+    "fedavg_mae_kmh": 1.859410047531128,
+    "fine_tune_10_mae_kmh": 1.8443186283111572,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.803903341293335,
+      "0.1": 2.113905906677246,
+      "1.0": 1.9659210443496704
+    }
+  },
+  {
+    "segment_key": "fb2d7492f8c4d36636de772cba20e617c0033b9ca37f49c857f0d8e50fd97344",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 0.6331361052552624,
+    "fedavg_mae_kmh": 3.2124979496002197,
+    "fine_tune_10_mae_kmh": 1.297082781791687,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 1.3057068586349487,
+      "0.1": 1.1936171054840088,
+      "1.0": 1.2508723735809326
+    }
+  },
+  {
+    "segment_key": "ffa6d3564ff0255d20be7842e8d0b6a2d44c15468055d4868a2dd943ff1dce23",
+    "best_lambda_on_validation_at_selected_round": 0.1,
+    "persistence_mae_kmh": 1.0624999538064004,
+    "fedavg_mae_kmh": 2.5374114513397217,
+    "fine_tune_10_mae_kmh": 1.399348258972168,
+    "ditto_mae_at_winner_round_by_lambda": {
+      "0.01": 2.5100605487823486,
+      "0.1": 1.8293968439102173,
+      "1.0": 2.674940824508667
+    }
+  }
+]

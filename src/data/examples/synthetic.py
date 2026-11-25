@@ -4,8 +4,7 @@ import numpy as np
 import torch
 from torch.utils.data import DataLoader, TensorDataset
 
-
-SPEED_SCALE = 80.0
+from src.data.constants import SPEED_SCALE
 
 
 def client_loaders(config: dict, client_id: int, round_id: int = 0):
@@ -16,10 +15,11 @@ def client_loaders(config: dict, client_id: int, round_id: int = 0):
     time = np.arange(steps, dtype=np.float64)
     phase = 2 * np.pi * time * settings["sample_minutes"] / (24 * 60)
     mean, amplitude = 20.0 + client_id * 12.0, 5.0 + client_id * 2.0
+    # Keep the synthetic speed range independent of the normalization scale.
     speed = np.clip(
         mean + amplitude * np.sin(phase + client_id * 0.6)
         + 0.3 * amplitude * np.cos(2 * phase)
-        + generator.normal(0, 1.2, steps), 1, SPEED_SCALE,
+        + generator.normal(0, 1.2, steps), 1, 80.0,
     ).astype(np.float32)
     features = np.column_stack([speed / SPEED_SCALE, np.sin(phase), np.cos(phase)]).astype(np.float32)
     train_end, val_end = int(steps * 0.7), int(steps * 0.8)
