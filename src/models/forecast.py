@@ -13,8 +13,30 @@ def make_model(config):
     return nn.Sequential(GRUBackbone(hidden_dim=hidden), ForecastHead(hidden, len(config["dataset"]["horizons"])))
 
 
+def compute_mean_gradient(model, loader):
+    """Compute exact sample-weighted mean MSE gradient over `loader` without stepping weights."""
+    model.train()
+    model.zero_grad(set_to_none=True)
+    accum = {name: torch.zeros_like(param) for name, param in model.named_parameters()}
+    examples = 0
+    for x, y in loader:
+        model.zero_grad(set_to_none=True)
+        loss = nn.functional.mse_loss(model(x), y)
+        if not torch.isfinite(loss):
+            raise RuntimeError("Non-finite loss while computing gradient")
+        loss.backward()
+        batch_size = len(y)
+        for name, param in model.named_parameters():
+            if param.grad is not None:
+                accum[name].add_(param.grad.detach(), alpha=batch_size)
+        examples += batch_size
+    if examples == 0:
+        return accum
+    return {name: tensor / examples for name, tensor in accum.items()}
+
+
 def train_local(model, loader, epochs: int, learning_rate: float, proximal_mu: float = 0.0,
-                *, optimizer=None, proximal_reference=None):
+                *, optimizer=None, proximal_reference=None, grad_correction=None):
     model.train()
     if optimizer is None:
         optimizer = torch.optim.Adam(model.parameters(), lr=learning_rate)
@@ -32,6 +54,10 @@ def train_local(model, loader, epochs: int, learning_rate: float, proximal_mu: f
             if not torch.isfinite(loss):
                 raise RuntimeError("Non-finite training loss")
             loss.backward()
+            if grad_correction is not None:
+                for name, param in model.named_parameters():
+                    if param.grad is not None and name in grad_correction:
+                        param.grad.add_(grad_correction[name])
             optimizer.step()
             total += loss.item() * len(y)
             examples += len(y)

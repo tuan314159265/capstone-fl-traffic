@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "evaluation_split": "validation",
+  "snapshot_sha256": "9b614d115e8c6746072fe5cc23b52479a4b32bfd0f3034f29521878f34258855",
+  "variants": {
+    "B_w1_fedavg": {
+      "aggregation": "fedavg",
+      "lambda_mode": "profile_w1",
+      "selected_global_round": 10,
+      "global_macro_mae_kmh": 3.04586467842261,
+      "selected_ditto_round": 10,
+      "ditto_macro_mae_kmh": 2.3199984471003217,
+      "ditto_median_mae_kmh": 2.140627145767212,
+      "ditto_worst_decile_mae_kmh": 4.60870345433553,
+      "ditto_worst_node_mae_kmh": 5.099174976348877,
+      "ditto_node_mae_std_kmh": 1.0712666283514205,
+      "logical_model_bytes": 10086000,
+      "elapsed_seconds": 569.4235851399999,
+      "negative_transfer_segments": 16,
+      "negative_transfer_rate": 0.26666666666666666
+    }
+  }
+}

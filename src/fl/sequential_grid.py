@@ -34,10 +34,14 @@ class SequentialGrid:
 
     @staticmethod
     def array_bytes(message):
-        if "arrays" not in message.content:
-            return 0
-        return sum(tensor.numel() * tensor.element_size()
-                   for tensor in message.content["arrays"].to_torch_state_dict().values())
+        from flwr.app import ArrayRecord
+
+        total = 0
+        for value in message.content.values():
+            if isinstance(value, ArrayRecord):
+                total += sum(tensor.numel() * tensor.element_size()
+                             for tensor in value.to_torch_state_dict().values())
+        return total
 
     def send_and_receive(self, messages, *, timeout=None):
         replies = []

@@ -1,0 +1,611 @@
+{
+  "method": "local",
+  "seed": 42,
+  "snapshot_sha256": "9b614d115e8c6746072fe5cc23b52479a4b32bfd0f3034f29521878f34258855",
+  "selected_rounds": {
+    "0": 4,
+    "1": 8,
+    "3": 6,
+    "4": 1,
+    "5": 8,
+    "7": 10,
+    "8": 5,
+    "9": 9,
+    "10": 9,
+    "11": 1,
+    "13": 9,
+    "14": 8,
+    "15": 8,
+    "16": 6,
+    "17": 7,
+    "19": 1,
+    "20": 9,
+    "21": 6,
+    "22": 6,
+    "23": 3,
+    "24": 5,
+    "26": 1,
+    "27": 9,
+    "28": 4,
+    "29": 10,
+    "30": 1,
+    "31": 5,
+    "32": 10,
+    "33": 5,
+    "38": 10,
+    "39": 10,
+    "40": 5,
+    "41": 10,
+    "43": 6,
+    "44": 6,
+    "45": 10,
+    "46": 10,
+    "47": 4,
+    "48": 10,
+    "49": 10,
+    "50": 8,
+    "51": 8,
+    "52": 6,
+    "54": 7,
+    "56": 6,
+    "59": 5,
+    "61": 7,
+    "62": 7,
+    "64": 8,
+    "65": 2,
+    "68": 10,
+    "70": 5,
+    "71": 6,
+    "72": 6,
+    "73": 8,
+    "74": 8,
+    "75": 10,
+    "77": 5,
+    "78": 10,
+    "80": 5
+  },
+  "validation_history": [
+    {
+      "round": 1,
+      "validation_mae_kmh": 6.27512763440609
+    },
+    {
+      "round": 2,
+      "validation_mae_kmh": 4.898788626740376
+    },
+    {
+      "round": 3,
+      "validation_mae_kmh": 3.8792148848374683
+    },
+    {
+      "round": 4,
+      "validation_mae_kmh": 3.4908724084496496
+    },
+    {
+      "round": 5,
+      "validation_mae_kmh": 3.3535360539952914
+    },
+    {
+      "round": 6,
+      "validation_mae_kmh": 3.186167172839244
+    },
+    {
+      "round": 7,
+      "validation_mae_kmh": 3.339897935837507
+    },
+    {
+      "round": 8,
+      "validation_mae_kmh": 3.165758813172579
+    },
+    {
+      "round": 9,
+      "validation_mae_kmh": 3.253151696920395
+    },
+    {
+      "round": 10,
+      "validation_mae_kmh": 3.093100771556298
+    }
+  ],
+  "nodes": [
+    {
+      "client_id": 0,
+      "segment_key": "0259d081490c0d658578bd42c0a9e2c74da233d0af69fef5494a45b1f967bfdf",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 3.5373137773141354,
+      "rmse_kmh": 4.657390478073589
+    },
+    {
+      "client_id": 1,
+      "segment_key": "0ea75d1ff7deb9353261a0a6358c696e75bd77a43f7d707499b86b7933e040bb",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 3.7764388266399767,
+      "rmse_kmh": 4.84774698323209
+    },
+    {
+      "client_id": 3,
+      "segment_key": "10315718bd899bd38ed8ed5f2c6c32728ceee15c7780570b9636be0681cd5855",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 0.8053726007247112,
+      "rmse_kmh": 1.3359501709583574
+    },
+    {
+      "client_id": 4,
+      "segment_key": "1138e7c964e52c9991c9f0d0fe326fa29f5987cfbca9def396c1a36fd62cbef2",
+      "samples": 329,
+      "train_samples": 55,
+      "mae_kmh": 2.4805404997252403,
+      "rmse_kmh": 3.204733966160071
+    },
+    {
+      "client_id": 5,
+      "segment_key": "11c3b085457b17a94bfdaaf95624edb3a85caf24c64eea79dcc258b0f2ee2291",
+      "samples": 338,
+      "train_samples": 278,
+      "mae_kmh": 1.660335637761291,
+      "rmse_kmh": 2.4139786350453774
+    },
+    {
+      "client_id": 7,
+      "segment_key": "15957043ac1b5fc1f272b3e5b467a57bc4c0d6ae3e42b0adc30d151fde57967c",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 3.0689200109984043,
+      "rmse_kmh": 4.374707288510023
+    },
+    {
+      "client_id": 8,
+      "segment_key": "15fe5cb583f0efad4a8caa2ad5be395bf5f75dd863f24872874b1d2de0c63088",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 4.320881028147139,
+      "rmse_kmh": 7.830323461801544
+    },
+    {
+      "client_id": 9,
+      "segment_key": "1e366bfa0e41c29e6e298ed710bc2c642e5be3ee84b141fd54bd1dc32aa8a864",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 2.036916102354343,
+      "rmse_kmh": 2.575626246956185
+    },
+    {
+      "client_id": 10,
+      "segment_key": "2322c443d599605fadc208b1f101385054f585a9cad2c6de6c48ac3f235fbe70",
+      "samples": 338,
+      "train_samples": 278,
+      "mae_kmh": 3.377896001000376,
+      "rmse_kmh": 4.980918044368308
+    },
+    {
+      "client_id": 11,
+      "segment_key": "2dc5ed546a1ed082834dacea9dcfd1caf6d7891a8468e712d6ba31f5de608d75",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 3.4761088153667,
+      "rmse_kmh": 4.30558414237781
+    },
+    {
+      "client_id": 13,
+      "segment_key": "31f07ac26139318cd49d4b80de2995c4cee8c0566e1dd5ecd764f374301c776d",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 3.9739125861218696,
+      "rmse_kmh": 5.076689121437679
+    },
+    {
+      "client_id": 14,
+      "segment_key": "329a8729bca5678b20ed8834d2d528a08f4e480f33eb4dcf98af829ede568be0",
+      "samples": 338,
+      "train_samples": 45,
+      "mae_kmh": 4.3686959595369865,
+      "rmse_kmh": 5.717462656517862
+    },
+    {
+      "client_id": 15,
+      "segment_key": "359f4fcd4b6e232b63958fb0343dbb6c8f92c29de6c0e5dae8083a355280ea9d",
+      "samples": 316,
+      "train_samples": 48,
+      "mae_kmh": 2.1410007820099213,
+      "rmse_kmh": 2.7761234771439636
+    },
+    {
+      "client_id": 16,
+      "segment_key": "37f3f5217f6def430dea21613b61d86ed630fdd401fa1857c1b19d6d84dd88ea",
+      "samples": 277,
+      "train_samples": 153,
+      "mae_kmh": 1.4408819032059679,
+      "rmse_kmh": 1.9622961612865837
+    },
+    {
+      "client_id": 17,
+      "segment_key": "38fdce750e7867a24b7c06573fc0cd4d35a7d4dacddf59b0bd075a68d6c5a0f9",
+      "samples": 194,
+      "train_samples": 93,
+      "mae_kmh": 2.59092557921852,
+      "rmse_kmh": 3.9001885658113196
+    },
+    {
+      "client_id": 19,
+      "segment_key": "41de2b3218bb17b36127ff0eb4b0b3ac8afc7c6cdd5f32e0397866b147be4594",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 3.5284530245340786,
+      "rmse_kmh": 4.791407947410554
+    },
+    {
+      "client_id": 20,
+      "segment_key": "426cd7941ba19822506c2b558cefeba9b22a87144f22e829e38a7504dfcf572a",
+      "samples": 338,
+      "train_samples": 278,
+      "mae_kmh": 1.3041088757430308,
+      "rmse_kmh": 1.7316235166611682
+    },
+    {
+      "client_id": 21,
+      "segment_key": "43a8220946196d58f7c28d702d8f8818135987ed044a5b980dac99f0c6dca331",
+      "samples": 304,
+      "train_samples": 37,
+      "mae_kmh": 3.473171878802149,
+      "rmse_kmh": 4.503051305786919
+    },
+    {
+      "client_id": 22,
+      "segment_key": "4784ffcbfa975312bc580fd84f1c9cfe1c18a2c4321acb486222fb8dbd8e9fb2",
+      "samples": 338,
+      "train_samples": 260,
+      "mae_kmh": 2.021468974429475,
+      "rmse_kmh": 2.5881748585242987
+    },
+    {
+      "client_id": 23,
+      "segment_key": "489af985463b1cda09d77805c6c5ce6d9924513ba576e7cb41e32f48f4086e13",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 4.686302021939373,
+      "rmse_kmh": 6.054242992636081
+    },
+    {
+      "client_id": 24,
+      "segment_key": "49bfcfbed61032014f059fb3cfc4e4a1a2e6f728960f5957159e8045448d5582",
+      "samples": 285,
+      "train_samples": 187,
+      "mae_kmh": 1.9185298957322774,
+      "rmse_kmh": 2.6540966987777783
+    },
+    {
+      "client_id": 26,
+      "segment_key": "4bb4430ce25cabd9c22f9d2a8fb7431b21e6c9b04a012bed5d0797ef44dd81d7",
+      "samples": 306,
+      "train_samples": 46,
+      "mae_kmh": 5.492449715636135,
+      "rmse_kmh": 7.273636713565064
+    },
+    {
+      "client_id": 27,
+      "segment_key": "4c0f3f7dedf54ae2d8e015f96dec5dc9aabc35b96a32814a871b75d29b20f57c",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 3.6123466805593503,
+      "rmse_kmh": 4.648762748750267
+    },
+    {
+      "client_id": 28,
+      "segment_key": "509823ef2a40db67d29ea3ad7ca5bee272402e9743396c277c53c4d5ae72cd8f",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 5.960205292913336,
+      "rmse_kmh": 7.941091456281987
+    },
+    {
+      "client_id": 29,
+      "segment_key": "51f2f5ea2b16a63799aa3027bf92dffefec432e5811c4fff1edbdcd43a83994f",
+      "samples": 284,
+      "train_samples": 37,
+      "mae_kmh": 3.267782265241717,
+      "rmse_kmh": 4.778089474119595
+    },
+    {
+      "client_id": 30,
+      "segment_key": "5566fce9b515aeb1d097840b117bc49380421d4dcf6b3ea0e27e9eb97704cf2f",
+      "samples": 260,
+      "train_samples": 55,
+      "mae_kmh": 6.692261078724495,
+      "rmse_kmh": 8.744891246668995
+    },
+    {
+      "client_id": 31,
+      "segment_key": "57d4f200d6ef84ad9a68e607ace7dbf4ea91318955d9bf8f64720d04d52ec671",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 4.148292542209287,
+      "rmse_kmh": 5.371638404672715
+    },
+    {
+      "client_id": 32,
+      "segment_key": "57d84945149017d59a2546a8b309777a72493f9a61390dafbe9b42c535b279fb",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 1.3128739898726784,
+      "rmse_kmh": 2.1976843967021
+    },
+    {
+      "client_id": 33,
+      "segment_key": "5bf6c334f68acb49d8eef6f181f6e0526c1388dcbb0956ff73cb0772de9c3a87",
+      "samples": 338,
+      "train_samples": 278,
+      "mae_kmh": 1.3214200110830499,
+      "rmse_kmh": 1.698110314395776
+    },
+    {
+      "client_id": 38,
+      "segment_key": "71c584a0b8ac0453912ce687f06225b197f3ad504edf1170f7057247d7ac7586",
+      "samples": 248,
+      "train_samples": 240,
+      "mae_kmh": 0.1559425255944652,
+      "rmse_kmh": 0.7108830517711805
+    },
+    {
+      "client_id": 39,
+      "segment_key": "7350d06d2553a4c655ce37864edea48cfb2e38382a20cc9f12ba1ca5aaa6224e",
+      "samples": 329,
+      "train_samples": 55,
+      "mae_kmh": 2.537514771371627,
+      "rmse_kmh": 3.586497776286877
+    },
+    {
+      "client_id": 40,
+      "segment_key": "78a07c06ae5aafa54ea2a56739a099a9a5ab6a71fbb25c4badd4fb4a9b0982cc",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 2.6082433432164276,
+      "rmse_kmh": 3.407313650520945
+    },
+    {
+      "client_id": 41,
+      "segment_key": "8000db8464a4a38fea54f09268c3f7c84a7b993fd82d5105cfa8b0049711a20c",
+      "samples": 314,
+      "train_samples": 55,
+      "mae_kmh": 0.8307487729248727,
+      "rmse_kmh": 1.5304614005537434
+    },
+    {
+      "client_id": 43,
+      "segment_key": "85cb56d0886b73cf1f43a3e807616055d1d007cec461767dbf6ffcc004ea4cf5",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 1.1596255023803936,
+      "rmse_kmh": 2.416107562752058
+    },
+    {
+      "client_id": 44,
+      "segment_key": "8dc9eba24c8b2648b23e3a952087d8ad89b58aa46c3a4bd0a3ba134c27e41c5f",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 2.3313851338871836,
+      "rmse_kmh": 2.9411514462565918
+    },
+    {
+      "client_id": 45,
+      "segment_key": "8f00b13613c00ee9cb7c2df6420f011fb3dfe122fb86a44939c52817715c15b5",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 3.2752262835319224,
+      "rmse_kmh": 4.078215641011034
+    },
+    {
+      "client_id": 46,
+      "segment_key": "97e6ba30376cd7863185b0a7c1e56b0a0bed91a2813cde2f9ea062aa322b5f1b",
+      "samples": 259,
+      "train_samples": 16,
+      "mae_kmh": 4.2991134213664814,
+      "rmse_kmh": 5.18794240724266
+    },
+    {
+      "client_id": 47,
+      "segment_key": "98c035e44c5d82a33ebdc4bef23adc20f9e95dd087780286ce0564e14c3aae66",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 3.168131570138875,
+      "rmse_kmh": 4.422617980507046
+    },
+    {
+      "client_id": 48,
+      "segment_key": "98d93e287a3343a94381373c1d60adf0a942abb2ed16d2c64fa2dd7887597228",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 3.259165461599474,
+      "rmse_kmh": 4.339225129737916
+    },
+    {
+      "client_id": 49,
+      "segment_key": "9a986755025b75ecb8df5e7c4062b9cf4fd935a239fe9e99195860c0f20b5b53",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 1.051735525300517,
+      "rmse_kmh": 1.2722135491755506
+    },
+    {
+      "client_id": 50,
+      "segment_key": "9adffb5b770f4527255b2c7145f12f111e6eff1ec6f573fad1609fe3debd43ca",
+      "samples": 329,
+      "train_samples": 55,
+      "mae_kmh": 3.7050429275514145,
+      "rmse_kmh": 4.592369515887341
+    },
+    {
+      "client_id": 51,
+      "segment_key": "9b3a45b3ce18745be38c9e897568bc3aa8ed3900d730c9a3ba7b2f930712cbdc",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 3.6465636380678097,
+      "rmse_kmh": 4.543990789244744
+    },
+    {
+      "client_id": 52,
+      "segment_key": "9ecaa443cb42bb42f6a694ccded3cd833b853d0ffb893a1f6daa72617f0407a4",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 4.115760747144914,
+      "rmse_kmh": 6.262901094418335
+    },
+    {
+      "client_id": 54,
+      "segment_key": "a1c22083a6f281abb9f3e677cefaa73733bc4dfd24b2ebce48fe32ec1b1d5f19",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 1.8907650769109556,
+      "rmse_kmh": 2.3931199644038075
+    },
+    {
+      "client_id": 56,
+      "segment_key": "a738b31f06dd564b7622a590b1807da038a4c9f0d8be607278242ec95893bf78",
+      "samples": 124,
+      "train_samples": 7,
+      "mae_kmh": 5.443466578159602,
+      "rmse_kmh": 6.672092703843141
+    },
+    {
+      "client_id": 59,
+      "segment_key": "bcc18bae4b1c24c691098c93c484baa206a10329e027c834030ed716184287b3",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 4.0427452632661405,
+      "rmse_kmh": 5.923627294857474
+    },
+    {
+      "client_id": 61,
+      "segment_key": "bf5036e414fd039efe7450451fed7ec54d1db56b1655742c5511e971e2d94846",
+      "samples": 320,
+      "train_samples": 278,
+      "mae_kmh": 1.3352600088343025,
+      "rmse_kmh": 1.7230571655395204
+    },
+    {
+      "client_id": 62,
+      "segment_key": "c11c1e8770e5345cfa143d9b0b3082870b3df5e6b26ce60e584f2a354b40070a",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 2.3079191760198605,
+      "rmse_kmh": 3.3179176034144184
+    },
+    {
+      "client_id": 64,
+      "segment_key": "c852af5c23744daa7fc5bd8164aab2e959bb327c71e245bbfbd749c49ea022fb",
+      "samples": 338,
+      "train_samples": 278,
+      "mae_kmh": 1.648154249558082,
+      "rmse_kmh": 2.280308427054158
+    },
+    {
+      "client_id": 65,
+      "segment_key": "cd9a37c2828471152c2bffc50ebee6f81bf05419fbb9302052a11245a2fa4cc5",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 6.2034076118963,
+      "rmse_kmh": 8.351087089012802
+    },
+    {
+      "client_id": 68,
+      "segment_key": "d18b3a7f6b74fab9926b4044b3fd437786f37f58bcaa632a3b5aea6694af51e7",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 3.7377859928904202,
+      "rmse_kmh": 5.358559010205669
+    },
+    {
+      "client_id": 70,
+      "segment_key": "d85061f15c55e2368c39a9dd82128a7e69d6142095c61fdafebac71c541e93b6",
+      "samples": 338,
+      "train_samples": 278,
+      "mae_kmh": 1.2606264612025764,
+      "rmse_kmh": 1.6457946178891152
+    },
+    {
+      "client_id": 71,
+      "segment_key": "de09507dbebb61c5e1993b054cd849a6c754fd5ebb3c06be252ccff077a6591b",
+      "samples": 338,
+      "train_samples": 260,
+      "mae_kmh": 1.1518744230270386,
+      "rmse_kmh": 1.9711586050707266
+    },
+    {
+      "client_id": 72,
+      "segment_key": "e0e47c3e451b23427a487ac01780ad5387b25a6ef247fcb517c75ac6a9d57765",
+      "samples": 320,
+      "train_samples": 55,
+      "mae_kmh": 0.9171561136841774,
+      "rmse_kmh": 1.5213563574117128
+    },
+    {
+      "client_id": 73,
+      "segment_key": "e1615abe186d62abd579cbeead461b2dec9fe65aabc22a9bfffd1f8f48c2cbe2",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 1.1778512491276985,
+      "rmse_kmh": 1.8491373871224432
+    },
+    {
+      "client_id": 74,
+      "segment_key": "e43082d7c22ce5141f4c841186469cf359cc1c5dd87093d187c626fff1d22f78",
+      "samples": 338,
+      "train_samples": 278,
+      "mae_kmh": 0.12560412728574855,
+      "rmse_kmh": 0.1486781492877528
+    },
+    {
+      "client_id": 75,
+      "segment_key": "e82dd2c84509847af2d1602912a438c78a18aa00dd4b8d0bd58e8b86bce7f7f3",
+      "samples": 289,
+      "train_samples": 43,
+      "mae_kmh": 3.786969450930823,
+      "rmse_kmh": 5.55206449792293
+    },
+    {
+      "client_id": 77,
+      "segment_key": "f5bf036f4040c02eb22ecfd38a945410f4c8f52868e9ca7246ba039a8d3bde78",
+      "samples": 338,
+      "train_samples": 55,
+      "mae_kmh": 3.325308338072173,
+      "rmse_kmh": 4.305099050414458
+    },
+    {
+      "client_id": 78,
+      "segment_key": "fb2d7492f8c4d36636de772cba20e617c0033b9ca37f49c857f0d8e50fd97344",
+      "samples": 338,
+      "train_samples": 278,
+      "mae_kmh": 1.5701765167642627,
+      "rmse_kmh": 2.378507397580066
+    },
+    {
+      "client_id": 80,
+      "segment_key": "ffa6d3564ff0255d20be7842e8d0b6a2d44c15468055d4868a2dd943ff1dce23",
+      "samples": 320,
+      "train_samples": 55,
+      "mae_kmh": 2.480489556863904,
+      "rmse_kmh": 3.5091244586774737
+    }
+  ],
+  "macro_mae_kmh": 2.839092769601941,
+  "micro_mae_kmh": 2.807524580852477,
+  "rmse_kmh": 4.311056508513142,
+  "worst_node_mae_kmh": 6.692261078724495,
+  "worst_decile_mae_kmh": 5.7463487165448734,
+  "node_mae_std_kmh": 1.4955163733476626,
+  "test_samples": 19265,
+  "worst_decile_nodes": 6,
+  "logical_model_bytes": 0,
+  "elapsed_seconds": 112.71102055699998,
+  "model_tensor_bytes": 4100,
+  "model_parameters": 1025,
+  "train_download_bytes": 0,
+  "train_upload_bytes": 0,
+  "validation_download_bytes": 0,
+  "peak_rss_mib": 560.4140625,
+  "trained_example_visits": 120180,
+  "runtime": "single_process_cpu",
+  "research_result": false,
+  "evaluation_split": "validation"
+}

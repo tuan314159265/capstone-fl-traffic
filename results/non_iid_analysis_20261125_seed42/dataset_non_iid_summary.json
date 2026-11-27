@@ -1,0 +1,191 @@
+{
+  "total_segments": 82,
+  "quantity_skew_train_windows": {
+    "num_clients": 82,
+    "total": 26551.0,
+    "min": 7.0,
+    "p10": 55.0,
+    "median": 55.0,
+    "mean": 323.7926829268293,
+    "p90": 969.8,
+    "max": 993.0,
+    "std": 380.69620875587214,
+    "cv": 1.1757406168498932,
+    "gini": 0.5796534235539335,
+    "p90_to_p10_ratio": 17.632727272727273,
+    "top10_share": 0.3326051749463297,
+    "effective_num_clients": 34.41956444351264
+  },
+  "distribution_skew": {
+    "speed_js_vs_pooled": {
+      "available_segments": 82,
+      "total_segments": 82,
+      "min": 0.10587041612316082,
+      "median": 0.2865991810834425,
+      "mean": 0.34559343585149743,
+      "p90": 0.5446704386277836,
+      "max": 0.9887385922352637
+    },
+    "speed_js_vs_equal_client": {
+      "available_segments": 82,
+      "total_segments": 82,
+      "min": 0.12478887919170464,
+      "median": 0.29701901717569223,
+      "mean": 0.3436722143357108,
+      "p90": 0.5086174184119019,
+      "max": 0.952384094981025
+    },
+    "speed_w1_vs_pooled_kmh": {
+      "available_segments": 82,
+      "total_segments": 82,
+      "min": 4.46872623991809,
+      "median": 9.380727041966724,
+      "mean": 11.448346705168731,
+      "p90": 17.21534295117105,
+      "max": 53.22504347823592
+    },
+    "speed_w1_vs_equal_client_kmh": {
+      "available_segments": 82,
+      "total_segments": 82,
+      "min": 4.398600717205097,
+      "median": 10.694624150012174,
+      "mean": 11.797582316989065,
+      "p90": 16.727538074845263,
+      "max": 48.44852597613056
+    },
+    "ratio_w1_vs_pooled": {
+      "available_segments": 82,
+      "total_segments": 82,
+      "min": 0.024972750702269793,
+      "median": 0.08986675056449618,
+      "mean": 0.10472217585905606,
+      "p90": 0.19622839756775928,
+      "max": 0.20730582946307982
+    }
+  },
+  "diurnal_skew": {
+    "heterogeneity_h": {
+      "available_segments": 37,
+      "total_segments": 82,
+      "min": 0.028907186034478664,
+      "median": 0.08668666374921348,
+      "mean": 0.10417762447183719,
+      "p90": 0.18117308517808411,
+      "max": 0.21609628477468817
+    },
+    "segments_with_h_in_both_train_halves": 22,
+    "h_rank_correlation_train_halves": 0.49632975719932243
+  },
+  "volatility": {
+    "median_abs_speed_change_kmh": {
+      "available_segments": 82,
+      "total_segments": 82,
+      "min": 0.0,
+      "median": 0.0,
+      "mean": 0.40853658536585363,
+      "p90": 1.0,
+      "max": 2.0
+    },
+    "p90_abs_speed_change_kmh": {
+      "available_segments": 82,
+      "total_segments": 82,
+      "min": 0.0,
+      "median": 3.0,
+      "mean": 3.401219512195122,
+      "p90": 6.99,
+      "max": 8.8
+    }
+  },
+  "temporal_shift": {
+    "shift_early_to_late_train": {
+      "available_segments": 22,
+      "total_segments": 82,
+      "min": 0.004175895164267256,
+      "median": 0.018202385077385076,
+      "mean": 0.020318169860607825,
+      "p90": 0.02972002771832146,
+      "max": 0.05005411255411256
+    },
+    "shift_speed_js_halves": {
+      "available_segments": 82,
+      "total_segments": 82,
+      "min": 0.0,
+      "median": 0.016987103365978477,
+      "mean": 0.04546272437050158,
+      "p90": 0.11363387424725142,
+      "max": 0.5469771933395029
+    },
+    "shift_speed_w1_halves_kmh": {
+      "available_segments": 82,
+      "total_segments": 82,
+      "min": 0.0,
+      "median": 1.4319556451612878,
+      "mean": 1.9130763064383896,
+      "p90": 3.2317540322580647,
+      "max": 13.268333333333327
+    }
+  },
+  "reliability": {
+    "coverage_q": {
+      "available_segments": 82,
+      "total_segments": 82,
+      "min": 0.7142857142857143,
+      "median": 1.0,
+      "mean": 0.9737833639706083,
+      "p90": 1.0,
+      "max": 1.0
+    },
+    "largest_internal_gap_slots": {
+      "available_segments": 82,
+      "total_segments": 82,
+      "min": 0,
+      "median": 0.0,
+      "mean": 8.878048780487806,
+      "p90": 7.6,
+      "max": 94
+    },
+    "mean_confidence": {
+      "available_segments": 82,
+      "total_segments": 82,
+      "min": 0.8298101626187961,
+      "median": 0.9825300768398268,
+      "mean": 0.9711597732598899,
+      "p90": 0.9998647789961993,
+      "max": 1.0
+    },
+    "reliability_score": {
+      "available_segments": 82,
+      "total_segments": 82,
+      "min": 0.6471280476190476,
+      "median": 0.9786309444444444,
+      "mean": 0.9470234876204627,
+      "p90": 0.9996147713786214,
+      "max": 1.0
+    }
+  },
+  "freshness": {
+    "data_age_minutes_at_train_cutoff": {
+      "available_segments": 82,
+      "total_segments": 82,
+      "min": 14.655984266666668,
+      "median": 14.759642391666667,
+      "mean": 14.768878538414635,
+      "p90": 14.853033661666666,
+      "max": 14.923022566666667
+    },
+    "median_collection_lag_seconds": {
+      "available_segments": 82,
+      "total_segments": 82,
+      "min": 4.787999,
+      "median": 14.094939499999999,
+      "mean": 13.803711609756098,
+      "p90": 19.77054405,
+      "max": 20.136433
+    }
+  },
+  "heterogeneity_h_tertiles": [
+    0.06640302008269501,
+    0.12428653317454146
+  ],
+  "validation_segments": 60
+}

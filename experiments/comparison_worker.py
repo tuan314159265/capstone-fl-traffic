@@ -28,12 +28,25 @@ def main():
     parser.add_argument('--config',type=Path,required=True);parser.add_argument('--method',required=True)
     parser.add_argument('--seed',type=int,required=True);parser.add_argument('--output',type=Path,required=True)
     parser.add_argument('--proximal-mu', type=float, help='Override the configured FedProx penalty.')
+    parser.add_argument('--lr', type=float, help='Override the configured learning rate.')
+    parser.add_argument('--rounds', type=int, help='Override the configured number of FL/training rounds.')
+    parser.add_argument('--scaffold-option', choices=['option1', 'option2'], help='Override SCAFFOLD control update option.')
     args=parser.parse_args();started=time.monotonic()
     config=json.loads(args.config.read_text());config['seed']=args.seed
+    if args.lr is not None:
+        if not math.isfinite(args.lr) or args.lr <= 0:
+            parser.error('--lr must be finite and positive')
+        config['train']['lr'] = args.lr
+    if args.rounds is not None:
+        if args.rounds < 1:
+            parser.error('--rounds must be a positive integer')
+        config['fl']['num_rounds'] = args.rounds
+    if args.scaffold_option is not None:
+        config['fl']['scaffold_option'] = args.scaffold_option
     clients,manifest=prepared(config);count=len(clients);config['fl']['num_clients']=count
     evaluation_ids=manifest.get('evaluation_client_ids', range(count))
     train_ids=evaluation_ids if args.method=='local' else range(count)
-    config['fl']['strategy']='fedprox' if args.method=='fedprox' else 'fedavg'
+    config['fl']['strategy'] = args.method if args.method in {'fedprox', 'scaffold'} else 'fedavg'
     if args.proximal_mu is not None:
         if args.method!='fedprox' or not math.isfinite(args.proximal_mu) or args.proximal_mu<0:
             parser.error('--proximal-mu requires FedProx and a finite, nonnegative value')
@@ -43,11 +56,11 @@ def main():
     torch.set_num_threads(1)
     torch.use_deterministic_algorithms(True)
     # Flower's runner sets inter-op threads itself; local-only worker sets it here.
-    if args.method not in {'fedavg','fedprox'}:torch.set_num_interop_threads(1)
+    if args.method not in {'fedavg','fedprox','scaffold'}:torch.set_num_interop_threads(1)
     initial=make_model(config).state_dict()
     histories=[];states={};selected={};logical_bytes=0
     rounds=config['fl']['num_rounds'];epochs=config['fl']['local_epochs']
-    if args.method in {'fedavg','fedprox'}:
+    if args.method in {'fedavg','fedprox','scaffold'}:
         from src.fl.server import run_fedavg
         report=run_fedavg(config,args.output)
         (args.output/'flower_metrics.json').write_text(json.dumps(report,indent=2)+'\n')
@@ -120,7 +133,7 @@ def main():
         'validation_download_bytes':logical_bytes//3,
         'peak_rss_mib':resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024,
         'trained_example_visits':sum(len(clients[i]['partitions']['train']) for i in train_ids)*rounds*epochs if args.method!='persistence' else 0,
-        'runtime':'single_process_sequential_message_adapter' if args.method in {'fedavg','fedprox'} else 'single_process_cpu',
+        'runtime':'single_process_sequential_message_adapter' if args.method in {'fedavg','fedprox','scaffold'} else 'single_process_cpu',
         'research_result':False}
     if evaluation_split != 'test':
         result['evaluation_split'] = evaluation_split

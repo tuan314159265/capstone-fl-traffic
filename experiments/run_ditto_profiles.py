@@ -1,8 +1,7 @@
 """Build segment profiles from training slots and evaluate a fixed Ditto lambda rule."""
 import argparse
-from collections import Counter, defaultdict
-import csv
-from datetime import datetime, timedelta, timezone
+from collections import Counter
+from datetime import datetime
 import hashlib
 import json
 import math
@@ -14,12 +13,18 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from src.data.traffic import client_loaders, prepared
+from src.metrics.heterogeneity import (
+    MIN_DAYS,
+    MIN_HOURS,
+    MIN_PEERS,
+    VN,
+    choose_lambda_by_h as choose_lambda,
+    describe_segments,
+    peer_differences as differences,
+    time_profile,
+    train_slots,
+)
 from src.models.forecast import evaluate_model, make_model
-
-VN = timezone(timedelta(hours=7))
-MIN_DAYS = 2
-MIN_PEERS = 3
-MIN_HOURS = 6
 
 
 def read_json(path):
@@ -28,114 +33,6 @@ def read_json(path):
 
 def write_json(path, data):
     path.write_text(json.dumps(data, indent=2, allow_nan=False) + '\n')
-
-
-def train_slots(path, keys, start, stop):
-    grouped = {key: [] for key in keys}
-    with path.open(newline='') as handle:
-        for row in csv.DictReader(handle):
-            key = row['segment_key']
-            slot = datetime.fromisoformat(row['slot_utc'])
-            collected = datetime.fromisoformat(row['collected_at'])
-            if key not in grouped or not start <= slot < stop or collected >= stop:
-                continue
-            speed = float(row['current_speed_kmh'])
-            free = float(row['free_flow_speed_kmh'] or 'nan')
-            ratio = speed / free if math.isfinite(free) and free > 0 else None
-            grouped[key].append((slot, collected, speed, ratio))
-    return {key: sorted(rows) for key, rows in grouped.items()}
-
-
-def time_profile(rows, by_day_type=False):
-    values, days = defaultdict(list), defaultdict(set)
-    for slot, _, _, ratio in rows:
-        if ratio is None:
-            continue
-        local = slot.astimezone(VN)
-        key = (local.hour, local.weekday() >= 5) if by_day_type else local.hour
-        values[key].append(ratio)
-        days[key].add(local.date())
-    medians = {key: stats.median(group) for key, group in values.items()
-               if len(days[key]) >= MIN_DAYS}
-    return medians, {key: len(group) for key, group in days.items()}
-
-
-def differences(profiles):
-    by_hour = defaultdict(dict)
-    for key, profile in profiles.items():
-        for hour, value in profile.items():
-            by_hour[hour][key] = value
-    result = {}
-    for key, profile in profiles.items():
-        distances = []
-        for hour, value in sorted(profile.items()):
-            peers = [v for other, v in by_hour[hour].items() if other != key]
-            if len(peers) >= MIN_PEERS:
-                distances.append(abs(value - stats.median(peers)))
-        result[key] = (stats.mean(distances) if len(distances) >= MIN_HOURS else None,
-                       len(distances))
-    return result
-
-
-def describe_segments(grouped, start, stop, minutes, clients):
-    interval = timedelta(minutes=minutes)
-    midpoint = start + ((stop - start) // interval // 2) * interval
-    early = {key: [row for row in rows if row[0] < midpoint] for key, rows in grouped.items()}
-    late = {key: [row for row in rows if row[0] >= midpoint] for key, rows in grouped.items()}
-    full_profiles = {key: time_profile(rows) for key, rows in grouped.items()}
-    h_full = differences({key: item[0] for key, item in full_profiles.items()})
-    h_early = differences({key: time_profile(rows)[0] for key, rows in early.items()})
-    h_late = differences({key: time_profile(rows)[0] for key, rows in late.items()})
-    result = {}
-    for key, rows in grouped.items():
-        hourly, daily_support = full_profiles[key]
-        timestamps = [row[0] for row in rows]
-        gaps = [(b - a) // interval - 1 for a, b in zip(timestamps, timestamps[1:])]
-        expected = (stop - timestamps[0]) // interval if timestamps else 0
-        last = max((row[1] for row in rows), default=None)
-        changes = [abs(a[2] - b[2]) for a, b, gap in zip(rows, rows[1:], gaps) if gap == 0]
-        earlier, _ = time_profile(early[key], by_day_type=True)
-        later, _ = time_profile(late[key], by_day_type=True)
-        matched = sorted(earlier.keys() & later.keys())
-        shift = stats.mean(abs(earlier[h] - later[h]) for h in matched) if len(matched) >= MIN_HOURS else None
-        result[key] = {
-            'segment_key': key, 'train_windows': clients[key]['sizes']['train'],
-            'train_slots': len(rows), 'expected_train_slots_since_first': expected,
-            'coverage_q': len(rows) / expected if expected else None,
-            'train_days': len({at.astimezone(VN).date() for at in timestamps}),
-            'largest_internal_gap_slots': max(gaps, default=None),
-            'missing_slots_after_last': (stop - timestamps[-1]) // interval - 1 if timestamps else None,
-            'last_train_collection_at': last.isoformat() if last else None,
-            'data_age_minutes_at_train_cutoff': (stop - last).total_seconds() / 60 if last else None,
-            'median_abs_speed_change_kmh': stats.median(changes) if changes else None,
-            'p90_abs_speed_change_kmh': stats.quantiles(changes, n=10, method='inclusive')[-1] if changes else None,
-            'consecutive_slot_pairs': len(changes),
-            'hourly_median_speed_over_free_flow': hourly, 'hourly_support_days': daily_support,
-            'heterogeneity_h': h_full[key][0], 'matched_peer_hours': h_full[key][1],
-            'heterogeneity_h_early_train': h_early[key][0],
-            'heterogeneity_h_late_train': h_late[key][0],
-            'shift_early_to_late_train': shift, 'shift_matched_day_type_hours': len(matched),
-        }
-    return result
-
-
-def choose_lambda(profiles):
-    values = [row['heterogeneity_h'] for row in profiles.values() if row['heterogeneity_h'] is not None]
-    if len(values) < 3:
-        raise ValueError('Too few train profiles with sufficient support to fit tertiles')
-    low, high = stats.quantiles(values, n=3, method='inclusive')
-    for row in profiles.values():
-        score = row['heterogeneity_h']
-        if score is None:
-            label, strength = 'insufficient_support', 0.1
-        elif score < low:
-            label, strength = 'low', 1.0
-        elif score > high:
-            label, strength = 'high', 0.01
-        else:
-            label, strength = 'middle', 0.1
-        row.update(heterogeneity_group=label, selected_lambda=strength)
-    return low, high
 
 
 def load_candidates(run_dirs, round_id, expected_hash, segment_keys, source_checkpoint):

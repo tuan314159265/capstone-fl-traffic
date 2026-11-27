@@ -19,6 +19,7 @@ from src.fl.client import make_client_app
 from src.fl.sequential_grid import SequentialGrid
 from src.fl.strategies.ditto import PERSONAL_MODEL
 from src.fl.strategies.fedavg import CheckedFedAvg
+from src.fl.strategies.scaffold import CheckedScaffold
 from src.models.forecast import evaluate_model, make_model
 
 
@@ -29,13 +30,22 @@ def run_fedavg(config, output_dir):
     np.random.seed(seed)
     torch.manual_seed(seed)
     torch.set_num_threads(1)
-    torch.set_num_interop_threads(1)
+    if torch.get_num_interop_threads() != 1:
+        torch.set_num_interop_threads(1)
     torch.use_deterministic_algorithms(True)
     model = make_model(config)
     initial = {name: tensor.detach().clone() for name, tensor in model.state_dict().items()}
     count = config["fl"]["num_clients"]
     grid = SequentialGrid(make_client_app(config), count, seed)
-    strategy = CheckedFedAvg(count)
+    if config["fl"]["strategy"] == "scaffold":
+        strategy = CheckedScaffold(count)
+    else:
+        quality_weighted = config["fl"].get("aggregation") == "quality_weighted"
+        strategy = CheckedFedAvg(
+            count,
+            quality_weighted=quality_weighted,
+            staleness_decay=config["fl"].get("staleness_decay", 1.0),
+        )
     validation_history = {}
     real = config['dataset']['name'] == 'tomtom-snapshot'
     evaluation_ids = list(range(count))
@@ -154,6 +164,8 @@ def run_fedavg(config, output_dir):
     else:
         report.update(evaluation_split=evaluation_split, evaluation_mae_kmh=mae,
                       persistence_evaluation_mae_kmh=persistence_mae, final_evaluation=evaluation)
+    if getattr(strategy, "aggregation_logs", None):
+        report["aggregation_logs"] = strategy.aggregation_logs
     if ditto_options is not None:
         selected = best_personal['round']
         torch.save({'config': config, 'selected_round': selected,

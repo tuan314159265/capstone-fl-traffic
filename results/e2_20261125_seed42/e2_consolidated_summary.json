@@ -1,0 +1,93 @@
+{
+  "seed": 42,
+  "evaluation_split": "validation",
+  "variants": {
+    "FedAvg_B_global": {
+      "macro_mae_kmh": 3.04586467842261,
+      "worst_decile_mae_kmh": 8.253426869710287,
+      "worst_node_mae_kmh": 13.707140922546387,
+      "node_mae_std_kmh": 2.178510990481523,
+      "low_sample_45_macro_mae_kmh": 3.267723818620046,
+      "high_sample_15_macro_mae_kmh": 2.380287257830302,
+      "negative_transfer_segments": 24,
+      "negative_transfer_rate": 0.4
+    },
+    "FedAvg_Q_global": {
+      "macro_mae_kmh": 3.016799584031105,
+      "worst_decile_mae_kmh": 8.1688551902771,
+      "worst_node_mae_kmh": 13.6054048538208,
+      "node_mae_std_kmh": 2.1575850777623944,
+      "low_sample_45_macro_mae_kmh": 3.2390510969691806,
+      "high_sample_15_macro_mae_kmh": 2.3500450452168784,
+      "negative_transfer_segments": 24,
+      "negative_transfer_rate": 0.4
+    },
+    "A_common_fedavg": {
+      "macro_mae_kmh": 2.3059120893478395,
+      "worst_decile_mae_kmh": 4.59686021010081,
+      "worst_node_mae_kmh": 6.341104507446289,
+      "node_mae_std_kmh": 1.0370730728884634,
+      "low_sample_45_macro_mae_kmh": 2.5962029854456583,
+      "high_sample_15_macro_mae_kmh": 1.4350394010543823,
+      "negative_transfer_segments": 15,
+      "negative_transfer_rate": 0.25
+    },
+    "B_h_fedavg": {
+      "macro_mae_kmh": 2.294244741400083,
+      "worst_decile_mae_kmh": 4.59686021010081,
+      "worst_node_mae_kmh": 6.341104507446289,
+      "node_mae_std_kmh": 1.0545062192648391,
+      "low_sample_45_macro_mae_kmh": 2.5962029854456583,
+      "high_sample_15_macro_mae_kmh": 1.3883700092633566,
+      "negative_transfer_segments": 14,
+      "negative_transfer_rate": 0.23333333333333334
+    },
+    "B_w1_fedavg": {
+      "macro_mae_kmh": 2.3199984471003217,
+      "worst_decile_mae_kmh": 4.60870345433553,
+      "worst_node_mae_kmh": 5.099174976348877,
+      "node_mae_std_kmh": 1.0712666283514205,
+      "low_sample_45_macro_mae_kmh": 2.6303226470947267,
+      "high_sample_15_macro_mae_kmh": 1.3890258471171062,
+      "negative_transfer_segments": 16,
+      "negative_transfer_rate": 0.26666666666666666
+    },
+    "C_common_q": {
+      "macro_mae_kmh": 2.3429460763931274,
+      "worst_decile_mae_kmh": 4.660347978274028,
+      "worst_node_mae_kmh": 6.39647102355957,
+      "node_mae_std_kmh": 1.0494926996365779,
+      "low_sample_45_macro_mae_kmh": 2.64123633702596,
+      "high_sample_15_macro_mae_kmh": 1.448075294494629,
+      "negative_transfer_segments": 15,
+      "negative_transfer_rate": 0.25
+    },
+    "D_h_q": {
+      "macro_mae_kmh": 2.327888931830724,
+      "worst_decile_mae_kmh": 4.660347978274028,
+      "worst_node_mae_kmh": 6.39647102355957,
+      "node_mae_std_kmh": 1.0683751291602226,
+      "low_sample_45_macro_mae_kmh": 2.64123633702596,
+      "high_sample_15_macro_mae_kmh": 1.3878467162450154,
+      "negative_transfer_segments": 14,
+      "negative_transfer_rate": 0.23333333333333334
+    },
+    "D_w1_q": {
+      "macro_mae_kmh": 2.317373123764992,
+      "worst_decile_mae_kmh": 4.664488871892293,
+      "worst_node_mae_kmh": 5.101701736450195,
+      "node_mae_std_kmh": 1.0782424548877743,
+      "low_sample_45_macro_mae_kmh": 2.6236277394824556,
+      "high_sample_15_macro_mae_kmh": 1.3986092766125997,
+      "negative_transfer_segments": 17,
+      "negative_transfer_rate": 0.2833333333333333
+    }
+  },
+  "global_q_parity": {
+    "C": 3.016799584031105,
+    "D_h": 3.016799584031105,
+    "D_w1": 3.016799584031105
+  },
+  "q_aggregation_rounds_logged": 10,
+  "q_aggregation_any_fallback": false
+}
