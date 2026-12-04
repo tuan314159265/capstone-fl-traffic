@@ -1,0 +1,452 @@
+[
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "bt_02:road_point_candidate_02",
+    "point_name": "Ben Thanh vicinity sample 02",
+    "collection_group": "ben_thanh",
+    "segment_key": "6c62f5b546fedb5d9191eb54f64ec114698d3c403aa8963d04ff7e19e41ed573",
+    "frc": "FRC4",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "bt_03:road_point_candidate_03",
+    "point_name": "Ben Thanh vicinity sample 03",
+    "collection_group": "ben_thanh",
+    "segment_key": "6c62f5b546fedb5d9191eb54f64ec114698d3c403aa8963d04ff7e19e41ed573",
+    "frc": "FRC4",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "bt_04:road_point_candidate_04",
+    "point_name": "Ben Thanh vicinity sample 04",
+    "collection_group": "ben_thanh",
+    "segment_key": "6c62f5b546fedb5d9191eb54f64ec114698d3c403aa8963d04ff7e19e41ed573",
+    "frc": "FRC4",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "bt_09:road_point_candidate_09",
+    "point_name": "Ben Thanh vicinity sample 09",
+    "collection_group": "ben_thanh",
+    "segment_key": "14869c6dd048b403d1ba90674d84aa9f9bfec237cf2475988c2a7536f83f7e51",
+    "frc": "FRC2",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "bt_10:road_point_candidate_10",
+    "point_name": "Ben Thanh vicinity sample 10",
+    "collection_group": "ben_thanh",
+    "segment_key": "ce7c8131afbbb19d15a51f2114962dd5a3bbe4b464c94d0343cf567770770ad0",
+    "frc": "FRC2",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "bt_13:road_point_candidate_13",
+    "point_name": "Ben Thanh vicinity sample 13",
+    "collection_group": "ben_thanh",
+    "segment_key": "6c62f5b546fedb5d9191eb54f64ec114698d3c403aa8963d04ff7e19e41ed573",
+    "frc": "FRC4",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "bt_14:road_point_candidate_14",
+    "point_name": "Ben Thanh vicinity sample 14",
+    "collection_group": "ben_thanh",
+    "segment_key": "6c62f5b546fedb5d9191eb54f64ec114698d3c403aa8963d04ff7e19e41ed573",
+    "frc": "FRC4",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te1_03:road_point",
+    "point_name": "HCMC bổ sung D03",
+    "collection_group": "extra_1",
+    "segment_key": "cd9a37c2828471152c2bffc50ebee6f81bf05419fbb9302052a11245a2fa4cc5",
+    "frc": "FRC3",
+    "weather_cell": "om_107_1067"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te1_04:road_point",
+    "point_name": "HCMC bổ sung D04",
+    "collection_group": "extra_1",
+    "segment_key": "2dc5ed546a1ed082834dacea9dcfd1caf6d7891a8468e712d6ba31f5de608d75",
+    "frc": "FRC4",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te1_05:road_point",
+    "point_name": "HCMC bổ sung D05",
+    "collection_group": "extra_1",
+    "segment_key": "5566fce9b515aeb1d097840b117bc49380421d4dcf6b3ea0e27e9eb97704cf2f",
+    "frc": "FRC3",
+    "weather_cell": "om_107_1067"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te1_06:road_point",
+    "point_name": "HCMC bổ sung D06",
+    "collection_group": "extra_1",
+    "segment_key": "9adffb5b770f4527255b2c7145f12f111e6eff1ec6f573fad1609fe3debd43ca",
+    "frc": "FRC4",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te1_10:road_point",
+    "point_name": "HCMC bổ sung D10",
+    "collection_group": "extra_1",
+    "segment_key": "4c0f3f7dedf54ae2d8e015f96dec5dc9aabc35b96a32814a871b75d29b20f57c",
+    "frc": "FRC2",
+    "weather_cell": "om_109_1068"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te1_13:road_point",
+    "point_name": "HCMC bổ sung D13",
+    "collection_group": "extra_1",
+    "segment_key": "10315718bd899bd38ed8ed5f2c6c32728ceee15c7780570b9636be0681cd5855",
+    "frc": "FRC0",
+    "weather_cell": "om_107_1068"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te1_14:road_point",
+    "point_name": "HCMC bổ sung D14",
+    "collection_group": "extra_1",
+    "segment_key": "78a07c06ae5aafa54ea2a56739a099a9a5ab6a71fbb25c4badd4fb4a9b0982cc",
+    "frc": "FRC2",
+    "weather_cell": "om_109_1067"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te1_15:road_point",
+    "point_name": "HCMC bổ sung D15",
+    "collection_group": "extra_1",
+    "segment_key": "bcc18bae4b1c24c691098c93c484baa206a10329e027c834030ed716184287b3",
+    "frc": "FRC1",
+    "weather_cell": "om_107_1065"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te2_01:road_point",
+    "point_name": "HCMC bổ sung E01",
+    "collection_group": "extra_2",
+    "segment_key": "43a8220946196d58f7c28d702d8f8818135987ed044a5b980dac99f0c6dca331",
+    "frc": "FRC4",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te2_03:road_point",
+    "point_name": "HCMC bổ sung E03",
+    "collection_group": "extra_2",
+    "segment_key": "509823ef2a40db67d29ea3ad7ca5bee272402e9743396c277c53c4d5ae72cd8f",
+    "frc": "FRC1",
+    "weather_cell": "om_108_1067"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te2_05:road_point",
+    "point_name": "HCMC bổ sung E05",
+    "collection_group": "extra_2",
+    "segment_key": "a1c22083a6f281abb9f3e677cefaa73733bc4dfd24b2ebce48fe32ec1b1d5f19",
+    "frc": "FRC1",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te2_08:road_point",
+    "point_name": "HCMC bổ sung E08",
+    "collection_group": "extra_2",
+    "segment_key": "15fe5cb583f0efad4a8caa2ad5be395bf5f75dd863f24872874b1d2de0c63088",
+    "frc": "FRC0",
+    "weather_cell": "om_107_1068"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te2_10:road_point",
+    "point_name": "HCMC bổ sung E10",
+    "collection_group": "extra_2",
+    "segment_key": "31f07ac26139318cd49d4b80de2995c4cee8c0566e1dd5ecd764f374301c776d",
+    "frc": "FRC3",
+    "weather_cell": "om_108_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te2_11:road_point",
+    "point_name": "HCMC bổ sung E11",
+    "collection_group": "extra_2",
+    "segment_key": "8000db8464a4a38fea54f09268c3f7c84a7b993fd82d5105cfa8b0049711a20c",
+    "frc": "FRC4",
+    "weather_cell": "om_109_1067"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te2_12:road_point",
+    "point_name": "HCMC bổ sung E12",
+    "collection_group": "extra_2",
+    "segment_key": "85cb56d0886b73cf1f43a3e807616055d1d007cec461767dbf6ffcc004ea4cf5",
+    "frc": "FRC1",
+    "weather_cell": "om_107_1065"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te2_13:road_point",
+    "point_name": "HCMC bổ sung E13",
+    "collection_group": "extra_2",
+    "segment_key": "0259d081490c0d658578bd42c0a9e2c74da233d0af69fef5494a45b1f967bfdf",
+    "frc": "FRC3",
+    "weather_cell": "om_108_1065"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te3_02:road_point",
+    "point_name": "HCMC bổ sung F02",
+    "collection_group": "extra_3",
+    "segment_key": "4bb4430ce25cabd9c22f9d2a8fb7431b21e6c9b04a012bed5d0797ef44dd81d7",
+    "frc": "FRC4",
+    "weather_cell": "om_107_1067"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te3_03:road_point",
+    "point_name": "HCMC bổ sung F03",
+    "collection_group": "extra_3",
+    "segment_key": "489af985463b1cda09d77805c6c5ce6d9924513ba576e7cb41e32f48f4086e13",
+    "frc": "FRC3",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te3_07:road_point",
+    "point_name": "HCMC bổ sung F07",
+    "collection_group": "extra_3",
+    "segment_key": "98c035e44c5d82a33ebdc4bef23adc20f9e95dd087780286ce0564e14c3aae66",
+    "frc": "FRC4",
+    "weather_cell": "om_109_1067"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te3_08:road_point",
+    "point_name": "HCMC bổ sung F08",
+    "collection_group": "extra_3",
+    "segment_key": "e1615abe186d62abd579cbeead461b2dec9fe65aabc22a9bfffd1f8f48c2cbe2",
+    "frc": "FRC4",
+    "weather_cell": "om_107_1068"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te3_09:road_point",
+    "point_name": "HCMC bổ sung F09",
+    "collection_group": "extra_3",
+    "segment_key": "1e366bfa0e41c29e6e298ed710bc2c642e5be3ee84b141fd54bd1dc32aa8a864",
+    "frc": "FRC2",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te3_11:road_point",
+    "point_name": "HCMC bổ sung F11",
+    "collection_group": "extra_3",
+    "segment_key": "97e6ba30376cd7863185b0a7c1e56b0a0bed91a2813cde2f9ea062aa322b5f1b",
+    "frc": "FRC4",
+    "weather_cell": "om_107_1067"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "te3_15:road_point",
+    "point_name": "HCMC bổ sung F15",
+    "collection_group": "extra_3",
+    "segment_key": "51f2f5ea2b16a63799aa3027bf92dffefec432e5811c4fff1edbdcd43a83994f",
+    "frc": "FRC4",
+    "weather_cell": "om_108_1067"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "traffic_03:road_point",
+    "point_name": "HCMC traffic cohort point 03",
+    "collection_group": "traffic",
+    "segment_key": "f41ef00887115bde79232ce1760e7acbbc8431276276f26ee15b9a44254c3a9e",
+    "frc": "FRC2",
+    "weather_cell": "om_108_1067"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "traffic_04:road_point",
+    "point_name": "HCMC traffic cohort point 04",
+    "collection_group": "traffic",
+    "segment_key": "6adc2832438c1b60487f38a8ed96fa1c148cc86b797abe16919cc7c8f5f2773f",
+    "frc": "FRC2",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "traffic_06:road_point",
+    "point_name": "HCMC traffic cohort point 06",
+    "collection_group": "traffic",
+    "segment_key": "64a2832dba16ab2069bdd1617ad8220ba2b486b41dc0fe095b6a66ba0c11c4a3",
+    "frc": "FRC2",
+    "weather_cell": "om_108_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "traffic_07:road_point",
+    "point_name": "HCMC traffic cohort point 07",
+    "collection_group": "traffic",
+    "segment_key": "fcd99b8af71c8c8ef7c70a8dc5089f6d188ddf9d223886d30933ceecd80ef1ed",
+    "frc": "FRC2",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "traffic_10:road_point",
+    "point_name": "HCMC traffic cohort point 10",
+    "collection_group": "traffic",
+    "segment_key": "cf9db1f6802b22915f37c0dffa715372d68be42c77b19365e81611c5db5d4aa9",
+    "frc": "FRC4",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "traffic_11:road_point",
+    "point_name": "HCMC traffic cohort point 11",
+    "collection_group": "traffic",
+    "segment_key": "a35b00404c5827400d592a77d94d5f3925321820badffc08c70c0134cdc9f1ff",
+    "frc": "FRC4",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "traffic_14:road_point",
+    "point_name": "HCMC traffic cohort point 14",
+    "collection_group": "traffic",
+    "segment_key": "bda304b6f8db58eb75ac9f889fef1814949f52f143c388a50cd392ad033fb313",
+    "frc": "FRC3",
+    "weather_cell": "om_106_1067"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "tf_01:road_point",
+    "point_name": "HCMC flow cohort point 01",
+    "collection_group": "traffic_flow",
+    "segment_key": "426cd7941ba19822506c2b558cefeba9b22a87144f22e829e38a7504dfcf572a",
+    "frc": "FRC4",
+    "weather_cell": "om_107_1067"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "tf_02:road_point",
+    "point_name": "HCMC flow cohort point 02",
+    "collection_group": "traffic_flow",
+    "segment_key": "c852af5c23744daa7fc5bd8164aab2e959bb327c71e245bbfbd749c49ea022fb",
+    "frc": "FRC1",
+    "weather_cell": "om_109_1065"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "tf_03:road_point",
+    "point_name": "HCMC flow cohort point 03",
+    "collection_group": "traffic_flow",
+    "segment_key": "38fdce750e7867a24b7c06573fc0cd4d35a7d4dacddf59b0bd075a68d6c5a0f9",
+    "frc": "FRC3",
+    "weather_cell": "om_108_1068"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "tf_05:road_point",
+    "point_name": "HCMC flow cohort point 05",
+    "collection_group": "traffic_flow",
+    "segment_key": "71c584a0b8ac0453912ce687f06225b197f3ad504edf1170f7057247d7ac7586",
+    "frc": "FRC4",
+    "weather_cell": "om_107_1068"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "tf_06:road_point",
+    "point_name": "HCMC flow cohort point 06",
+    "collection_group": "traffic_flow",
+    "segment_key": "2322c443d599605fadc208b1f101385054f585a9cad2c6de6c48ac3f235fbe70",
+    "frc": "FRC1",
+    "weather_cell": "om_108_1067"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "tf_09:road_point",
+    "point_name": "HCMC flow cohort point 09",
+    "collection_group": "traffic_flow",
+    "segment_key": "11c3b085457b17a94bfdaaf95624edb3a85caf24c64eea79dcc258b0f2ee2291",
+    "frc": "FRC2",
+    "weather_cell": "om_107_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "tf_11:road_point",
+    "point_name": "HCMC flow cohort point 11",
+    "collection_group": "traffic_flow",
+    "segment_key": "e43082d7c22ce5141f4c841186469cf359cc1c5dd87093d187c626fff1d22f78",
+    "frc": "FRC4",
+    "weather_cell": "om_108_1066"
+  },
+  {
+    "owner": "A",
+    "owner_name": "Tuấn",
+    "point_id": "tf_13:road_point",
+    "point_name": "HCMC flow cohort point 13",
+    "collection_group": "traffic_flow",
+    "segment_key": "d85061f15c55e2368c39a9dd82128a7e69d6142095c61fdafebac71c541e93b6",
+    "frc": "FRC3",
+    "weather_cell": "om_106_1067"
+  }
+]

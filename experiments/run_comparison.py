@@ -39,19 +39,23 @@ def main():
     (args.output/'data_manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
     (args.output/'quality.json').write_text(json.dumps(quality,indent=2)+'\n')
     runs=[]
+    venv_py = ROOT / '.venv/Scripts/python.exe' if sys.platform == 'win32' else ROOT / '.venv/bin/python'
+    py_exec = str(venv_py) if venv_py.exists() else sys.executable
     for method in config['methods']:
         for seed in config['seeds']:
             output=args.output/f'{method}_seed{seed}'
-            with (args.output/f'{method}_seed{seed}.log').open('w') as log:
-                subprocess.run([sys.executable,'experiments/comparison_worker.py','--config',str(args.output/'config.json'),
-                    '--method',method,'--seed',str(seed),'--output',str(output)],stdout=log,stderr=subprocess.STDOUT,
-                    timeout=180,check=True,cwd=ROOT)
+            if not (output/'metrics.json').exists():
+                with (args.output/f'{method}_seed{seed}.log').open('w') as log:
+                    subprocess.run([py_exec,'experiments/comparison_worker.py','--config',str(args.output/'config.json'),
+                        '--method',method,'--seed',str(seed),'--output',str(output)],stdout=log,stderr=subprocess.STDOUT,
+                        timeout=600,check=True,cwd=ROOT)
             item=json.loads((output/'metrics.json').read_text())
             if item['snapshot_sha256']!=manifest['sha256']:raise RuntimeError('Worker snapshot changed')
             runs.append(item)
             print(json.dumps({'method':method,'seed':seed,'macro_mae':item['macro_mae_kmh']}),flush=True)
     metric_keys=['macro_mae_kmh','micro_mae_kmh','rmse_kmh','worst_node_mae_kmh','worst_decile_mae_kmh','node_mae_std_kmh']
-    names={'persistence':'Persistence','local':'Local GRU','centralized':'Centralized GRU','fedavg':'FedAvg','fedprox':'FedProx'}
+    names={'persistence':'Persistence','local':'Local GRU','centralized':'Centralized GRU','fedavg':'FedAvg','fedprox':'FedProx',
+           'scaffold':'SCAFFOLD','ditto':'Ditto (Personalized)','adaptive':'Adaptive Aggregation'}
     methods=[];curves=[]
     for method in config['methods']:
         selected=[r for r in runs if r['method']==method]

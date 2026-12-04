@@ -59,3 +59,10 @@ infra/aws/.state/
 
 results/fedavg_tomtom*/
 results/comparison*/
+results/test_worker_*/
+
+# personal planning, mapping, and local agent configs
+plan/
+mapping/
+.agent/
+.agents/

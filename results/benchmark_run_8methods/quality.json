@@ -1,0 +1,4464 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-11-24T20:30:09.625508+00:00",
+  "snapshot_sha256": "34467852eadf2918ce5b62d286d91ac57c567d5996a769901604d9130e93c3bf",
+  "raw_rows": 120960,
+  "raw_points": 90,
+  "active_points": 90,
+  "segments": 82,
+  "accepted_point_rows": 120960,
+  "active_valid_point_rows": 120960,
+  "distinct_segment_slots": 110208,
+  "duplicate_segment_slots": 10752,
+  "rejected": {},
+  "null_fields": {
+    "current_speed_kmh": 0,
+    "free_flow_speed_kmh": 120960,
+    "confidence": 0,
+    "road_closed": 120960
+  },
+  "eligible_clients": 82,
+  "train_only_distribution": true,
+  "train_targets_before": "2026-11-15T10:15:00+00:00",
+  "coverage_scope": "From first valid observation to audit time; 24h coverage starts no earlier than first observation. Not API uptime.",
+  "freshness_scope": "Collection timestamp only, not provider source-update age.",
+  "research_ready": false,
+  "nodes": [
+    {
+      "segment_key": "0259d081490c0d658578bd42c0a9e2c74da233d0af69fef5494a45b1f967bfdf",
+      "name": "HCMC b\u1ed5 sung E13",
+      "point_ids": [
+        "te2_13:road_point"
+      ],
+      "groups": [
+        "extra_2"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 25.00766369047619,
+      "std_speed_kmh": 6.50125280188663,
+      "mean_confidence": 0.9187797619047618,
+      "train_js_divergence": 0.1313531657631375,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        21,
+        136,
+        428,
+        224,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "0ea75d1ff7deb9353261a0a6358c696e75bd77a43f7d707499b86b7933e040bb",
+      "name": "HCMC b\u1ed5 sung D01",
+      "point_ids": [
+        "te1_01:road_point"
+      ],
+      "groups": [
+        "extra_1"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.94717261904762,
+      "std_speed_kmh": 8.451719907028943,
+      "mean_confidence": 0.9194122023809523,
+      "train_js_divergence": 0.2000177208714179,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        99,
+        71,
+        412,
+        227,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "0fcd1c4ca59fb843e3555e4a6c11aaf1660c47ced80cbf9c04f438d8baf79fb9",
+      "name": "HCMC traffic cohort point 13",
+      "point_ids": [
+        "traffic_13:road_point"
+      ],
+      "groups": [
+        "traffic"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.919270833333336,
+      "std_speed_kmh": 8.371147429698306,
+      "mean_confidence": 0.918764880952381,
+      "train_js_divergence": 0.20282597920984946,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        99,
+        69,
+        424,
+        217,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "10315718bd899bd38ed8ed5f2c6c32728ceee15c7780570b9636be0681cd5855",
+      "name": "HCMC b\u1ed5 sung D13",
+      "point_ids": [
+        "te1_13:road_point"
+      ],
+      "groups": [
+        "extra_1"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 58.090848214285714,
+      "std_speed_kmh": 13.869065049669393,
+      "mean_confidence": 0.9192410714285715,
+      "train_js_divergence": 0.5143212512187668,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        1,
+        73,
+        60,
+        36,
+        38,
+        557,
+        44,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "1138e7c964e52c9991c9f0d0fe326fa29f5987cfbca9def396c1a36fd62cbef2",
+      "name": "HCMC b\u1ed5 sung D07",
+      "point_ids": [
+        "te1_07:road_point"
+      ],
+      "groups": [
+        "extra_1"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.600372023809523,
+      "std_speed_kmh": 5.446567413315359,
+      "mean_confidence": 0.92125,
+      "train_js_divergence": 0.2438761591871244,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        61,
+        337,
+        411,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "11c3b085457b17a94bfdaaf95624edb3a85caf24c64eea79dcc258b0f2ee2291",
+      "name": "HCMC flow cohort point 09",
+      "point_ids": [
+        "tf_09:road_point"
+      ],
+      "groups": [
+        "traffic_flow"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.96436011904762,
+      "std_speed_kmh": 8.444138166930893,
+      "mean_confidence": 0.922046130952381,
+      "train_js_divergence": 0.1988224003000791,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        98,
+        73,
+        418,
+        220,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "14869c6dd048b403d1ba90674d84aa9f9bfec237cf2475988c2a7536f83f7e51",
+      "name": "Ben Thanh vicinity sample 09",
+      "point_ids": [
+        "bt_09:road_point_candidate_09"
+      ],
+      "groups": [
+        "ben_thanh"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.96875,
+      "std_speed_kmh": 8.41294210523711,
+      "mean_confidence": 0.9177901785714285,
+      "train_js_divergence": 0.2024640331748199,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        99,
+        69,
+        418,
+        223,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "15957043ac1b5fc1f272b3e5b467a57bc4c0d6ae3e42b0adc30d151fde57967c",
+      "name": "HCMC b\u1ed5 sung F05",
+      "point_ids": [
+        "te3_05:road_point"
+      ],
+      "groups": [
+        "extra_3"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.611830357142857,
+      "std_speed_kmh": 5.3673340888397565,
+      "mean_confidence": 0.9192559523809524,
+      "train_js_divergence": 0.24356360124552956,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        61,
+        332,
+        416,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "15fe5cb583f0efad4a8caa2ad5be395bf5f75dd863f24872874b1d2de0c63088",
+      "name": "HCMC b\u1ed5 sung E08",
+      "point_ids": [
+        "te2_08:road_point"
+      ],
+      "groups": [
+        "extra_2"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 58.04598214285714,
+      "std_speed_kmh": 13.883070858994836,
+      "mean_confidence": 0.9191220238095238,
+      "train_js_divergence": 0.5077140352160794,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        0,
+        75,
+        54,
+        41,
+        56,
+        528,
+        55,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "1e366bfa0e41c29e6e298ed710bc2c642e5be3ee84b141fd54bd1dc32aa8a864",
+      "name": "HCMC b\u1ed5 sung F09",
+      "point_ids": [
+        "te3_09:road_point"
+      ],
+      "groups": [
+        "extra_3"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.94055059523809,
+      "std_speed_kmh": 8.434027062706399,
+      "mean_confidence": 0.9207291666666667,
+      "train_js_divergence": 0.20080812525209404,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        100,
+        70,
+        418,
+        221,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "2322c443d599605fadc208b1f101385054f585a9cad2c6de6c48ac3f235fbe70",
+      "name": "HCMC flow cohort point 06",
+      "point_ids": [
+        "tf_06:road_point"
+      ],
+      "groups": [
+        "traffic_flow"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 44.71934523809524,
+      "std_speed_kmh": 10.814924274875292,
+      "mean_confidence": 0.9190327380952381,
+      "train_js_divergence": 0.30052313831782956,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        40,
+        86,
+        44,
+        327,
+        312,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "2dc5ed546a1ed082834dacea9dcfd1caf6d7891a8468e712d6ba31f5de608d75",
+      "name": "HCMC b\u1ed5 sung D04",
+      "point_ids": [
+        "te1_04:road_point"
+      ],
+      "groups": [
+        "extra_1"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.66279761904762,
+      "std_speed_kmh": 5.427920535526873,
+      "mean_confidence": 0.920610119047619,
+      "train_js_divergence": 0.2345380017797311,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        63,
+        321,
+        423,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "2dd58cb9ae48aeabcc4618c01b0d1da1f5a774c4e5a59d2501bee41896bc1f29",
+      "name": "HCMC traffic cohort point 15",
+      "point_ids": [
+        "traffic_15:road_point"
+      ],
+      "groups": [
+        "traffic"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.682886904761904,
+      "std_speed_kmh": 5.429238140368178,
+      "mean_confidence": 0.9191964285714286,
+      "train_js_divergence": 0.24398944766766203,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        62,
+        337,
+        410,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "31f07ac26139318cd49d4b80de2995c4cee8c0566e1dd5ecd764f374301c776d",
+      "name": "HCMC b\u1ed5 sung E10",
+      "point_ids": [
+        "te2_10:road_point"
+      ],
+      "groups": [
+        "extra_2"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 25.00424107142857,
+      "std_speed_kmh": 6.46096485323529,
+      "mean_confidence": 0.9201934523809524,
+      "train_js_divergence": 0.1314687348179184,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        18,
+        139,
+        427,
+        225,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "329a8729bca5678b20ed8834d2d528a08f4e480f33eb4dcf98af829ede568be0",
+      "name": "HCMC b\u1ed5 sung E07",
+      "point_ids": [
+        "te2_07:road_point"
+      ],
+      "groups": [
+        "extra_2"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.92872023809524,
+      "std_speed_kmh": 8.424280711435642,
+      "mean_confidence": 0.9213764880952381,
+      "train_js_divergence": 0.19456842497777677,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        1,
+        95,
+        75,
+        409,
+        229,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "359f4fcd4b6e232b63958fb0343dbb6c8f92c29de6c0e5dae8083a355280ea9d",
+      "name": "HCMC b\u1ed5 sung F06",
+      "point_ids": [
+        "te3_06:road_point"
+      ],
+      "groups": [
+        "extra_3"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.571428571428573,
+      "std_speed_kmh": 5.445355085465292,
+      "mean_confidence": 0.919389880952381,
+      "train_js_divergence": 0.2392119153157697,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        69,
+        325,
+        414,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "37f3f5217f6def430dea21613b61d86ed630fdd401fa1857c1b19d6d84dd88ea",
+      "name": "HCMC flow cohort point 07",
+      "point_ids": [
+        "tf_07:road_point"
+      ],
+      "groups": [
+        "traffic_flow"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.636904761904763,
+      "std_speed_kmh": 5.458151772957948,
+      "mean_confidence": 0.9203125,
+      "train_js_divergence": 0.23889151976578488,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        63,
+        333,
+        412,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "38fdce750e7867a24b7c06573fc0cd4d35a7d4dacddf59b0bd075a68d6c5a0f9",
+      "name": "HCMC flow cohort point 03",
+      "point_ids": [
+        "tf_03:road_point"
+      ],
+      "groups": [
+        "traffic_flow"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 24.983407738095238,
+      "std_speed_kmh": 6.518786952171183,
+      "mean_confidence": 0.9203794642857143,
+      "train_js_divergence": 0.13227383422093092,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        16,
+        139,
+        427,
+        227,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "39c942e0d57a8c4fcf36169ffe4fbe7b356325e1609759246c62b8d36702e82b",
+      "name": "Ben Thanh vicinity sample 08",
+      "point_ids": [
+        "bt_08:road_point_candidate_08",
+        "bt_12:road_point_candidate_12"
+      ],
+      "groups": [
+        "ben_thanh"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.939434523809524,
+      "std_speed_kmh": 8.344040590188477,
+      "mean_confidence": 0.9196205357142857,
+      "train_js_divergence": 0.20162444380249084,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        97,
+        71,
+        420,
+        221,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "41de2b3218bb17b36127ff0eb4b0b3ac8afc7c6cdd5f32e0397866b147be4594",
+      "name": "HCMC b\u1ed5 sung F04",
+      "point_ids": [
+        "te3_04:road_point"
+      ],
+      "groups": [
+        "extra_3"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 24.978199404761906,
+      "std_speed_kmh": 6.515086158349246,
+      "mean_confidence": 0.920438988095238,
+      "train_js_divergence": 0.13304165012431013,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        23,
+        129,
+        432,
+        225,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "426cd7941ba19822506c2b558cefeba9b22a87144f22e829e38a7504dfcf572a",
+      "name": "HCMC flow cohort point 01",
+      "point_ids": [
+        "tf_01:road_point"
+      ],
+      "groups": [
+        "traffic_flow"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.63370535714286,
+      "std_speed_kmh": 5.42653472553814,
+      "mean_confidence": 0.9204241071428572,
+      "train_js_divergence": 0.23868272312025052,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        60,
+        335,
+        413,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "43a8220946196d58f7c28d702d8f8818135987ed044a5b980dac99f0c6dca331",
+      "name": "HCMC b\u1ed5 sung E01",
+      "point_ids": [
+        "te2_01:road_point"
+      ],
+      "groups": [
+        "extra_2"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.67016369047619,
+      "std_speed_kmh": 5.38708867366849,
+      "mean_confidence": 0.91890625,
+      "train_js_divergence": 0.24285610285664314,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        56,
+        327,
+        426,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "4784ffcbfa975312bc580fd84f1c9cfe1c18a2c4321acb486222fb8dbd8e9fb2",
+      "name": "HCMC flow cohort point 08",
+      "point_ids": [
+        "tf_08:road_point"
+      ],
+      "groups": [
+        "traffic_flow"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.918303571428574,
+      "std_speed_kmh": 8.391570748205016,
+      "mean_confidence": 0.9195982142857143,
+      "train_js_divergence": 0.2012159359787508,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        97,
+        71,
+        412,
+        229,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "489af985463b1cda09d77805c6c5ce6d9924513ba576e7cb41e32f48f4086e13",
+      "name": "HCMC b\u1ed5 sung F03",
+      "point_ids": [
+        "te3_03:road_point"
+      ],
+      "groups": [
+        "extra_3"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 25.0375,
+      "std_speed_kmh": 6.474380026395615,
+      "mean_confidence": 0.919516369047619,
+      "train_js_divergence": 0.13252869026402975,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        15,
+        140,
+        429,
+        225,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "49bfcfbed61032014f059fb3cfc4e4a1a2e6f728960f5957159e8045448d5582",
+      "name": "HCMC flow cohort point 10",
+      "point_ids": [
+        "tf_10:road_point"
+      ],
+      "groups": [
+        "traffic_flow"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.679613095238096,
+      "std_speed_kmh": 5.438067252760193,
+      "mean_confidence": 0.919233630952381,
+      "train_js_divergence": 0.2390128365141738,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        64,
+        333,
+        411,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "4a232bbe84c27dc0a9c2ea5e73c59dca19dc0a0feea84c770fb7a7a0713c7834",
+      "name": "Ben Thanh vicinity sample 05",
+      "point_ids": [
+        "bt_05:road_point_candidate_05"
+      ],
+      "groups": [
+        "ben_thanh"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.578348214285715,
+      "std_speed_kmh": 5.428751167247369,
+      "mean_confidence": 0.92046875,
+      "train_js_divergence": 0.24427382445852183,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        72,
+        318,
+        419,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "4bb4430ce25cabd9c22f9d2a8fb7431b21e6c9b04a012bed5d0797ef44dd81d7",
+      "name": "HCMC b\u1ed5 sung F02",
+      "point_ids": [
+        "te3_02:road_point"
+      ],
+      "groups": [
+        "extra_3"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.67276785714286,
+      "std_speed_kmh": 5.370854111459916,
+      "mean_confidence": 0.9193675595238096,
+      "train_js_divergence": 0.24367375059977098,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        66,
+        323,
+        420,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "4c0f3f7dedf54ae2d8e015f96dec5dc9aabc35b96a32814a871b75d29b20f57c",
+      "name": "HCMC b\u1ed5 sung D10",
+      "point_ids": [
+        "te1_10:road_point"
+      ],
+      "groups": [
+        "extra_1"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.931175595238095,
+      "std_speed_kmh": 8.364898125009375,
+      "mean_confidence": 0.9196502976190476,
+      "train_js_divergence": 0.19594068823048674,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        94,
+        78,
+        414,
+        223,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "509823ef2a40db67d29ea3ad7ca5bee272402e9743396c277c53c4d5ae72cd8f",
+      "name": "HCMC b\u1ed5 sung E03",
+      "point_ids": [
+        "te2_03:road_point"
+      ],
+      "groups": [
+        "extra_2"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 44.705729166666664,
+      "std_speed_kmh": 10.757208473434687,
+      "mean_confidence": 0.920141369047619,
+      "train_js_divergence": 0.30110925776210884,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        42,
+        83,
+        45,
+        318,
+        321,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "51f2f5ea2b16a63799aa3027bf92dffefec432e5811c4fff1edbdcd43a83994f",
+      "name": "HCMC b\u1ed5 sung F15",
+      "point_ids": [
+        "te3_15:road_point"
+      ],
+      "groups": [
+        "extra_3"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.588690476190475,
+      "std_speed_kmh": 5.423483446080508,
+      "mean_confidence": 0.9198363095238096,
+      "train_js_divergence": 0.23870491518381137,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        67,
+        320,
+        421,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "5566fce9b515aeb1d097840b117bc49380421d4dcf6b3ea0e27e9eb97704cf2f",
+      "name": "HCMC b\u1ed5 sung D05",
+      "point_ids": [
+        "te1_05:road_point"
+      ],
+      "groups": [
+        "extra_1"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 25.076190476190476,
+      "std_speed_kmh": 6.53228008482306,
+      "mean_confidence": 0.92,
+      "train_js_divergence": 0.13295287878762038,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        21,
+        130,
+        416,
+        242,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "57d4f200d6ef84ad9a68e607ace7dbf4ea91318955d9bf8f64720d04d52ec671",
+      "name": "HCMC b\u1ed5 sung F12",
+      "point_ids": [
+        "te3_12:road_point"
+      ],
+      "groups": [
+        "extra_3"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.92485119047619,
+      "std_speed_kmh": 8.401106696611805,
+      "mean_confidence": 0.9191964285714286,
+      "train_js_divergence": 0.203956995990006,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        100,
+        67,
+        416,
+        226,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "57d84945149017d59a2546a8b309777a72493f9a61390dafbe9b42c535b279fb",
+      "name": "HCMC b\u1ed5 sung E09",
+      "point_ids": [
+        "te2_09:road_point"
+      ],
+      "groups": [
+        "extra_2"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 44.67209821428571,
+      "std_speed_kmh": 10.72032461650351,
+      "mean_confidence": 0.9200446428571428,
+      "train_js_divergence": 0.30131326067256603,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        37,
+        88,
+        45,
+        327,
+        312,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "5bf6c334f68acb49d8eef6f181f6e0526c1388dcbb0956ff73cb0772de9c3a87",
+      "name": "HCMC flow cohort point 15",
+      "point_ids": [
+        "tf_15:road_point"
+      ],
+      "groups": [
+        "traffic_flow"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 24.973511904761907,
+      "std_speed_kmh": 6.473029957693044,
+      "mean_confidence": 0.9201711309523809,
+      "train_js_divergence": 0.13424605407629916,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        16,
+        136,
+        448,
+        209,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "60dc06e29842d942d4fd16600ba4ce3776073779b18cb804ee970f67334acb7d",
+      "name": "HCMC traffic cohort point 05",
+      "point_ids": [
+        "traffic_05:road_point"
+      ],
+      "groups": [
+        "traffic"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.93988095238095,
+      "std_speed_kmh": 8.444454469967345,
+      "mean_confidence": 0.9203125,
+      "train_js_divergence": 0.1969185878895501,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        2,
+        93,
+        73,
+        432,
+        209,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "64a2832dba16ab2069bdd1617ad8220ba2b486b41dc0fe095b6a66ba0c11c4a3",
+      "name": "HCMC traffic cohort point 06",
+      "point_ids": [
+        "traffic_06:road_point"
+      ],
+      "groups": [
+        "traffic"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.9983630952381,
+      "std_speed_kmh": 8.369778773976329,
+      "mean_confidence": 0.918891369047619,
+      "train_js_divergence": 0.20295134157066713,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        98,
+        69,
+        416,
+        226,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "6adc2832438c1b60487f38a8ed96fa1c148cc86b797abe16919cc7c8f5f2773f",
+      "name": "HCMC traffic cohort point 04",
+      "point_ids": [
+        "traffic_04:road_point"
+      ],
+      "groups": [
+        "traffic"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.874925595238096,
+      "std_speed_kmh": 8.362015742997055,
+      "mean_confidence": 0.9195982142857143,
+      "train_js_divergence": 0.2016272274261601,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        96,
+        72,
+        427,
+        214,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "6c62f5b546fedb5d9191eb54f64ec114698d3c403aa8963d04ff7e19e41ed573",
+      "name": "Ben Thanh vicinity sample 02",
+      "point_ids": [
+        "bt_02:road_point_candidate_02",
+        "bt_03:road_point_candidate_03",
+        "bt_04:road_point_candidate_04",
+        "bt_13:road_point_candidate_13",
+        "bt_14:road_point_candidate_14"
+      ],
+      "groups": [
+        "ben_thanh"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.628348214285715,
+      "std_speed_kmh": 5.380678750791855,
+      "mean_confidence": 0.9196726190476191,
+      "train_js_divergence": 0.24313375209940985,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        62,
+        321,
+        426,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "71c584a0b8ac0453912ce687f06225b197f3ad504edf1170f7057247d7ac7586",
+      "name": "HCMC flow cohort point 05",
+      "point_ids": [
+        "tf_05:road_point"
+      ],
+      "groups": [
+        "traffic_flow"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.603571428571428,
+      "std_speed_kmh": 5.411392775312792,
+      "mean_confidence": 0.9212797619047619,
+      "train_js_divergence": 0.23498831159792713,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        62,
+        332,
+        413,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "7350d06d2553a4c655ce37864edea48cfb2e38382a20cc9f12ba1ca5aaa6224e",
+      "name": "HCMC b\u1ed5 sung D11",
+      "point_ids": [
+        "te1_11:road_point"
+      ],
+      "groups": [
+        "extra_1"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.616071428571427,
+      "std_speed_kmh": 5.395752632496086,
+      "mean_confidence": 0.9180654761904762,
+      "train_js_divergence": 0.2438415707952999,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        58,
+        341,
+        410,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "78a07c06ae5aafa54ea2a56739a099a9a5ab6a71fbb25c4badd4fb4a9b0982cc",
+      "name": "HCMC b\u1ed5 sung D14",
+      "point_ids": [
+        "te1_14:road_point"
+      ],
+      "groups": [
+        "extra_1"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.96294642857143,
+      "std_speed_kmh": 8.41457930558547,
+      "mean_confidence": 0.9206175595238095,
+      "train_js_divergence": 0.20471135255104173,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        104,
+        64,
+        409,
+        232,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "8000db8464a4a38fea54f09268c3f7c84a7b993fd82d5105cfa8b0049711a20c",
+      "name": "HCMC b\u1ed5 sung E11",
+      "point_ids": [
+        "te2_11:road_point"
+      ],
+      "groups": [
+        "extra_2"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.527083333333334,
+      "std_speed_kmh": 5.512324811401165,
+      "mean_confidence": 0.9211979166666666,
+      "train_js_divergence": 0.23936093008182308,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        61,
+        343,
+        404,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "85268cfb28e5fb7c876775d383a9048e4e80ed44401f84afe3a62081606caee3",
+      "name": "Ben Thanh vicinity sample 01",
+      "point_ids": [
+        "bt_01:road_point_candidate_01"
+      ],
+      "groups": [
+        "ben_thanh"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 24.99747023809524,
+      "std_speed_kmh": 6.528752307718742,
+      "mean_confidence": 0.9222991071428571,
+      "train_js_divergence": 0.13158495000393755,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        27,
+        130,
+        422,
+        230,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "85cb56d0886b73cf1f43a3e807616055d1d007cec461767dbf6ffcc004ea4cf5",
+      "name": "HCMC b\u1ed5 sung E12",
+      "point_ids": [
+        "te2_12:road_point"
+      ],
+      "groups": [
+        "extra_2"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 44.71324404761905,
+      "std_speed_kmh": 10.787722582814878,
+      "mean_confidence": 0.9190699404761905,
+      "train_js_divergence": 0.30200157817150663,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        40,
+        86,
+        43,
+        325,
+        315,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "8dc9eba24c8b2648b23e3a952087d8ad89b58aa46c3a4bd0a3ba134c27e41c5f",
+      "name": "HCMC b\u1ed5 sung E15",
+      "point_ids": [
+        "te2_15:road_point"
+      ],
+      "groups": [
+        "extra_2"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 44.65796130952381,
+      "std_speed_kmh": 10.79755452134233,
+      "mean_confidence": 0.919858630952381,
+      "train_js_divergence": 0.3006728923394726,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        41,
+        83,
+        45,
+        333,
+        307,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "8f00b13613c00ee9cb7c2df6420f011fb3dfe122fb86a44939c52817715c15b5",
+      "name": "HCMC b\u1ed5 sung D12",
+      "point_ids": [
+        "te1_12:road_point"
+      ],
+      "groups": [
+        "extra_1"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 24.92016369047619,
+      "std_speed_kmh": 6.5220849379236965,
+      "mean_confidence": 0.91984375,
+      "train_js_divergence": 0.13207876162282944,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        21,
+        133,
+        423,
+        232,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "97e6ba30376cd7863185b0a7c1e56b0a0bed91a2813cde2f9ea062aa322b5f1b",
+      "name": "HCMC b\u1ed5 sung F11",
+      "point_ids": [
+        "te3_11:road_point"
+      ],
+      "groups": [
+        "extra_3"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.644419642857144,
+      "std_speed_kmh": 5.473850046886984,
+      "mean_confidence": 0.9211235119047619,
+      "train_js_divergence": 0.23441295220329308,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        61,
+        323,
+        423,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "98c035e44c5d82a33ebdc4bef23adc20f9e95dd087780286ce0564e14c3aae66",
+      "name": "HCMC b\u1ed5 sung F07",
+      "point_ids": [
+        "te3_07:road_point"
+      ],
+      "groups": [
+        "extra_3"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.61636904761905,
+      "std_speed_kmh": 5.444847927999638,
+      "mean_confidence": 0.9205208333333333,
+      "train_js_divergence": 0.2385391299843406,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        66,
+        319,
+        423,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "98d93e287a3343a94381373c1d60adf0a942abb2ed16d2c64fa2dd7887597228",
+      "name": "HCMC b\u1ed5 sung E14",
+      "point_ids": [
+        "te2_14:road_point"
+      ],
+      "groups": [
+        "extra_2"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 25.040997023809524,
+      "std_speed_kmh": 6.5455007188683,
+      "mean_confidence": 0.9181175595238095,
+      "train_js_divergence": 0.13090590096102608,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        21,
+        137,
+        423,
+        228,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "9a986755025b75ecb8df5e7c4062b9cf4fd935a239fe9e99195860c0f20b5b53",
+      "name": "HCMC b\u1ed5 sung D08",
+      "point_ids": [
+        "te1_08:road_point"
+      ],
+      "groups": [
+        "extra_1"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 58.12016369047619,
+      "std_speed_kmh": 13.889303105160279,
+      "mean_confidence": 0.9205580357142857,
+      "train_js_divergence": 0.5215655487492432,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        0,
+        78,
+        52,
+        40,
+        33,
+        564,
+        42,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "9adffb5b770f4527255b2c7145f12f111e6eff1ec6f573fad1609fe3debd43ca",
+      "name": "HCMC b\u1ed5 sung D06",
+      "point_ids": [
+        "te1_06:road_point"
+      ],
+      "groups": [
+        "extra_1"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.6453125,
+      "std_speed_kmh": 5.4563153168477685,
+      "mean_confidence": 0.9202232142857143,
+      "train_js_divergence": 0.243932602976849,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        68,
+        323,
+        418,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "9b3a45b3ce18745be38c9e897568bc3aa8ed3900d730c9a3ba7b2f930712cbdc",
+      "name": "HCMC b\u1ed5 sung E02",
+      "point_ids": [
+        "te2_02:road_point"
+      ],
+      "groups": [
+        "extra_2"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 25.01748511904762,
+      "std_speed_kmh": 6.458848621899409,
+      "mean_confidence": 0.9200818452380952,
+      "train_js_divergence": 0.1342446646344001,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        13,
+        143,
+        451,
+        202,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "9ecaa443cb42bb42f6a694ccded3cd833b853d0ffb893a1f6daa72617f0407a4",
+      "name": "HCMC b\u1ed5 sung E06",
+      "point_ids": [
+        "te2_06:road_point"
+      ],
+      "groups": [
+        "extra_2"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 44.703199404761904,
+      "std_speed_kmh": 10.80471734230667,
+      "mean_confidence": 0.9203869047619048,
+      "train_js_divergence": 0.3004676862987117,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        42,
+        79,
+        49,
+        323,
+        316,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "a041080bb30dac68dc80b70b2fab1b22a56c195b9a19101ca711b52b315baa89",
+      "name": "HCMC traffic cohort point 02",
+      "point_ids": [
+        "traffic_02:road_point"
+      ],
+      "groups": [
+        "traffic"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.58846726190476,
+      "std_speed_kmh": 5.42978251193401,
+      "mean_confidence": 0.9211532738095238,
+      "train_js_divergence": 0.2439789700896898,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        71,
+        314,
+        424,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "a1c22083a6f281abb9f3e677cefaa73733bc4dfd24b2ebce48fe32ec1b1d5f19",
+      "name": "HCMC b\u1ed5 sung E05",
+      "point_ids": [
+        "te2_05:road_point"
+      ],
+      "groups": [
+        "extra_2"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 44.75186011904762,
+      "std_speed_kmh": 10.799599562327476,
+      "mean_confidence": 0.920610119047619,
+      "train_js_divergence": 0.3007336100907758,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        41,
+        86,
+        43,
+        324,
+        315,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "a35b00404c5827400d592a77d94d5f3925321820badffc08c70c0134cdc9f1ff",
+      "name": "HCMC traffic cohort point 11",
+      "point_ids": [
+        "traffic_11:road_point"
+      ],
+      "groups": [
+        "traffic"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.588169642857142,
+      "std_speed_kmh": 5.4513378857882975,
+      "mean_confidence": 0.9213020833333333,
+      "train_js_divergence": 0.24412869751259053,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        62,
+        339,
+        408,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "a738b31f06dd564b7622a590b1807da038a4c9f0d8be607278242ec95893bf78",
+      "name": "HCMC b\u1ed5 sung F01",
+      "point_ids": [
+        "te3_01:road_point"
+      ],
+      "groups": [
+        "extra_3"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.612648809523808,
+      "std_speed_kmh": 5.387060456757515,
+      "mean_confidence": 0.9205877976190476,
+      "train_js_divergence": 0.23845785942320585,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        57,
+        336,
+        415,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "b29d81305badfba510dee47e4519937c0c708f3640048d39443e6f955638487c",
+      "name": "Ben Thanh vicinity sample 06",
+      "point_ids": [
+        "bt_06:road_point_candidate_06",
+        "bt_07:road_point_candidate_07",
+        "bt_11:road_point_candidate_11",
+        "bt_15:road_point_candidate_15"
+      ],
+      "groups": [
+        "ben_thanh"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.94203869047619,
+      "std_speed_kmh": 8.343714433399677,
+      "mean_confidence": 0.9200074404761904,
+      "train_js_divergence": 0.19834268421991427,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        94,
+        76,
+        421,
+        218,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "b4b6396b2e18e4267f26cec332418c773a17f5ea825ee800ddc43a378d912428",
+      "name": "HCMC traffic cohort point 01",
+      "point_ids": [
+        "traffic_01:road_point"
+      ],
+      "groups": [
+        "traffic"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.88147321428571,
+      "std_speed_kmh": 8.405062811505573,
+      "mean_confidence": 0.9218675595238095,
+      "train_js_divergence": 0.19529360223282707,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        1,
+        93,
+        76,
+        419,
+        220,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "bcc18bae4b1c24c691098c93c484baa206a10329e027c834030ed716184287b3",
+      "name": "HCMC b\u1ed5 sung D15",
+      "point_ids": [
+        "te1_15:road_point"
+      ],
+      "groups": [
+        "extra_1"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 44.69709821428572,
+      "std_speed_kmh": 10.819180040937072,
+      "mean_confidence": 0.9189508928571428,
+      "train_js_divergence": 0.30040647474706694,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        46,
+        77,
+        47,
+        319,
+        320,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "bda304b6f8db58eb75ac9f889fef1814949f52f143c388a50cd392ad033fb313",
+      "name": "HCMC traffic cohort point 14",
+      "point_ids": [
+        "traffic_14:road_point"
+      ],
+      "groups": [
+        "traffic"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 25.039732142857144,
+      "std_speed_kmh": 6.421955823183403,
+      "mean_confidence": 0.9216741071428571,
+      "train_js_divergence": 0.13273637476944788,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        16,
+        138,
+        432,
+        223,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "bf5036e414fd039efe7450451fed7ec54d1db56b1655742c5511e971e2d94846",
+      "name": "HCMC flow cohort point 12",
+      "point_ids": [
+        "tf_12:road_point"
+      ],
+      "groups": [
+        "traffic_flow"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 14.281770833333333,
+      "std_speed_kmh": 4.450988335388934,
+      "mean_confidence": 0.9213095238095238,
+      "train_js_divergence": 0.3712547624217072,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        129,
+        582,
+        98,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "c11c1e8770e5345cfa143d9b0b3082870b3df5e6b26ce60e584f2a354b40070a",
+      "name": "HCMC b\u1ed5 sung D09",
+      "point_ids": [
+        "te1_09:road_point"
+      ],
+      "groups": [
+        "extra_1"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 44.718824404761904,
+      "std_speed_kmh": 10.823733627075299,
+      "mean_confidence": 0.9201934523809524,
+      "train_js_divergence": 0.3017356543203358,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        40,
+        87,
+        43,
+        318,
+        321,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "c1ce8e61116b6e692f6a889d02277658f68f0a0ac4befb3980be5a605c0d5ae5",
+      "name": "HCMC traffic cohort point 09",
+      "point_ids": [
+        "traffic_09:road_point"
+      ],
+      "groups": [
+        "traffic"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.6875,
+      "std_speed_kmh": 5.471096265396734,
+      "mean_confidence": 0.91921875,
+      "train_js_divergence": 0.24357802272095322,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        60,
+        334,
+        415,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "c852af5c23744daa7fc5bd8164aab2e959bb327c71e245bbfbd749c49ea022fb",
+      "name": "HCMC flow cohort point 02",
+      "point_ids": [
+        "tf_02:road_point"
+      ],
+      "groups": [
+        "traffic_flow"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 44.6828125,
+      "std_speed_kmh": 10.722376363822658,
+      "mean_confidence": 0.9204241071428572,
+      "train_js_divergence": 0.3003735410137741,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        37,
+        86,
+        47,
+        334,
+        305,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "cd9a37c2828471152c2bffc50ebee6f81bf05419fbb9302052a11245a2fa4cc5",
+      "name": "HCMC b\u1ed5 sung D03",
+      "point_ids": [
+        "te1_03:road_point"
+      ],
+      "groups": [
+        "extra_1"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 24.95967261904762,
+      "std_speed_kmh": 6.49181227998284,
+      "mean_confidence": 0.9208854166666667,
+      "train_js_divergence": 0.13188598027673426,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        18,
+        137,
+        422,
+        232,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "ce7c8131afbbb19d15a51f2114962dd5a3bbe4b464c94d0343cf567770770ad0",
+      "name": "Ben Thanh vicinity sample 10",
+      "point_ids": [
+        "bt_10:road_point_candidate_10"
+      ],
+      "groups": [
+        "ben_thanh"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 34.042633928571426,
+      "std_speed_kmh": 8.371435234405679,
+      "mean_confidence": 0.9213095238095238,
+      "train_js_divergence": 0.20007189835877776,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        96,
+        73,
+        419,
+        221,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "cf9db1f6802b22915f37c0dffa715372d68be42c77b19365e81611c5db5d4aa9",
+      "name": "HCMC traffic cohort point 10",
+      "point_ids": [
+        "traffic_10:road_point"
+      ],
+      "groups": [
+        "traffic"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.678571428571427,
+      "std_speed_kmh": 5.412608107983825,
+      "mean_confidence": 0.9178943452380952,
+      "train_js_divergence": 0.2346572566125804,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        62,
+        326,
+        419,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "d18b3a7f6b74fab9926b4044b3fd437786f37f58bcaa632a3b5aea6694af51e7",
+      "name": "HCMC b\u1ed5 sung F13",
+      "point_ids": [
+        "te3_13:road_point"
+      ],
+      "groups": [
+        "extra_3"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 25.010565476190475,
+      "std_speed_kmh": 6.548572520877284,
+      "mean_confidence": 0.9196502976190476,
+      "train_js_divergence": 0.13153598542672823,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        21,
+        135,
+        425,
+        228,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "d2695be38b138f40824be88db94eee221a043e15a894c316daa229b21909eb22",
+      "name": "HCMC traffic cohort point 12",
+      "point_ids": [
+        "traffic_12:road_point"
+      ],
+      "groups": [
+        "traffic"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.93087797619047,
+      "std_speed_kmh": 8.357430423089196,
+      "mean_confidence": 0.9189211309523809,
+      "train_js_divergence": 0.1989590728476951,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        99,
+        72,
+        412,
+        226,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "d85061f15c55e2368c39a9dd82128a7e69d6142095c61fdafebac71c541e93b6",
+      "name": "HCMC flow cohort point 13",
+      "point_ids": [
+        "tf_13:road_point"
+      ],
+      "groups": [
+        "traffic_flow"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 25.052901785714287,
+      "std_speed_kmh": 6.5308031963276525,
+      "mean_confidence": 0.9197916666666667,
+      "train_js_divergence": 0.1322144979587268,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        25,
+        130,
+        430,
+        224,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "de09507dbebb61c5e1993b054cd849a6c754fd5ebb3c06be252ccff077a6591b",
+      "name": "HCMC flow cohort point 14",
+      "point_ids": [
+        "tf_14:road_point"
+      ],
+      "groups": [
+        "traffic_flow"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 44.73050595238095,
+      "std_speed_kmh": 10.727055707358572,
+      "mean_confidence": 0.9195907738095238,
+      "train_js_divergence": 0.30035323930309843,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        39,
+        83,
+        48,
+        329,
+        310,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "e0e47c3e451b23427a487ac01780ad5387b25a6ef247fcb517c75ac6a9d57765",
+      "name": "HCMC b\u1ed5 sung F14",
+      "point_ids": [
+        "te3_14:road_point"
+      ],
+      "groups": [
+        "extra_3"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.633928571428573,
+      "std_speed_kmh": 5.3955816399154966,
+      "mean_confidence": 0.9201636904761905,
+      "train_js_divergence": 0.2433910189015344,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        64,
+        322,
+        423,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "e1615abe186d62abd579cbeead461b2dec9fe65aabc22a9bfffd1f8f48c2cbe2",
+      "name": "HCMC b\u1ed5 sung F08",
+      "point_ids": [
+        "te3_08:road_point"
+      ],
+      "groups": [
+        "extra_3"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.647395833333334,
+      "std_speed_kmh": 5.450099038351485,
+      "mean_confidence": 0.9201860119047619,
+      "train_js_divergence": 0.23168638454221735,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        65,
+        325,
+        416,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "e43082d7c22ce5141f4c841186469cf359cc1c5dd87093d187c626fff1d22f78",
+      "name": "HCMC flow cohort point 11",
+      "point_ids": [
+        "tf_11:road_point"
+      ],
+      "groups": [
+        "traffic_flow"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.588764880952382,
+      "std_speed_kmh": 5.398813551160591,
+      "mean_confidence": 0.9197916666666667,
+      "train_js_divergence": 0.2448725057995771,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        74,
+        324,
+        411,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "e82dd2c84509847af2d1602912a438c78a18aa00dd4b8d0bd58e8b86bce7f7f3",
+      "name": "HCMC b\u1ed5 sung F10",
+      "point_ids": [
+        "te3_10:road_point"
+      ],
+      "groups": [
+        "extra_3"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.59940476190476,
+      "std_speed_kmh": 5.437563595947851,
+      "mean_confidence": 0.92203125,
+      "train_js_divergence": 0.23519546307498482,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        69,
+        319,
+        419,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "f41ef00887115bde79232ce1760e7acbbc8431276276f26ee15b9a44254c3a9e",
+      "name": "HCMC traffic cohort point 03",
+      "point_ids": [
+        "traffic_03:road_point"
+      ],
+      "groups": [
+        "traffic"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.95788690476191,
+      "std_speed_kmh": 8.455657992282301,
+      "mean_confidence": 0.9192559523809524,
+      "train_js_divergence": 0.19664904671648545,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        1,
+        97,
+        72,
+        413,
+        226,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "f5bf036f4040c02eb22ecfd38a945410f4c8f52868e9ca7246ba039a8d3bde78",
+      "name": "HCMC b\u1ed5 sung D02",
+      "point_ids": [
+        "te1_02:road_point"
+      ],
+      "groups": [
+        "extra_1"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 24.99404761904762,
+      "std_speed_kmh": 6.553044343234608,
+      "mean_confidence": 0.9188690476190476,
+      "train_js_divergence": 0.1313892864383486,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        26,
+        132,
+        429,
+        222,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "fb2d7492f8c4d36636de772cba20e617c0033b9ca37f49c857f0d8e50fd97344",
+      "name": "HCMC flow cohort point 04",
+      "point_ids": [
+        "tf_04:road_point"
+      ],
+      "groups": [
+        "traffic_flow"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 44.665104166666666,
+      "std_speed_kmh": 10.777305899870681,
+      "mean_confidence": 0.9207068452380952,
+      "train_js_divergence": 0.29969558013553743,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        41,
+        83,
+        46,
+        331,
+        308,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "fcd99b8af71c8c8ef7c70a8dc5089f6d188ddf9d223886d30933ceecd80ef1ed",
+      "name": "HCMC traffic cohort point 07",
+      "point_ids": [
+        "traffic_07:road_point"
+      ],
+      "groups": [
+        "traffic"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 33.96889880952381,
+      "std_speed_kmh": 8.407187612351963,
+      "mean_confidence": 0.92140625,
+      "train_js_divergence": 0.19881852337292985,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        0,
+        96,
+        74,
+        415,
+        224,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "ffa6d3564ff0255d20be7842e8d0b6a2d44c15468055d4868a2dd943ff1dce23",
+      "name": "HCMC b\u1ed5 sung E04",
+      "point_ids": [
+        "te2_04:road_point"
+      ],
+      "groups": [
+        "extra_2"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 19.64330357142857,
+      "std_speed_kmh": 5.450565155558389,
+      "mean_confidence": 0.9213392857142857,
+      "train_js_divergence": 0.23509349733688983,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        58,
+        340,
+        409,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "segment_key": "ffad03adc00efe13fc4b26d714c2b4dcab0c3c5ce1c4fcd596496f9130648421",
+      "name": "HCMC traffic cohort point 08",
+      "point_ids": [
+        "traffic_08:road_point"
+      ],
+      "groups": [
+        "traffic"
+      ],
+      "valid_slots": 1344,
+      "expected_slots": 1715,
+      "coverage": 0.7836734693877551,
+      "coverage_24h": 0.0,
+      "expected_slots_24h": 96,
+      "received_slots_24h": 0,
+      "first_at": "2026-11-07T00:00:00+00:00",
+      "last_at": "2026-11-20T23:45:00+00:00",
+      "span_hours": 335.75,
+      "age_minutes": 5565.1604251345,
+      "longest_run": 1344,
+      "largest_gap_slots": 371,
+      "missing_ranges": [
+        {
+          "start": "2026-11-21T00:00:00+00:00",
+          "end": "2026-11-24T20:30:00+00:00",
+          "slots": 371
+        }
+      ],
+      "mean_speed_kmh": 24.903348214285714,
+      "std_speed_kmh": 6.47514564399054,
+      "mean_confidence": 0.9208705357142857,
+      "train_js_divergence": 0.13190475997413464,
+      "shift_js_12h": null,
+      "train_samples": 801,
+      "validation_samples": 267,
+      "test_samples": 268,
+      "eligible": true,
+      "candidate_windows_15m": 1336,
+      "candidate_windows_60m": 1333,
+      "histogram_train": [
+        22,
+        133,
+        427,
+        227,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

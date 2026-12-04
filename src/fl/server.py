@@ -5,7 +5,16 @@ import importlib.metadata
 import math
 from pathlib import Path
 import random
-import resource
+try:
+    import resource
+except ImportError:
+    class _ResourceDummy:
+        RUSAGE_SELF = 0
+        @staticmethod
+        def getrusage(who):
+            class _Usage: ru_maxrss = 64 * 1024
+            return _Usage()
+    resource = _ResourceDummy()
 import time
 
 import numpy as np

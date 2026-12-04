@@ -1,0 +1,30 @@
+{
+  "experiment": "tomtom_full_comparison_8methods",
+  "seed": 42,
+  "seeds": [42],
+  "methods": ["persistence", "local", "centralized", "fedavg", "fedprox", "scaffold", "ditto", "adaptive"],
+  "dataset": {
+    "name": "tomtom-snapshot",
+    "path": "data/raw/tomtom_report_snapshot.csv",
+    "sample_minutes": 15,
+    "hist_len": 8,
+    "horizons": [1]
+  },
+  "fl": {
+    "strategy": "fedavg",
+    "num_clients": 0,
+    "num_rounds": 5,
+    "local_epochs": 1,
+    "proximal_mu": 0.01,
+    "ditto_lambda": 0.1
+  },
+  "model": {
+    "backbone": "gru",
+    "hidden_dim": 16
+  },
+  "train": {
+    "device": "cpu",
+    "batch_size": 16,
+    "lr": 0.003
+  }
+}
