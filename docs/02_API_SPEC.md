@@ -33,4 +33,4 @@ metrics:
 | GET | /api/fl/status | trạng thái round |
 | GET | /api/metrics/heterogeneity | độ dị biệt |
 
-Xem template REST đầy đủ ở `docs/02_API_SPEC.md.rule_example`.
+Xem [mẫu REST đầy đủ](templates/02_API_SPEC.md.rule_example).

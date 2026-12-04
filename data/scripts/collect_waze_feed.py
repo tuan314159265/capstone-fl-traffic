@@ -13,7 +13,7 @@ from psycopg.types.json import Jsonb
 
 
 ROOT = Path(__file__).resolve().parents[2]
-POINTS_FILE = ROOT / "data" / "sample_intersections.json"
+POINTS_FILE = ROOT / "data" / "examples" / "sample_intersections.json"
 
 
 def load_env_file() -> None:

@@ -1,0 +1,20 @@
+{
+  "ditto_best": 2.3059120893478395,
+  "ditto_best_round": 10,
+  "ditto_round_10": 2.3059120893478395,
+  "matched_fine_tune": {
+    "epochs": 10,
+    "macro_mae_kmh": 1.625803252061208,
+    "macro_improvement_vs_fedavg_kmh": 1.420061426361402,
+    "segments_improved": 54,
+    "segments_equal": 0,
+    "segments_worsened": 6,
+    "segments_beating_persistence": 8,
+    "local_train_window_presentations": 265510
+  },
+  "ditto_wins_vs_matched_at_round_10": 5,
+  "ditto_ties_vs_matched_at_round_10": 0,
+  "global_weights_verified": true,
+  "restored_personal_checkpoints": 82,
+  "replayed_scores": 60
+}

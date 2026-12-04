@@ -4,7 +4,7 @@
 
 This first pass stores the sample intersections, the nearest TomTom road segment returned for each query point, and timestamped Flow Segment observations. TomTom documents the Flow Segment endpoint as returning the closest road fragment to a WGS84 point, with speed, travel time, confidence, road class, closure flag, and segment coordinates. Vietnam is listed in the Traffic Flow and Traffic Incidents coverage table.
 
-The starter file `data/sample_intersections.json` contains three approximate central Ho Chi Minh City sample points, assigned one source per intersection: Ben Thanh → TomTom, Turtle Lake → Google Routes, Dinh Tien Hoang/Le Duan → Waze. Each TomTom point queries the nearest road fragment once per collection cycle. It is a wiring sample, not a complete survey of all incoming/outgoing arms at each junction. Add separate approach points after checking the intended junction geometry on a map.
+The starter file `data/examples/sample_intersections.json` contains three approximate central Ho Chi Minh City sample points, assigned one source per intersection: Ben Thanh → TomTom, Turtle Lake → Google Routes, Dinh Tien Hoang/Le Duan → Waze. Each TomTom point queries the nearest road fragment once per collection cycle. It is a wiring sample, not a complete survey of all incoming/outgoing arms at each junction. Add separate approach points after checking the intended junction geometry on a map.
 
 `data_source_assignments` records the provider/method and whether credentials or partner access are configured. `provider_events` is for Waze event and jam geometries. Google Routes responses are deliberately not written to PostGIS under the standard API terms; its assignment is a live route cross-check only, not a training-data source.
 

@@ -1,0 +1,8 @@
+{
+  "src/data/traffic.py": "b11e1b60d0cc7130716b9681d385abe7bf499cec1b3981c06b1e234c91200099",
+  "src/fl/server.py": "dda930701114fd584f166b729259e342cc8e7bf59fd6c9568c3ba5bc0ea0af35",
+  "src/fl/client.py": "79985efcf0c1320884eada8a84289a6d330eeca5e25de6288d63daf024bdb4ee",
+  "src/fl/strategies/fedavg.py": "b054de4740952bc62bcfc5b637109cd14f3521c9f7e488c7b77c94becefe4be5",
+  "experiments/run_experiment.py": "afac37cb9f605e47f202f8d89291a64dc2b40ea9bd4a21e43d9329ba40a105ce",
+  "experiments/run_cohort_comparison.py": "67565d99a6ce2753bad7b317c7456e52ca76762f74d7f339cd6438d85d5bf116"
+}

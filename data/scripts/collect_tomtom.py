@@ -18,7 +18,7 @@ from psycopg.types.json import Jsonb
 
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_POINTS = ROOT / "data" / "sample_intersections.json"
+DEFAULT_POINTS = ROOT / "data" / "examples" / "sample_intersections.json"
 FLOW_URL = "https://api.tomtom.com/traffic/services/4/flowSegmentData/absolute/10/json"
 
 

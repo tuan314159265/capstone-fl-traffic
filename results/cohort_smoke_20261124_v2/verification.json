@@ -1,0 +1,8 @@
+{
+  "snapshot_sha256": "9b614d115e8c6746072fe5cc23b52479a4b32bfd0f3034f29521878f34258855",
+  "common_clients": 60,
+  "common_validation_windows": 19265,
+  "identical_common_train_windows": true,
+  "identical_validation_targets_and_labels": true,
+  "validation_sha256": "5a872d7a11d49f43a270b28fdb56c01ef6c9c0ae9cef755908992724d5b3ddac"
+}

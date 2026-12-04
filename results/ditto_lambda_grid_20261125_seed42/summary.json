@@ -1,0 +1,90 @@
+{
+  "seed": 42,
+  "horizon_minutes": 15,
+  "evaluation_split": "validation",
+  "validation_sha256": "5a872d7a11d49f43a270b28fdb56c01ef6c9c0ae9cef755908992724d5b3ddac",
+  "validation_segments": 60,
+  "validation_windows": 19265,
+  "reference": {
+    "persistence_macro_mae_kmh": 1.2708056875064826,
+    "fedavg_macro_mae_kmh": 3.04586467842261,
+    "fine_tune_10_macro_mae_kmh": 1.625803252061208
+  },
+  "lambda_runs": [
+    {
+      "lambda": 0.01,
+      "selected_round": 10,
+      "macro_mae_kmh": 2.739906891187032,
+      "round_10_macro_mae_kmh": 2.739906891187032,
+      "segments_beating_fedavg": 26,
+      "segments_beating_persistence": 0,
+      "segments_beating_fine_tune_at_round_10": 4,
+      "validation_curve_kmh": {
+        "1": 7.476715823014577,
+        "2": 5.696583201487859,
+        "3": 4.658307163914045,
+        "4": 4.157783764600754,
+        "5": 3.6448095818360646,
+        "6": 3.2716123799482983,
+        "7": 3.0316086928049724,
+        "8": 2.950423980752627,
+        "9": 2.845486811796824,
+        "10": 2.739906891187032
+      }
+    },
+    {
+      "lambda": 0.1,
+      "selected_round": 10,
+      "macro_mae_kmh": 2.3059120893478395,
+      "round_10_macro_mae_kmh": 2.3059120893478395,
+      "segments_beating_fedavg": 35,
+      "segments_beating_persistence": 2,
+      "segments_beating_fine_tune_at_round_10": 5,
+      "validation_curve_kmh": {
+        "1": 7.3328645368417105,
+        "2": 5.243701097369194,
+        "3": 4.198466034730275,
+        "4": 3.6227549254894256,
+        "5": 3.171416586637497,
+        "6": 2.843791296084722,
+        "7": 2.662896927197774,
+        "8": 2.506243486205737,
+        "9": 2.402530003587405,
+        "10": 2.3059120893478395
+      }
+    },
+    {
+      "lambda": 1.0,
+      "selected_round": 10,
+      "macro_mae_kmh": 3.0880671560764315,
+      "round_10_macro_mae_kmh": 3.0880671560764315,
+      "segments_beating_fedavg": 22,
+      "segments_beating_persistence": 2,
+      "segments_beating_fine_tune_at_round_10": 9,
+      "validation_curve_kmh": {
+        "1": 7.886481956640879,
+        "2": 5.446369423468908,
+        "3": 4.646452085177104,
+        "4": 4.062701042493185,
+        "5": 3.7972299059232077,
+        "6": 3.463836642106374,
+        "7": 3.4330580790837604,
+        "8": 3.2195068220297496,
+        "9": 3.134052751461665,
+        "10": 3.0880671560764315
+      }
+    }
+  ],
+  "selected_common_lambda": 0.1,
+  "selected_personal_checkpoint": "/home/tuan/Documents/School/261/DACN/capstone-fl-traffic/results/ditto_20261125_seed42_lambda01/personal_models.pt",
+  "fixed_round_validation_oracle": {
+    "round": 10,
+    "macro_mae_kmh": 2.1647468318541843,
+    "gain_over_common_lambda_kmh": 0.14116525749365527,
+    "segment_counts_by_lambda": {
+      "0.1": 33,
+      "0.01": 10,
+      "1.0": 17
+    }
+  }
+}

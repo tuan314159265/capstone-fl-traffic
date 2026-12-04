@@ -10,15 +10,12 @@ cp .env.example .env
 
 ## 2. Chuẩn bị data
 
-```bash
-python data/scripts/download_data.py --dataset METR-LA
-python data/scripts/partition_noniid.py --num-clients 10 --alpha 0.5
-```
+Dùng snapshot TomTom đã tải về hoặc xuất snapshot mới theo [hướng dẫn snapshot](25_RESEARCH_SNAPSHOT.md). Smoke test dùng dữ liệu mô phỏng được sinh khi chạy.
 
 ## 3. Chạy experiment
 
 ```bash
-python experiments/run_experiment.py --config configs/baseline_fedavg.yaml
+python experiments/run_experiment.py --config configs/examples/fedavg_smoke.yaml
 ```
 
 ## 4. Quy ước Git

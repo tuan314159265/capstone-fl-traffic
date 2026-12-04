@@ -4,7 +4,7 @@
 
 Use TomTom Traffic Flow as the primary live traffic source and Traffic Incidents as supplementary event labels. Treat Google Maps Routes as a limited cross-check for route ETA/traffic categories, not as a source for a stored training dataset. Treat Waze as optional unless the project obtains Waze for Cities partner access.
 
-For the initial three-node wiring sample, `data/sample_intersections.json` assigns Ben Thanh to TomTom, Turtle Lake to Google Routes, and Dinh Tien Hoang/Le Duan to Waze. This demonstrates source allocation per node. Since provider and location are confounded in this layout, it is not a fair provider comparison; for that, use overlapping locations and timestamps where the provider licenses permit it.
+For the initial three-node wiring sample, `data/examples/sample_intersections.json` assigns Ben Thanh to TomTom, Turtle Lake to Google Routes, and Dinh Tien Hoang/Le Duan to Waze. This demonstrates source allocation per node. Since provider and location are confounded in this layout, it is not a fair provider comparison; for that, use overlapping locations and timestamps where the provider licenses permit it.
 
 The current `.env` contains `API_TOMTOM`; `GOOGLE_MAPS_API_KEY` and `WAZE_DATA_FEED_URL` are placeholders without values. Real keys/feed URLs belong only in `.env`; `.env.example` lists variable names without secrets.
 
@@ -42,9 +42,9 @@ Using the browser-resolved IP and non-sensitive browser headers, the public home
 
 The city's separate open-data landing page says shared datasets and technical access instructions are available in its open-data catalog. The catalog presented a human-verification challenge during this review, so no matching traffic dataset or API was confirmed.
 
-## Current implementation gap
+## TomTom snapshot
 
-This repository currently has no data collector or non-IID partition implementation; `data/scripts/download_data.py` and `partition_noniid.py` are empty. `docs/03_DATA_SCHEMA.md` describes sensor tensors but does not yet define provider observation records or stable road-segment/node mapping. Add the collector, normalized storage format, and provider-specific terms/attribution before using these feeds in experiments.
+The TomTom pipeline exports observations, groups them by road-segment key, and prepares chronological windows for each client. See the [research snapshot guide](25_RESEARCH_SNAPSHOT.md).
 
 ## Official references
 

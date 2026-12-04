@@ -1,7 +1,6 @@
 """Frozen-snapshot pilot comparison; no synthetic substitution or test tuning."""
 import argparse
 from collections import defaultdict
-from copy import deepcopy
 from datetime import datetime,timezone
 import hashlib
 import importlib.metadata
@@ -13,7 +12,7 @@ import sys
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from src.data.traffic import prepared
+from src.data.traffic import comparison_split, prepared
 from src.data.quality import audit
 
 
@@ -34,6 +33,7 @@ def main():
             active.append(point['intersection_id']+':'+point['approach_label'])
     config['dataset']['active_query_points']=sorted(active)
     _,manifest=prepared(config)
+    evaluation_split = comparison_split(config)
     quality=audit(config['dataset']['path'],active,manifest)
     (args.output/'config.json').write_text(json.dumps(config,indent=2)+'\n')
     (args.output/'data_manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
@@ -78,9 +78,11 @@ def main():
         entries={method:mean_std([next(n['mae_kmh'] for n in item['nodes'] if n['segment_key']==key)
                                  for item in runs if item['method']==method]) for method in config['methods']}
         per_node.append({'segment_key':key,'name':stats['name'],'point_ids':stats['point_ids'],
-            'train_samples':client['sizes']['train'],'test_samples':client['sizes']['test'],
-            'train_js_divergence':stats['train_js_divergence'],'methods':entries,
-            'fedavg_minus_local_kmh':entries['fedavg']['mean']-entries['local']['mean']})
+            'train_samples':client['sizes']['train'],
+            f'{evaluation_split}_samples':client['sizes'][evaluation_split],
+            'train_js_divergence':stats['train_js_divergence'],'methods':entries})
+        if 'fedavg' in entries and 'local' in entries:
+            per_node[-1]['fedavg_minus_local_kmh'] = entries['fedavg']['mean'] - entries['local']['mean']
     source_hash=hashlib.sha256()
     for folder in ['src','experiments']:
         for path in sorted((ROOT/folder).rglob('*.py')):
@@ -88,19 +90,26 @@ def main():
     benchmark={'run_id':args.output.name,'generated_at':datetime.now(timezone.utc).isoformat(),
         'snapshot_sha256':manifest['sha256'],'source_sha256':source_hash.hexdigest(),
         'research_result':False,'scenario':'natural_non_iid_observation_only','seeds':config['seeds'],
-        'clients':len(manifest['clients']),'sizes':{k:sum(c['sizes'][k] for c in manifest['clients']) for k in ['train','validation','test']},
+        'clients':len(manifest['clients']),'sizes':{k:sum(c['sizes'][k] for c in manifest['clients']) for k in manifest['clients'][0]['sizes']},
         'hist_len':config['dataset']['hist_len'],'horizons_minutes':[h*config['dataset']['sample_minutes'] for h in config['dataset']['horizons']],
         'rounds':config['fl']['num_rounds'],'local_epochs':config['fl']['local_epochs'],
         'proximal_mu':config['fl']['proximal_mu'],'model_parameters':runs[0]['model_parameters'],
         'model_tensor_bytes':runs[0]['model_tensor_bytes'],
-        'train_targets_before':manifest['train_targets_before'],'test_targets_from':manifest['test_targets_from'],
         'methods':methods,'per_node':per_node,'curves':curves,
         'planned_methods':[{'id':name,'status':'not_implemented'} for name in ['SCAFFOLD','Ditto / FedRep','Adaptive + personalization']],
         'communication_scope':'Logical model tensors, train down/up and validation down. Not measured network bytes. Centralized raw data transfer excluded.',
-        'validation_policy':'Global methods select minimum macro validation MAE across trained rounds; Local selects its own best validation checkpoint per client. Test evaluated only after selection.',
+        'validation_policy':'Global methods select minimum macro validation MAE across trained rounds. Local selects its best validation checkpoint per client.',
         'optimizer_policy':'Adam reset each round for every learned method; same architecture, initialization per seed, learning rate, total epochs and eligible windows.',
         'versions':{name:importlib.metadata.version(name) for name in ['torch','flwr','numpy']},
         'runs':runs}
+    if evaluation_split == 'test':
+        benchmark.update(train_targets_before=manifest['train_targets_before'],
+                         test_targets_from=manifest['test_targets_from'])
+        benchmark['validation_policy'] += ' Test evaluated only after selection.'
+    else:
+        benchmark.update(evaluation_split=evaluation_split,
+                         target_range_utc=manifest['target_range_utc'],
+                         cutoffs_utc=manifest['cutoffs_utc'])
     report={'schema_version':1,'generated_at':benchmark['generated_at'],'quality':quality,'benchmark':benchmark}
     (args.output/'reports.json').write_text(json.dumps(report,indent=2)+'\n')
     print('Report saved: '+str(args.output/'reports.json'),flush=True)

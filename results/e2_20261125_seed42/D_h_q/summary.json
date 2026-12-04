@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "evaluation_split": "validation",
+  "snapshot_sha256": "9b614d115e8c6746072fe5cc23b52479a4b32bfd0f3034f29521878f34258855",
+  "variants": {
+    "D_h_q": {
+      "aggregation": "quality_weighted",
+      "lambda_mode": "profile_h",
+      "selected_global_round": 10,
+      "global_macro_mae_kmh": 3.016799584031105,
+      "selected_ditto_round": 10,
+      "ditto_macro_mae_kmh": 2.327888931830724,
+      "ditto_median_mae_kmh": 2.1994354724884033,
+      "ditto_worst_decile_mae_kmh": 4.660347978274028,
+      "ditto_worst_node_mae_kmh": 6.39647102355957,
+      "ditto_node_mae_std_kmh": 1.0683751291602226,
+      "logical_model_bytes": 10086000,
+      "elapsed_seconds": 548.0147222800001,
+      "negative_transfer_segments": 14,
+      "negative_transfer_rate": 0.23333333333333334
+    }
+  }
+}

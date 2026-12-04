@@ -28,9 +28,15 @@ runner này.
 
 Prototype database và collector TomTom được hướng dẫn tại `docs/07_POSTGIS_PROTOTYPE.md`. Bước nhanh:
 
-Watcher HERE độc lập trên AWS, bảng dữ liệu, lịch và kiểm tra replay: xem `docs/16_HERE_WATCHER.md`.
+Watcher HERE đã dừng; lịch sử triển khai và replay: `docs/16_HERE_WATCHER.md`, quyết định dừng: `docs/19_HERE_POLICY_AND_ACCOUNT_BUDGETS.md`.
 
 Ghép OSM/HERE/TomTom, spatial gates và view as-of trên PostGIS: `docs/17_OSM_HERE_TOMTOM.md`.
+
+Ánh xạ TomTom–OSM có phiên bản cho 90 điểm, kiểm tra chuỗi cạnh và review hướng: [docs/21_TOMTOM_OSM_CROSSWALK.md](docs/21_TOMTOM_OSM_CROSSWALK.md).
+
+Watcher Open-Meteo đã chạy trên AWS cho 16 ô/90 điểm, có quota và ghép theo thời điểm sẵn có: [docs/22_OPEN_METEO.md](docs/22_OPEN_METEO.md). Chưa đưa OSM/thời tiết vào model train.
+
+Protocol thực nghiệm đã thống nhất ngày 12/11: [chia thời gian 50% train / 15% validation / 15% test local phụ / 20% test cuối](docs/24_TEMPORAL_SPLIT_50_15_15_20.md). Tập cuối dùng chung để đánh giá global và personalized. Hiện mới cập nhật tài liệu; loader/config pilot ba tập chưa đổi.
 
 ```bash
 docker compose up -d db
@@ -38,7 +44,7 @@ python -m pip install 'psycopg[binary]>=3.2' requests
 python data/scripts/collect_tomtom.py
 ```
 
-Collector dùng các nút giao mẫu trong `data/sample_intersections.json`; key đọc từ `.env` và không được in ra log. Nút giao được gán nguồn riêng; Waze partner feed có collector riêng:
+Collector dùng các nút giao mẫu trong `data/examples/sample_intersections.json`; key đọc từ `.env` và không được in ra log. Nút giao được gán nguồn riêng; Waze partner feed có collector riêng:
 
 ```bash
 python data/scripts/collect_waze_feed.py
@@ -50,21 +56,27 @@ Google Routes chỉ được cấu hình làm nguồn đối chiếu tuyến; th
 
 ```
 capstone-fl-traffic/
-├── configs/            # config YAML cho từng experiment
+├── configs/            # cấu hình YAML/JSON cho thực nghiệm
+├── dashboard/          # dashboard, đăng nhập và tra cứu dữ liệu
 ├── data/
 │   ├── raw/            # dataset gốc (không commit)
 │   ├── processed/      # đã tiền xử lý (không commit)
-│   └── scripts/        # download_data.py, partition_noniid.py
+│   ├── plans/          # phương án thu thập và phân chia điểm đo
+│   └── scripts/        # thu thập, xử lý và kiểm tra dữ liệu
+├── database/           # schema và script bảo trì PostgreSQL/PostGIS
+├── infra/aws/          # triển khai và vận hành trên AWS
 ├── src/
+│   ├── data/           # nạp và chuẩn bị dữ liệu huấn luyện
 │   ├── metrics/        # heterogeneity.py, freshness.py, reliability.py
 │   ├── models/         # backbone.py, head.py
 │   ├── fl/             # server.py, client.py, strategies/
 │   └── utils/          # tiện ích chung
 ├── experiments/        # entrypoint run_experiment.py
+├── tests/              # kiểm thử
 ├── notebooks/          # EDA / thử nghiệm
 ├── results/            # log kết quả (không commit file lớn)
-├── report/             # LaTeX báo cáo
-├── docs/               # tài liệu + RULES (xem docs/00_*.md)
+├── report/             # bản nháp báo cáo và kế hoạch theo tháng
+├── docs/               # hướng dẫn, sơ đồ schema và mẫu tham khảo
 ├── assets/             # examples, screenshots
 ├── requirements.txt
 ├── .env.example

@@ -1,0 +1,186 @@
+{
+  "seed": 42,
+  "split": "validation",
+  "fine_tune_epochs": 10,
+  "snapshot_sha256": "9b614d115e8c6746072fe5cc23b52479a4b32bfd0f3034f29521878f34258855",
+  "common_clients": 59,
+  "common_validation_windows": 18786,
+  "validation_sha256": "f745645c49839182fa77c0e4e94334d451ab8671006de96d90757b499dfa4362",
+  "excluded_source_clients": [
+    {
+      "segment_key": "a738b31f06dd564b7622a590b1807da038a4c9f0d8be607278242ec95893bf78",
+      "train_windows": 1,
+      "validation_windows": 97,
+      "previously_evaluated": true,
+      "reason": "fewer_than_three_train_windows"
+    }
+  ],
+  "train_clients": 81,
+  "train_windows": 25936,
+  "horizons": [
+    {
+      "minutes": 15,
+      "persistence_macro_mae_kmh": 1.236581055114992,
+      "fedavg_macro_mae_kmh": 3.306898981655928,
+      "fine_tune_macro_mae_kmh": 1.6828176873396041,
+      "fine_tune_segments_beating_persistence": 4,
+      "change_groups": [
+        {
+          "change_kmh": "unchanged",
+          "windows": 10681,
+          "share": 0.5685616948791653,
+          "persistence_mae_kmh": 0.0,
+          "fedavg_mae_kmh": 3.68156194793476,
+          "fine_tune_mae_kmh": 1.0951425585867525
+        },
+        {
+          "change_kmh": "0_to_2",
+          "windows": 5304,
+          "share": 0.2823379112104759,
+          "persistence_mae_kmh": 1.321266893887412,
+          "fedavg_mae_kmh": 2.0147304491759424,
+          "fine_tune_mae_kmh": 1.4838099524513628
+        },
+        {
+          "change_kmh": "2_to_5",
+          "windows": 1522,
+          "share": 0.08101777919727457,
+          "persistence_mae_kmh": 3.6964518079306545,
+          "fedavg_mae_kmh": 3.1859506622603,
+          "fine_tune_mae_kmh": 2.80401422486747
+        },
+        {
+          "change_kmh": "above_5",
+          "windows": 1279,
+          "share": 0.06808261471308422,
+          "persistence_mae_kmh": 8.057075359562209,
+          "fedavg_mae_kmh": 6.112495236232749,
+          "fine_tune_mae_kmh": 5.891504889055562
+        }
+      ]
+    },
+    {
+      "minutes": 30,
+      "persistence_macro_mae_kmh": 1.4623575717734494,
+      "fedavg_macro_mae_kmh": 4.022586821433177,
+      "fine_tune_macro_mae_kmh": 1.877392033927888,
+      "fine_tune_segments_beating_persistence": 10,
+      "change_groups": [
+        {
+          "change_kmh": "unchanged",
+          "windows": 10133,
+          "share": 0.5393910358777814,
+          "persistence_mae_kmh": 0.0,
+          "fedavg_mae_kmh": 4.682449570250843,
+          "fine_tune_mae_kmh": 1.2886527627574178
+        },
+        {
+          "change_kmh": "0_to_2",
+          "windows": 5181,
+          "share": 0.27579048227403385,
+          "persistence_mae_kmh": 1.3657594376193858,
+          "fedavg_mae_kmh": 2.458029168771745,
+          "fine_tune_mae_kmh": 1.5595791292820997
+        },
+        {
+          "change_kmh": "2_to_5",
+          "windows": 1883,
+          "share": 0.10023421697008411,
+          "persistence_mae_kmh": 3.732341837515808,
+          "fedavg_mae_kmh": 3.4789181144327417,
+          "fine_tune_mae_kmh": 2.674027070964959
+        },
+        {
+          "change_kmh": "above_5",
+          "windows": 1589,
+          "share": 0.08458426487810071,
+          "persistence_mae_kmh": 8.253618198944533,
+          "fedavg_mae_kmh": 6.028862095839426,
+          "fine_tune_mae_kmh": 5.579526500573618
+        }
+      ]
+    },
+    {
+      "minutes": 45,
+      "persistence_macro_mae_kmh": 1.6596077057655738,
+      "fedavg_macro_mae_kmh": 4.75707545546556,
+      "fine_tune_macro_mae_kmh": 2.014163529331548,
+      "fine_tune_segments_beating_persistence": 17,
+      "change_groups": [
+        {
+          "change_kmh": "unchanged",
+          "windows": 9729,
+          "share": 0.5178856595336953,
+          "persistence_mae_kmh": 0.0,
+          "fedavg_mae_kmh": 5.714801023835721,
+          "fine_tune_mae_kmh": 1.3916661189067816
+        },
+        {
+          "change_kmh": "0_to_2",
+          "windows": 4967,
+          "share": 0.26439902054721603,
+          "persistence_mae_kmh": 1.39822822037611,
+          "fedavg_mae_kmh": 2.90447226522529,
+          "fine_tune_mae_kmh": 1.6629842260017322
+        },
+        {
+          "change_kmh": "2_to_5",
+          "windows": 2194,
+          "share": 0.11678909826466517,
+          "persistence_mae_kmh": 3.7242477824716214,
+          "fedavg_mae_kmh": 3.7717803277095667,
+          "fine_tune_mae_kmh": 2.5949164637540183
+        },
+        {
+          "change_kmh": "above_5",
+          "windows": 1896,
+          "share": 0.10092622165442351,
+          "persistence_mae_kmh": 8.356012239737852,
+          "fedavg_mae_kmh": 6.351361294964698,
+          "fine_tune_mae_kmh": 5.372410550650665
+        }
+      ]
+    },
+    {
+      "minutes": 60,
+      "persistence_macro_mae_kmh": 1.8744949631315528,
+      "fedavg_macro_mae_kmh": 5.652251609788182,
+      "fine_tune_macro_mae_kmh": 2.234891631097376,
+      "fine_tune_segments_beating_persistence": 23,
+      "change_groups": [
+        {
+          "change_kmh": "unchanged",
+          "windows": 9313,
+          "share": 0.49574150963483443,
+          "persistence_mae_kmh": 0.0,
+          "fedavg_mae_kmh": 7.055948593160027,
+          "fine_tune_mae_kmh": 1.6285683937049968
+        },
+        {
+          "change_kmh": "0_to_2",
+          "windows": 4821,
+          "share": 0.2566272756307889,
+          "persistence_mae_kmh": 1.4225263615857267,
+          "fedavg_mae_kmh": 3.488866670117836,
+          "fine_tune_mae_kmh": 1.9057078225079525
+        },
+        {
+          "change_kmh": "2_to_5",
+          "windows": 2383,
+          "share": 0.12684978175236877,
+          "persistence_mae_kmh": 3.7196809177982972,
+          "fedavg_mae_kmh": 4.1877364083543025,
+          "fine_tune_mae_kmh": 2.6210441729675256
+        },
+        {
+          "change_kmh": "above_5",
+          "windows": 2269,
+          "share": 0.12078143298200787,
+          "persistence_mae_kmh": 8.500219962522289,
+          "fedavg_mae_kmh": 6.5818398680756305,
+          "fine_tune_mae_kmh": 4.958434612412661
+        }
+      ]
+    }
+  ]
+}

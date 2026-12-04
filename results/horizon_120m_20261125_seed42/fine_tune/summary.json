@@ -1,0 +1,72 @@
+{
+  "method": "fedavg_local_finetune",
+  "evaluation_split": "validation",
+  "train_segments": 81,
+  "train_windows": 25178,
+  "validation_segments": 59,
+  "validation_windows": 18713,
+  "fedavg_macro_mae_kmh": 8.432548526990212,
+  "persistence_macro_mae_kmh": 2.595931512592355,
+  "fine_tune": [
+    {
+      "epochs": 10,
+      "macro_mae_kmh": 3.1277945274013583,
+      "macro_improvement_vs_fedavg_kmh": 5.304753999588853,
+      "segments_improved": 54,
+      "segments_equal": 0,
+      "segments_worsened": 5,
+      "segments_beating_persistence": 34,
+      "local_train_window_presentations": 251780
+    }
+  ],
+  "best_validation_epochs": 10,
+  "elapsed_seconds": 32.14658760800012,
+  "config": {
+    "seed": 42,
+    "device": "cpu",
+    "optimizer": "Adam",
+    "learning_rate": 0.003,
+    "epochs": [
+      10
+    ],
+    "fedavg_config": {
+      "experiment": "forecast_horizon_comparison",
+      "seed": 42,
+      "dataset": {
+        "name": "tomtom-snapshot",
+        "path": "/home/tuan/Documents/School/261/DACN/capstone-fl-traffic/data/raw/research_20261124/tomtom.csv",
+        "sample_minutes": 15,
+        "hist_len": 8,
+        "horizons": [
+          8
+        ],
+        "target_slots": [
+          1992135,
+          1994390
+        ],
+        "cohort_path": "/home/tuan/Documents/School/261/DACN/capstone-fl-traffic/results/horizon_120m_20261125_seed42/cohort.csv",
+        "cohort_branch": "b"
+      },
+      "fl": {
+        "strategy": "fedavg",
+        "num_clients": 81,
+        "num_rounds": 10,
+        "local_epochs": 2
+      },
+      "model": {
+        "backbone": "gru",
+        "hidden_dim": 16
+      },
+      "train": {
+        "device": "cpu",
+        "batch_size": 16,
+        "lr": 0.003
+      }
+    },
+    "fedavg_checkpoint": "/home/tuan/Documents/School/261/DACN/capstone-fl-traffic/results/horizon_120m_20261125_seed42/fedavg/model.pt",
+    "fedavg_checkpoint_sha256": "c8c8d3034a0aec1101f4b49cb40fb0be24c6e4a6d2e5063295cb417c28853690",
+    "fedavg_selected_round": 10,
+    "snapshot_sha256": "9b614d115e8c6746072fe5cc23b52479a4b32bfd0f3034f29521878f34258855",
+    "validation_sha256": "5eeb251994a1f1b3495fbc6f195b9624f13cce1a82a3ba93a1c81ed2b9581159"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "experiment": "fedavg_cohort_comparison",
+  "seed": 42,
+  "dataset": {
+    "name": "tomtom-snapshot",
+    "path": "/home/tuan/Documents/School/261/DACN/capstone-fl-traffic/data/raw/research_20261124/tomtom.csv",
+    "sample_minutes": 15,
+    "hist_len": 8,
+    "horizons": [
+      1
+    ],
+    "target_slots": [
+      1992135,
+      1994390
+    ],
+    "cohort_path": "/home/tuan/Documents/School/261/DACN/capstone-fl-traffic/data/plans/fedavg_cohorts_research_20261124.csv",
+    "cohort_branch": "a"
+  },
+  "fl": {
+    "strategy": "fedavg",
+    "num_clients": 0,
+    "num_rounds": 1,
+    "local_epochs": 2
+  },
+  "model": {
+    "backbone": "gru",
+    "hidden_dim": 16
+  },
+  "train": {
+    "device": "cpu",
+    "batch_size": 16,
+    "lr": 0.003
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "1": {
+    "macro_mae_kmh": 1.7892343431711197,
+    "worst_decile_mae_kmh": 3.6898394425710044,
+    "worst_node_mae_kmh": 5.014805793762207,
+    "negative_transfer_segments": 11
+  },
+  "3": {
+    "macro_mae_kmh": 1.7013729984561603,
+    "worst_decile_mae_kmh": 3.4162727197011313,
+    "worst_node_mae_kmh": 4.230196475982666,
+    "negative_transfer_segments": 9
+  },
+  "5": {
+    "macro_mae_kmh": 1.6833709117025137,
+    "worst_decile_mae_kmh": 3.4538607199986777,
+    "worst_node_mae_kmh": 4.157848834991455,
+    "negative_transfer_segments": 5
+  },
+  "10": {
+    "macro_mae_kmh": 1.658160774037242,
+    "worst_decile_mae_kmh": 3.3223679463068643,
+    "worst_node_mae_kmh": 4.054385185241699,
+    "negative_transfer_segments": 7
+  }
+}

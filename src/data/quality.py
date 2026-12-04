@@ -28,6 +28,21 @@ def clean_observations(rows, interval=900, as_of=None):
     return accepted,rejected
 
 
+def group_segment_slots(observations):
+    """Keep the latest accepted row per segment and slot."""
+    grouped = defaultdict(dict)
+    duplicates = 0
+    for item in observations:
+        slots = grouped[item['segment_key']]
+        slot = item['slot']
+        previous = slots.get(slot)
+        if previous is not None:
+            duplicates += 1
+        if previous is None or item['timestamp'] > previous['timestamp']:
+            slots[slot] = item
+    return grouped, duplicates
+
+
 def histogram(values):
     counts=[0]*12
     for value in values:counts[min(11,max(0,int(value/10)))]+=1
@@ -49,16 +64,24 @@ def audit(path, active_ids=None, manifest=None, as_of=None):
     accepted,rejected=clean_observations(rows,as_of=now)
     active=set(active_ids) if active_ids is not None else {r['query_point_id'] for r in rows}
     chosen=[r for r in accepted if r['point_id'] in active]
-    grouped=defaultdict(dict);points=defaultdict(set);names={};groups=defaultdict(set)
-    duplicates=0
+    grouped,duplicates=group_segment_slots(chosen)
+    points=defaultdict(set);names={};groups=defaultdict(set)
     for item in chosen:
-        key=item['segment_key'];slot=item['slot'];row=item['row']
+        key=item['segment_key'];row=item['row']
         points[key].add(item['point_id']);groups[key].add(row.get('collection_group','unknown'))
         names[item['point_id']]=row.get('name') or item['point_id']
-        if slot in grouped[key]:duplicates+=1
-        if slot not in grouped[key] or item['timestamp']>grouped[key][slot]['timestamp']:grouped[key][slot]=item
-    train_cut=datetime.fromisoformat(manifest['train_targets_before']).timestamp()/900 if manifest else None
-    train_hist={key:histogram(v['speed'] for slot,v in items.items() if train_cut is None or slot<train_cut)
+    train_start = None
+    train_end = None
+    if manifest:
+        if 'cutoffs_utc' in manifest:
+            train_start = datetime.fromisoformat(manifest['target_range_utc'][0]).timestamp() / 900
+            train_end = manifest['cutoffs_utc'][0]
+        else:
+            train_end = manifest['train_targets_before']
+    train_cut = datetime.fromisoformat(train_end).timestamp() / 900 if train_end else None
+    train_hist={key:histogram(v['speed'] for slot,v in items.items()
+                             if (train_start is None or slot >= train_start)
+                             and (train_cut is None or slot < train_cut))
                 for key,items in grouped.items()}
     pooled=[sum(values[i] for values in train_hist.values()) for i in range(12)]
     eligibility={c['segment_key']:c for c in manifest['clients']} if manifest else {}
@@ -113,7 +136,7 @@ def audit(path, active_ids=None, manifest=None, as_of=None):
         'accepted_point_rows':len(accepted),'active_valid_point_rows':len(chosen),
         'distinct_segment_slots':sum(len(v) for v in grouped.values()),'duplicate_segment_slots':duplicates,
         'rejected':dict(rejected),'null_fields':field_nulls,'eligible_clients':len(eligibility),
-        'train_only_distribution':True,'train_targets_before':manifest.get('train_targets_before') if manifest else None,
+        'train_only_distribution':True,'train_targets_before':train_end,
         'coverage_scope':'From first valid observation to audit time; 24h coverage starts no earlier than first observation. Not API uptime.',
         'freshness_scope':'Collection timestamp only, not provider source-update age.',
         'research_ready':False,'nodes':nodes}
